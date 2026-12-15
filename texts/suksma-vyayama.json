@@ -1,0 +1,568 @@
+{
+  "meta": {
+    "id": "suksma-vyayama",
+    "title": "Yogic Sūkṣma Vyāyāma",
+    "sa": "योगिकसूक्ष्मव्यायामः",
+    "subtitle": "The Complete Sequence of 48 Yogic Exercises (Followed by Śavāsana)",
+    "author": "Swami Dhirendra Brahmachari",
+    "lineage": "Transmitted by Maharishi Kartikeya of the Himalayas · First Volume of the Āśrama Grantha Mālā (Vishvayatan Yogashram, New Delhi)",
+    "pagesCount": 77,
+    "about": [
+      "Maharishi Kartikeya, the great yogi of the Himalayas, taught and transmitted this once-secret yogic knowledge of Vyāyāma to Dhirendra Brahmachari, who popularized it across India from the 1950s–1970s.",
+      "While āsanas and basic prāṇāyāma are common in many schools, Dhirendra Brahmachari formulated this systematic sequence of 48 specific exercises so householders and modern practitioners can awaken subtle vitality without renouncing daily life.",
+      "Sūkṣma Vyāyāma works specifically on the Sūkṣma Śarīra (Subtle Body) — one of the human being's 5 Kośas — rather than only the Sthūla Śarīra (Gross Physical Body). Performed regularly, these apparently simple practices improve organ function from crown to toes, awaken Kuṇḍalinī, and cultivate higher mental and physical faculties expounded in classical Yoga texts."
+    ],
+    "aspects": [
+      {
+        "n": "1. Breathing (Prāṇāyāma / Bhastrikā)",
+        "d": "Mostly performed through the nose — slow and controlled retention (Kumbhaka / Jālandhara) or rapid vigorous Bellows breathing (Bhastrikā)."
+      },
+      {
+        "n": "2. Point of Concentration (Dhāraṇā / Trāṭaka)",
+        "d": "Mental focus anchored on specific Chakras, internal organs, focal spots (Bhrūmadhya, Brahmarandhra, sternal notch, throat, navel), or steady open-eyed Trāṭaka gaze."
+      },
+      {
+        "n": "3. Exercise, Bandhas & Mudrās",
+        "d": "Coordinated rhythmic movement, isometric tension/release, Bandhas (Jālandhara, Uḍḍīyāna, Mūla) and Mudrās (Kākī, Ṣaṇmukhī, Nauli)."
+      }
+    ]
+  },
+  "instructions": [
+    {
+      "num": 1,
+      "t": "Time & Fresh Air",
+      "d": "Yoga exercises are best performed at dawn in the open air, or at other suitable times near an open window."
+    },
+    {
+      "num": 2,
+      "t": "Preparation, Food & Bathing",
+      "d": "Clear the bowels before starting. Take a bath before practice if desired, but do not bathe for 2–3 hours after completing the exercises. Allow 4 hours after food or drink before beginning."
+    },
+    {
+      "num": 3,
+      "t": "Mat & Clothing",
+      "d": "Practise barefoot on a carpet or rug spread over a hard, even surface. Wear clothing that is as light and loose as possible."
+    },
+    {
+      "num": 4,
+      "t": "Gradual Progression Without Strain",
+      "d": "Beginners cannot master every posture on day one; steady practice builds mastery, especially in youth. Middle-aged practitioners must never strain — perform every exercise without discomfort or pain."
+    },
+    {
+      "num": 5,
+      "t": "Teacher Guidance",
+      "d": "Follow the Vishvayatan Yogashram pattern. A qualified Guru or Ashram teacher should guide the practice initially; advanced postures and internal cleansing processes must never be attempted without expert guidance."
+    },
+    {
+      "num": 6,
+      "t": "Cleansing Processes (Ṣaṭkarma)",
+      "d": "The cleansing processes described at the end of training may appear unfamiliar at first, yet they form an essential part of holistic development of body and mind and are approached gradually after establishing the exercises."
+    },
+    {
+      "num": 7,
+      "t": "The Bellows Method (Bhastrikā)",
+      "d": "Unlike slow, silent Western deep breathing, Yogic Sūkṣma Vyāyāma frequently uses 'the bellows method': deep, rapid, sharp nasal inhalations and exhalations producing a distinct bellows sound. Where bellows breathing is not specified, breathe normally through the nose."
+    }
+  ],
+  "groups": [
+    { "id": "all", "label": "All Exercises (48 + Śavāsana)" },
+    { "id": "head", "label": "Head, Senses & Neck (1–11)" },
+    { "id": "arms", "label": "Shoulders, Arms & Hands (12–21)" },
+    { "id": "trunk", "label": "Chest, Abdomen & Back (22–38)" },
+    { "id": "lower", "label": "Chakras, Kuṇḍalinī & Legs (39–48)" },
+    { "id": "rest", "label": "Finishing Relaxation (Śavāsana)" }
+  ],
+  "exercises": [
+    {
+      "num": 1,
+      "cat": "head",
+      "name": "Prārthanā",
+      "rawName": "1. PRARTHANA",
+      "purpose": "Prayer · Cultivating stillness and concentration",
+      "pages": "pp. 2–3",
+      "posture": "With eyes closed, feet together, and the body erect, fold your hands in namaskāra with the thumbs resting on the throat cavity (sternal notch) and the forearms pressed firmly against the chest.",
+      "exercise": "Concentrate your mind on the Supreme Being. As soon as you attain stillness and concentration, relax the pressure of your forearms and palms; keep pressing against the chest until concentration becomes steady. According to yogic tradition, through its influence on the Manovaha nāḍī, this practice sublimates instinctive urges and strengthens mental concentration, leading toward inner communion. Lord Buddha was noted to have attained inner strength and triumph under the Bodhi tree with this practice."
+    },
+    {
+      "num": 2,
+      "cat": "head",
+      "name": "Uccāraṇa-Sthala tathā Viśuddha-Cakra-Śuddhi",
+      "rawName": "2. UCCARANA-STHALA TATHA VISUDDHA-CAKRA-SUDDHI",
+      "purpose": "Clearing the Pharynx, Throat & Voice",
+      "pages": "pp. 3–4",
+      "posture": "Stand with feet together and body erect. Tilt your head slightly backward while keeping the eyes wide open and mouth closed. Hold the chin 2½ inches above the sternal notch in line with the eyes, with arms hanging naturally at the sides.",
+      "exercise": "Concentrating on the vocal cords (larynx), inhale and exhale deeply and rapidly through the nose using the bellows method. The vigorous airflow clears, dries, and ventilates the respiratory passages and frees the pharynx of phlegm. Helps overcome lisping and makes the voice stronger and more resonant — especially beneficial for singers."
+    },
+    {
+      "num": 3,
+      "cat": "head",
+      "name": "Buddhi tathā Dhṛti-Śakti-Vikāsaka",
+      "rawName": "3. TATHA DHRTI-SAKTI-VIKASAKA",
+      "purpose": "Developing the Mind and Willpower",
+      "pages": "pp. 5–6",
+      "posture": "Stand with feet together, body erect, and mouth closed. Tilt your head backward as far as it will go while keeping your eyes wide open.",
+      "exercise": "Concentrate intently on the crown of your head (Sahasrāra region) and inhale and exhale rapidly and vigorously through the nose with the bellows method. Begin with 25 repetitions."
+    },
+    {
+      "num": 4,
+      "cat": "head",
+      "name": "Smaraṇa-Śakti-Vikāsaka",
+      "rawName": "4. SMARANA SAKTI VIKASAKA",
+      "purpose": "Developing Memory & Relieving Mental Fatigue",
+      "pages": "p. 7",
+      "posture": "Stand with feet together, body erect, mouth in its normal position, and gaze steadily at a spot 5 feet in front of your toes.",
+      "exercise": "Concentrate on the Brahmarandhra (the anterior fontanel region) and inhale and exhale vigorously through the nose (bellows effect) — 25 times to begin with. Especially beneficial for mental fatigue, nervous exhaustion, mental strain, and markedly improving memory."
+    },
+    {
+      "num": 5,
+      "cat": "head",
+      "name": "Medhā-Śakti-Vikāsaka-1",
+      "rawName": "5. MEDHA SAKTI-VIKASAKA-1",
+      "purpose": "Developing the Intellect",
+      "pages": "p. 8",
+      "posture": "Close your eyes, keep your feet together and back erect, and lower your chin so it rests firmly on the sternal notch (Jālandhara chin-lock position).",
+      "exercise": "According to yogic science, the centre of intellectual vigour lies in the hollow at the back of the neck. Concentrate on this point with full intensity and perform nasal bellows breathing, inhaling and exhaling with equal force — 25 times in the beginning."
+    },
+    {
+      "num": 6,
+      "cat": "head",
+      "name": "Netra-Śakti-Vikāsaka",
+      "rawName": "6. NETRA-SAKTHI-VIKASAKA",
+      "purpose": "Improving Eyesight & Ocular Concentration",
+      "pages": "pp. 9–10",
+      "posture": "Stand with feet close together, back erect, and head tilted backward as far as possible.",
+      "exercise": "With full willpower, gaze steadily at the spot between your two eyebrows (Bhrūmadhya) without blinking — turning the eyes upward/inward slightly. When the eyes tire or water, rest briefly and resume (up to 5 minutes initially). Stimulates the nasociliary plexus and ocular motor nerves, tones the iris and ciliary muscles controlling lens shape and light focus on the retina, and strongly trains mental concentration."
+    },
+    {
+      "num": 7,
+      "cat": "head",
+      "name": "Kapolā-Śakti-Vardhaka",
+      "rawName": "7. KAPOLA-SAKTHI-VARDHAKA",
+      "purpose": "Rejuvenating the Cheeks & Oral Health",
+      "pages": "pp. 10–12",
+      "posture": "Stand erect with feet close together; join the fingertips of both hands together and close both nostrils with the two thumbs.",
+      "exercise": "Keeping eyes open and pouting your lips into a crow's beak (Kākī mudrā), suck air vigorously through the mouth with a sibilant sound and puff out your cheeks. Close the eyes, rest your chin on the sternal notch, and retain the breath as long as comfortable. Lift the neck upright, open the eyes, and exhale slowly and effortlessly through the nose (5 rounds initially). Oxygenates the oral cavity, activates inactive facial muscles for a fresh complexion, strengthens teeth and gums, and helps prevent pyorrhoea, caries, and halitosis."
+    },
+    {
+      "num": 8,
+      "cat": "head",
+      "name": "Karṇa-Śakti-Vardhaka",
+      "rawName": "8. KARNA-SAKTHI VARDHAKA",
+      "purpose": "Improving Hearing & Middle-Ear Equalization",
+      "pages": "pp. 13–14",
+      "posture": "Stand erect with feet close together.",
+      "exercise": "Close the mouth, plug the ears with your thumbs, place index fingers gently over your closed eyes, and encircle the pouting crow-beak mouth with your middle and ring fingers (Ṣaṇmukhī / Kākī variant). Suck air in, puff the cheeks fully, and lower your chin into Jālandhara bandha. Hold as long as possible, then raise the head, gradually open the eyes, and exhale through the nose. Internal oral pressure forces air through the Eustachian tube to equalize middle-ear pressure for healthy eardrum vibration while stimulating cervical nerves and glands and purifying the inner passage of sound (Nāda)."
+    },
+    {
+      "num": 9,
+      "cat": "head",
+      "name": "Grīvā-Śakti-Vikāsaka-1",
+      "rawName": "9. GRIVA-SAKTHI-VIKASAKA-1",
+      "purpose": "Strengthening the Neck — 1 (Lateral & Forward-Back)",
+      "pages": "pp. 15–16",
+      "posture": "Stand erect with your feet close together and neck relaxed.",
+      "exercise": "Exercise A: Relaxing your neck, briskly turn your head with a controlled snap first toward the right shoulder, then toward the left shoulder (10 times initially). Exercise B: Still standing erect and breathing normally, briskly tilt your head forward so the chin touches the sternal notch, then backward so the back of the head touches the nape (10 times to begin with)."
+    },
+    {
+      "num": 10,
+      "cat": "head",
+      "name": "Grīvā-Śakti-Vikāsaka-2",
+      "rawName": "10. GRIVA-SAKTHI-VIKASAKA-2",
+      "purpose": "Strengthening the Neck — 2 (Neck Rotation)",
+      "pages": "p. 17",
+      "posture": "Stand with feet close together, back straight, mouth closed, and eyes wide open.",
+      "exercise": "Keep your chin tucked in slightly and slowly rotate the head full circle from left to right and then right to left alternately while breathing normally. Aim to bring each ear close to the shoulder without lifting the shoulders. Begin with 5 rounds each way."
+    },
+    {
+      "num": 11,
+      "cat": "head",
+      "name": "Grīvā-Śakti-Vikāsaka-3",
+      "rawName": "11. GRIVA-SAKTHI-VIKASAKA-3",
+      "purpose": "Strengthening the Neck — 3 (Triple Voice & Throat Practice)",
+      "pages": "p. 18",
+      "posture": "Stand straight with feet close together.",
+      "exercise": "Inhale and exhale rapidly through the nose using the bellows effect so that the neck muscles and veins stand out visibly, simultaneously expanding the abdomen on inhalation and drawing it inward on exhalation (25 times initially). This triple exercise strengthens and tones the neck, guards against tonsillitis, laryngitis, and pharyngitis, improves vocal resonance for singers, and helps resolve stammering and lisping."
+    },
+    {
+      "num": 12,
+      "cat": "arms",
+      "name": "Skandha tathā Bāhu-Mūla-Śakti-Vikāsaka",
+      "rawName": "12. SKANDHA TATHA BAHU MULA SAKTHI VIKASAKA",
+      "purpose": "Developing Shoulders & Upper Arm Joints",
+      "pages": "p. 19",
+      "posture": "Stand with feet close together, back straight, fingers clenched into fists with thumbs tucked inside, and arms rigidly straight at your sides.",
+      "exercise": "Forming your mouth like a crow's beak, suck in air, puff your cheeks, rest your chin on the sternal notch, and retain the breath. With back straight and arms rigid, pump both shoulders vigorously and stiffly up and down. Return to upright posture, straighten your neck, open your eyes, and exhale gradually through the nose (5 times initially). Tones the shoulder bones, blood vessels, muscles, and nerves."
+    },
+    {
+      "num": 13,
+      "cat": "arms",
+      "name": "Bhuja-Bandha-Śakti-Vikāsaka",
+      "rawName": "13. BHUJA BANDHA SAKTHI VIKASAKA",
+      "purpose": "Strengthening the Upper Arms & Biceps",
+      "pages": "pp. 20–21",
+      "posture": "Keep feet close together and form fists with thumbs tucked in. Bend the elbows and raise forearms forward at a 90° angle.",
+      "exercise": "Thrust both arms vigorously forward and pull back to shoulder level, keeping elbows from travelling behind the torso and extending arms fully parallel to the floor while breathing normally (25 times initially). Builds muscle on weak, underdeveloped upper arms, trims overly heavy arms, strengthens elbow joints, and resolves shoulder/arm stiffness."
+    },
+    {
+      "num": 14,
+      "cat": "arms",
+      "name": "Kaphoṇi-Śakti-Vikāsaka",
+      "rawName": "14. KAPHONI SAKTHI VIKASAKA",
+      "purpose": "Strengthening the Elbows & Forearm Arteries",
+      "pages": "pp. 22–24",
+      "posture": "Posture A: Feet together, body straight, fists clenched with thumbs tucked in at your sides. Posture B: Same stance with palms open facing forward and fingers joined.",
+      "exercise": "Exercise A: Holding upper arms still, briskly flex clenched fists up to shoulder level and back down (25 times initially). Exercise B: Keeping upper elbows stationary at your sides, bring open palms up to shoulder level and lower them straight down without touching shoulders on the way up or thighs on the way down. Corrects elbow stiffness, accelerates arterial circulation, and develops symmetrical, shapely forearms."
+    },
+    {
+      "num": 15,
+      "cat": "arms",
+      "name": "Bhuja-Vallī-Śakti-Vikāsaka",
+      "rawName": "15. BHUJA-VALLI-SAKTHI-VIKASAKA",
+      "purpose": "Strengthening the Forearms & Lateral Deltoids",
+      "pages": "pp. 25–26",
+      "posture": "Stand straight with feet together, arms hanging by your sides, open palms with fingers together.",
+      "exercise": "Exercise A (Right Arm): Raise the relaxed right arm sideways all the way above your head with palm facing outward, then lower it cleanly without touching head or thigh. Exercise B (Left Arm): Repeat identically with the left arm. Exercise C (Both Arms): Raise and lower both arms simultaneously in wide arcs without letting arms touch the head or hands touch overhead."
+    },
+    {
+      "num": 16,
+      "cat": "arms",
+      "name": "Pūrṇa-Bhuja-Śakti-Vikāsaka",
+      "rawName": "16. PURNA-BHUJA-SAKTHI-VIKASAKA",
+      "purpose": "Developing the Full Arms & Shoulder Nerves",
+      "pages": "pp. 27–29",
+      "posture": "Stand with feet together, body erect, hands clenched into fists with thumbs tucked in.",
+      "exercise": "Inhaling via nose and holding the breath: Exercise A — swing right arm in full forward-upward circles as many times as breath allows, then bend elbow and exhale forcefully while thrusting fist forward at shoulder level. Exercise B — repeat right arm in reverse circles. Exercise C & D — repeat forward and reverse with left arm. Exercise E & F — swing both arms together in full upward circles forward and then in reverse, ending with a sharp hissing exhalation. Tones nerves and builds full-arm strength."
+    },
+    {
+      "num": 17,
+      "cat": "arms",
+      "name": "Maṇi-Bandha-Śakti-Vikāsaka",
+      "rawName": "17. MANI-BANDHA-SAKTHI-VIKASAKA",
+      "purpose": "Developing the Wrists",
+      "pages": "pp. 30–31",
+      "posture": "Stand erect with feet close together. For Exercise A, stretch arms straight forward at shoulder height parallel to the floor; for Exercise B, stretch upper arms sideways bent at elbows at shoulder height.",
+      "exercise": "With loosely clenched fists and stiff arms, forcefully flex the wrists up and down as though trying to touch your forearm (5 times initially in straight-forward position A, and 5 times in sideways bent-elbow position B)."
+    },
+    {
+      "num": 18,
+      "cat": "arms",
+      "name": "Kara-Tala-Śakti-Vikāsaka",
+      "rawName": "18. KARA-TALA-SAKTI-VIKASAKA",
+      "purpose": "Developing the Palms",
+      "pages": "pp. 31–32",
+      "posture": "Stand with feet close together, body straight, arms parallel to the ground at shoulder level, and all fingers spread wide apart.",
+      "exercise": "Exercise A: With arms straight in front, vigorously flex hands up and down from the wrists, aiming to pull fingers back toward the arm. Exercise B: Raise arms sideways bent at elbows with fingers spread wide apart and move palms vigorously up and down."
+    },
+    {
+      "num": 19,
+      "cat": "arms",
+      "name": "Kara-Pṛṣṭha-Śakti-Vikāsaka",
+      "rawName": "19. KARA-PRSTHA-SAKTHI-VIKASAKA",
+      "purpose": "Developing the Back of the Hands",
+      "pages": "pp. 32–33",
+      "posture": "Stand erect with feet together, palms open, and fingers held tightly together — stretched forward parallel to the floor (A) or folded sideways at elbows (B).",
+      "exercise": "Exercise A: Keep arms completely stiff in front and forcefully flex wrists up and down trying to touch the fingers/back of hand toward the forearm. Exercise B: Repeat with upper arms horizontal and elbows bent sideways, palms open and fingers close together."
+    },
+    {
+      "num": 20,
+      "cat": "arms",
+      "name": "Aṅgula-Mūla-Śakti-Vikāsaka",
+      "rawName": "20. ANGULA-MULA-SAKTHI-VIKASAKA",
+      "purpose": "Developing Finger-Joints & Wrist Release",
+      "pages": "pp. 34–35",
+      "posture": "Stand with feet together and body relaxed; raise arms forward parallel to ground at shoulder height (A) or bent sideways at elbows (B), letting hands beyond the wrists hang completely limp and drooping.",
+      "exercise": "Exercise A: Stiffen the entire length of both straight arms intensely while keeping the hands and fingers beyond the wrists totally relaxed and drooping (hold up to 5 minutes initially). Exercise B: Perform the same contrast of stiffened arm and limp hands with arms bent at the elbows (2 minutes initially)."
+    },
+    {
+      "num": 21,
+      "cat": "arms",
+      "name": "Aṅguli-Śakti-Vikāsaka",
+      "rawName": "21. ANGULI-SAKTI-VIKASAKA",
+      "purpose": "Strengthening the Fingers (Cobra-Hood Grip)",
+      "pages": "pp. 35–36",
+      "posture": "Stand erect with feet close together; extend arms forward at shoulder level (A) or bend elbows sideways (B).",
+      "exercise": "Shape your fingers like the raised hood of a cobra and apply maximum isometric force from shoulder joints all the way to the fingertips until the arms tremble (up to 5 minutes initially for both forward position A and bent-elbow position B)."
+    },
+    {
+      "num": 22,
+      "cat": "trunk",
+      "name": "Vakṣa-Sthala-Śakti-Vikāsaka-1",
+      "rawName": "22. VAKSHA-STHALA-SAKTI-VIKASAKA-1",
+      "purpose": "Developing & Expanding the Chest — 1",
+      "pages": "p. 37",
+      "posture": "Stand with feet together, body erect, arms by your sides with palms turned backward and fingers together.",
+      "exercise": "Swing both arms back in a wide overhead/rear semi-circle while inhaling deeply through the nose and arching backward as far as comfortable. Hold the position as long as possible, then exhale slowly while returning upright (5 rounds initially). Expands and strengthens the chest and heart, and supports recovery in asthma, chronic bronchitis, and respiratory weakness."
+    },
+    {
+      "num": 23,
+      "cat": "trunk",
+      "name": "Vakṣa-Sthala-Śakti-Vikāsaka-2",
+      "rawName": "23. VAKSA-STHALA-SAKTI-VIKASAKA-2",
+      "purpose": "Developing the Chest & Upper Spine — 2",
+      "pages": "p. 38",
+      "posture": "Stand with feet together, body erect, and arms at your sides with palms turned inward.",
+      "exercise": "Inhaling through the nose, bend backward from the waist as far as you can while raising your arms straight behind you as high as possible. Hold briefly, then exhale slowly returning to the starting posture (5 times initially). Strengthens the chest, spine, arms, builds healthy muscle tone, and keeps the back straight throughout life."
+    },
+    {
+      "num": 24,
+      "cat": "trunk",
+      "name": "Udara-Śakti-Vikāsaka-1 (Ajagarī / Uḍḍīyāna)",
+      "rawName": "24. UDARA-SAKTHI-VIKASAKA-1 (Ajagari)",
+      "purpose": "Developing Abdominal Muscles — 1 (The Panther Exercise)",
+      "pages": "p. 39",
+      "posture": "Stand erect with feet together and arms resting along the sides.",
+      "exercise": "Inhale slowly through the nose while distending the abdomen outward as much as possible. Hold briefly, then release the breath gradually while drawing the abdomen deeply inward and upward until hollow (Uḍḍīyāna bandha, 5 times initially). As the Yogacūḍāmaṇi Upaniṣad declares: through Uḍḍīyāna one conquers weakness like a lion over an elephant."
+    },
+    {
+      "num": 25,
+      "cat": "trunk",
+      "name": "Udara-Śakti-Vikāsaka-2",
+      "rawName": "25. UDARA-SAKTHI-VIKASAKA-2",
+      "purpose": "Developing Abdominal Muscles — 2 (Raised-Chin Bhastrikā)",
+      "pages": "p. 40",
+      "posture": "Stand erect with feet together and raise your chin/neck about 1 inch above normal.",
+      "exercise": "Breathe rapidly and deeply through the nose (bellows effect), distending the abdomen fully on each inhalation and contracting it tightly on each exhalation in steady rhythm (25 times initially)."
+    },
+    {
+      "num": 26,
+      "cat": "trunk",
+      "name": "Udara-Śakti-Vikāsaka-3",
+      "rawName": "26. UDARA-SAKTHI-VIKASAKA-3",
+      "purpose": "Developing Abdominal Muscles — 3 (Head-Back Bhastrikā)",
+      "pages": "p. 41",
+      "posture": "Stand erect with feet together and tilt your head back as far as it will go.",
+      "exercise": "Breathe in and out rapidly through the nose (bellows effect) while alternately distending and contracting the stomach (25 times initially)."
+    },
+    {
+      "num": 27,
+      "cat": "trunk",
+      "name": "Udara-Śakti-Vikāsaka-4",
+      "rawName": "27. UDARA-SAKTHI-VIKASAKA-4",
+      "purpose": "Developing Abdominal Muscles — 4 (Forward-Gaze Bhastrikā)",
+      "pages": "p. 42",
+      "posture": "Stand erect with feet together and fix your gaze on a spot 4 to 5 feet ahead of your toes.",
+      "exercise": "Inhale and exhale sharply through the nose (bellows effect) while actively distending and contracting your abdomen (25 times initially)."
+    },
+    {
+      "num": 28,
+      "cat": "trunk",
+      "name": "Udara-Śakti-Vikāsaka-5",
+      "rawName": "28. UDARA-SAKTHI-VIKASAKA-5",
+      "purpose": "Developing Abdominal Muscles — 5 (Jālandhara Bandha Retention)",
+      "pages": "p. 43",
+      "posture": "Stand erect with feet together.",
+      "exercise": "Pouting your lips, suck air in through the mouth while lowering your chin to press firmly against the sternal notch (Jālandhara bandha). Close your eyes and keep your cheeks puffed while retaining the breath. Then lift the chin and exhale through the nose so slowly and gently that there is zero sound (never blast the breath out violently after long retention). Repeat 5 times initially."
+    },
+    {
+      "num": 29,
+      "cat": "trunk",
+      "name": "Udara-Śakti-Vikāsaka-6",
+      "rawName": "29. UDARA-SAKTHI-VIKASAKA-6",
+      "purpose": "Developing Abdominal Muscles — 6 (60° Trunk Angle)",
+      "pages": "p. 44",
+      "posture": "Stand erect with feet close together, bend the upper trunk forward to a 60° angle, and place hands on your hips with fingers at the back and thumbs pointing forward.",
+      "exercise": "Inhale and exhale sharply through the nose (bellows effect), distending the abdomen on inhalation and drawing it in on exhalation (25 times initially)."
+    },
+    {
+      "num": 30,
+      "cat": "trunk",
+      "name": "Udara-Śakti-Vikāsaka-7",
+      "rawName": "30. UDARA-SAKTI-VIKASAKA-7",
+      "purpose": "Developing Abdominal Muscles — 7 (90° Trunk Angle)",
+      "pages": "p. 45",
+      "posture": "Feet together, hands on hips as in Udara-6, and bend forward from the waist to a horizontal 90° angle.",
+      "exercise": "Inhale and exhale sharply using the bellows method — distending the abdomen when inhaling and contracting it strongly when exhaling (25 times initially)."
+    },
+    {
+      "num": 31,
+      "cat": "trunk",
+      "name": "Udara-Śakti-Vikāsaka-8",
+      "rawName": "31. UDARA-SAKTI-VIKASAKA-8",
+      "purpose": "Developing Abdominal Muscles — 8 (Bāhya-Kumbhaka Pumping at 60°)",
+      "pages": "p. 47",
+      "posture": "Same 60° forward-bent standing posture as Udara-Śakti-Vikāsaka-6.",
+      "exercise": "Exhale completely through the nose, and with the breath completely suspended outside (without inhaling), rapidly distend and contract the abdomen (Agnisāra-style pumping) to your comfortable limit. Inhale slowly, exhale again, and repeat — 5 rounds to begin with."
+    },
+    {
+      "num": 32,
+      "cat": "trunk",
+      "name": "Udara-Śakti-Vikāsaka-9",
+      "rawName": "32. YOGA SUKSMA-VYAYAMA-UDARA-SAKTI-VIKASAKA-9",
+      "purpose": "Developing Abdominal Muscles — 9 (Bāhya-Kumbhaka Pumping at 90°)",
+      "pages": "p. 48",
+      "posture": "Same 90° horizontal forward-bent standing posture as Udara-Śakti-Vikāsaka-7.",
+      "exercise": "Perform the suspended-breath abdominal pumping cycle described in Udara-8: one full breath suspension with rapid abdominal distension and contraction counts as a single round. Repeat 5 rounds initially."
+    },
+    {
+      "num": 33,
+      "cat": "trunk",
+      "name": "Udara-Śakti-Vikāsaka-10 (Nauli)",
+      "rawName": "33. UDARA-SAKTI-VIKASAKA-10 (Nauli)",
+      "purpose": "Developing Abdominal Muscles — 10 (Nauli Churning)",
+      "pages": "p. 49",
+      "posture": "Stand with feet 2 feet apart, hands braced on your knees, and bend forward from the waist to 90°.",
+      "exercise": "Exhale completely and draw the abdomen inward into full Uḍḍīyāna. Stiffen your arms against the thighs so the rectus abdominis column (Nauli) isolates outward, then rotate/churn it right and left in circular waves (5 times initially). Efficacy arises through rectus abdominis contraction, stimulation of the coeliac/autonomic nerve plexuses, and deep abdominal respiration."
+    },
+    {
+      "num": 34,
+      "cat": "trunk",
+      "name": "Kaṭi-Śakti-Vikāsaka-1",
+      "rawName": "34. KATI-SAKTI-VIKASAKA-1",
+      "purpose": "Strengthening the Back & Waist — 1",
+      "pages": "pp. 50–51",
+      "posture": "Feet together, back straight. Posture A: Behind your back, clench your right fist (thumb inside) and grasp the right wrist with your left hand. Posture B: Form a fist with the left hand and grasp the left wrist with the right hand.",
+      "exercise": "Exercise A: Inhale deeply through the nose while bending backward as far as possible and hold briefly; then exhale bending forward to try to touch your knees with your head (5 times initially). Exercise B: Repeat 5 times with the left fist clasped behind the back."
+    },
+    {
+      "num": 35,
+      "cat": "trunk",
+      "name": "Kaṭi-Śakti-Vikāsaka-2",
+      "rawName": "35. KATI-SAKTI-VIKASAKA-2",
+      "purpose": "Strengthening the Back & Waist — 2 (Wide-Stance Fold)",
+      "pages": "p. 52",
+      "posture": "Spread your legs wide apart as far as comfortably possible with hands on hips (fingers to the rear, thumbs in front).",
+      "exercise": "Inhaling, arch backward from the waist as far as you can and maintain briefly; then bend forward while gradually exhaling to bring your head toward the ground between the legs (5 times initially)."
+    },
+    {
+      "num": 36,
+      "cat": "trunk",
+      "name": "Kaṭi-Śakti-Vikāsaka-3",
+      "rawName": "36. KATI-SAKTI-VIKASAKA-3",
+      "purpose": "Strengthening the Back & Waist — 3 (Dynamic Arch & Fold)",
+      "pages": "p. 53",
+      "posture": "Stand erect with feet together and arms hanging freely (do not let hands touch thighs or knees during movement).",
+      "exercise": "Inhaling briskly, arch backward as far as possible; exhaling briskly, bend forward trying to touch your knees with your head without touching thighs or knees with your hands."
+    },
+    {
+      "num": 37,
+      "cat": "trunk",
+      "name": "Kaṭi-Śakti-Vikāsaka-4",
+      "rawName": "37. KATI-SAKTI-VIKASAKA-4",
+      "purpose": "Strengthening the Back & Side Waist — 4 (Lateral Stretch)",
+      "pages": "pp. 54–55",
+      "posture": "Stand erect with feet together (first set), then feet 2 feet apart (second set), arms stretched straight out horizontally sideways.",
+      "exercise": "Keeping arms strictly in a straight line (without dropping or raising them) and without leaning forward or backward, bend the trunk smoothly to the left so the left hand slides toward the calf, return slowly upright, then bend to the right (5 times each side). Repeat 5 times with feet 2 feet apart."
+    },
+    {
+      "num": 38,
+      "cat": "trunk",
+      "name": "Kaṭi-Śakti-Vikāsaka-5",
+      "rawName": "38. KATI-SAKTI-VIKASAKA-5",
+      "purpose": "Strengthening the Back & Torso — 5 (Spinal Twist Swing)",
+      "pages": "p. 56",
+      "posture": "Stand with feet 2 feet apart.",
+      "exercise": "Inhaling quickly, swing your trunk and outstretched arms in a wide semi-circle to the right and exhale; repeat swinging briskly to the left and exhaling (10 times initially). Together, these five waist practices make the spine supple and symmetrical, help correct minor postural deformities, expand the chest, trim excess abdominal fat, and build poised strength."
+    },
+    {
+      "num": 39,
+      "cat": "lower",
+      "name": "Mūlādhāra-Cakra-Śuddhi",
+      "rawName": "39. MULADHARA-CAKRA-SUDDHI",
+      "purpose": "Toning the Root Center & Pelvic Floor",
+      "pages": "p. 57",
+      "posture": "Stand erect with feet together, thighs pressed firmly together, and neck relaxed.",
+      "exercise": "Pressing the buttocks rigidly together, contract and draw up the sphincter muscles of the rectum as if drawing air inward (Mūla Bandha / Aśvinī contraction). Breathing remains normal though intense contraction often suspends the breath and causes the body to tremble (5 minutes initially). Repeat with feet 2–3 inches apart (5 minutes). As the Upaniṣads note, drawing upward of Apāna purifies the excretory channels and replaces sluggishness with tone."
+    },
+    {
+      "num": 40,
+      "cat": "lower",
+      "name": "Upastha tathā Svādhiṣṭhāna-Cakra-Śuddhi",
+      "rawName": "40. UPASTHA TATHA SVADHISTHANA-CAKRA-SUDDHI",
+      "purpose": "Cleansing & Toning Pelvic & Svādhiṣṭhāna Plexuses",
+      "pages": "p. 58",
+      "posture": "Stand erect keeping your feet 1½ feet apart.",
+      "exercise": "With buttocks held rigid, contract and draw upward the muscles of both the rectum and urogenital floor carefully. Breathing pauses naturally and your feet, knees, and thighs may tremble due to concentrated energy expenditure. Stimulates the pelvic centre and hypogastric nerve plexus supplying the lower intestinal tract, pelvic viscera, and sphincters."
+    },
+    {
+      "num": 41,
+      "cat": "lower",
+      "name": "Kuṇḍalinī-Śakti-Vikāsaka",
+      "rawName": "41. KUNDALINI-SAKTI-VIKASAKA",
+      "purpose": "Developing the Power of the Kuṇḍalinī Center",
+      "pages": "pp. 59–60",
+      "posture": "Stand erect with a 2-inch gap between your feet.",
+      "exercise": "Kick/strike your heels briskly onto your buttocks one after the other with force, taking care to set each foot back down onto its exact starting spot (25 times initially). Described as kindling the dormant coiled energy ('three and a half spirals' at the base) revered in Upaniṣadic Yoga texts."
+    },
+    {
+      "num": 42,
+      "cat": "lower",
+      "name": "Jaṅghā-Śakti-Vikāsaka-1",
+      "rawName": "42. JANGHA-SAKTI-VIKASAKA-1",
+      "purpose": "Developing the Thighs — 1 (Synchronized Jumping)",
+      "pages": "pp. 60–61",
+      "posture": "Stand erect with feet together and straight legs.",
+      "exercise": "Exercise A: Inhale through the nose as you jump up throwing both arms straight overhead and landing lightly on your toes with feet wide apart; exhale as you jump back bringing arms down and landing with feet together (do not let arms touch thighs or bend knees). Exercise B: Reverse the breathing — inhale when jumping back down/together and exhale when throwing arms overhead/apart (25 times initially)."
+    },
+    {
+      "num": 43,
+      "cat": "lower",
+      "name": "Jaṅghā-Śakti-Vikāsaka-2",
+      "rawName": "43. JANGHA-SAKTI-VIKASAKA-2",
+      "purpose": "Developing the Thighs — 2 (Chair & Toe-Squat Holds)",
+      "pages": "pp. 62–63",
+      "posture": "Posture A: Feet and knees together, stand erect. Posture B: Feet together with heels raised high on toes, arms stretched sideways.",
+      "exercise": "Exercise A: Inhale and gradually bend the knees with arms extended forward parallel to the floor until thighs are horizontal (keeping heels and toes flat and knees pressed together); hold as long as comfortable, then exhale while rising slowly (or breathe normally until stamina develops). Exercise B: Balancing on toes, inhale, spread knees apart and squat deeply without sitting on heels; hold breath briefly and exhale rising (5 times initially). Builds enduring, shapely legs."
+    },
+    {
+      "num": 44,
+      "cat": "lower",
+      "name": "Jānu-Śakti-Vikāsaka",
+      "rawName": "44. JANU-SAKTHI-VIKASAKA",
+      "purpose": "Strengthening the Knees & Circulation",
+      "pages": "p. 64",
+      "posture": "Stand erect with feet together and upper body held steady and upright.",
+      "exercise": "Kick one foot forward with a brisk snap of the knee, then immediately flex it backward so the heel strikes the buttock while keeping the torso upright (10 times with one leg, then 10 times with the other). Stimulates knee blood circulation, eases rheumatic knee stiffness, and strongly conditions legs for runners and athletes."
+    },
+    {
+      "num": 45,
+      "cat": "lower",
+      "name": "Piṇḍalī-Śakti-Vikāsaka",
+      "rawName": "45. PINDALI-SAKTI-VIKASAKA",
+      "purpose": "Developing the Calves",
+      "pages": "p. 65",
+      "posture": "Stand erect with feet together, hands clenched into fists, and neck relaxed.",
+      "exercise": "Inhaling through the nose, squat deeply as far down as possible keeping heels/feet flat on the ground, knees closed together, and clenched arms held horizontally forward. Holding the breath, stand upright while sweeping your arms through one full circle until elbows bend and fists meet in front of the chest; then exhale sharply while expanding the chest and drawing the arms slightly back."
+    },
+    {
+      "num": 46,
+      "cat": "lower",
+      "name": "Pāda-Mūla-Śakti-Vikāsaka",
+      "rawName": "46. PADA-MULA-SAKTI-VIKASAKA",
+      "purpose": "Developing the Soles & Arch Spring",
+      "pages": "pp. 66–67",
+      "posture": "Stand on your toes with heels and toes kept together, body erect and relaxed.",
+      "exercise": "Exercise A: Putting your weight on the balls of the feet/toes, spring rhythmically up and down keeping heels off the floor and feet together (25 times initially). Exercise B: Balancing on the toes, jump vertically as high as possible using maximum spring from the toes, landing softly on the exact same spot with feet kept together (25 times initially). Strengthens soles and calves and eases stiffness."
+    },
+    {
+      "num": 47,
+      "cat": "lower",
+      "name": "Gulpha-Pāda-Pṛṣṭha-Pāda-Tala-Śakti-Vikāsaka",
+      "rawName": "47. GULPHA-PADA-PRSTHA-PADA-TALA-SAKTI-VIKASAKA",
+      "purpose": "Strengthening Ankles, Insteps & Feet",
+      "pages": "p. 68",
+      "posture": "Stand erect with feet together.",
+      "exercise": "Extend one foot forward about 9 inches off the ground and rotate the ankle in wide circles first right-to-left, then left-to-right (10 times initially), then repeat identically with the other foot. Relieves ankle rheumatism and strengthens both feet and toes."
+    },
+    {
+      "num": 48,
+      "cat": "lower",
+      "name": "Pādāṅguli-Śakti-Vikāsaka",
+      "rawName": "48. PADANGULI-SAKTI-VIKASAKA",
+      "purpose": "Strengthening & Elasticizing the Toes",
+      "pages": "p. 69",
+      "posture": "Stand with feet together, body erect and relaxed, and arms spread straight out sideways for balance.",
+      "exercise": "Keeping the toes held together, rise high to throw your entire body weight onto the tips of your toes and maintain balance in that position as long as possible (3 minutes to begin with). Strengthens the feet, toes, and toe joints, corrects stiffness, increases elasticity, and greatly aids runners and hill-walkers."
+    },
+    {
+      "num": 49,
+      "cat": "rest",
+      "label": "Post-Sequence",
+      "name": "Śavāsana (Corpse Posture)",
+      "rawName": "SHAVASANA — Complete Rest After 48 Exercises",
+      "purpose": "Complete Rest & Normalization of Heartbeat and Breath",
+      "pages": "p. 70 & p. 75",
+      "posture": "Always conclude the 48 Sūkṣma Vyāyāma exercises by lying flat on your back in the 'corpse pose' (Śavāsana) with limbs comfortably relaxed.",
+      "exercise": "Give the entire body complete conscious rest while lying still. It allows blood circulation to flow evenly through every part of the body and deeply refreshes fatigued limbs. Remain quietly in Śavāsana until your breathing and heartbeat have completely returned to normal."
+    }
+  ]
+}

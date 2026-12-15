@@ -1,0 +1,1744 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guided practice · STRED YOGA</title>
+<link rel="canonical" href="https://stredyoga.com/practice.html">
+<link rel="icon" type="image/jpeg" href="images/stred-logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#1a0f1f;--ink:#f6ecdf;--soft:#c9b7c8;--sun:#f3a53a;--pink:#f07aa0;--plum:#4a1f4f;--panel:#25152b;--panel2:#2f1b36;--line:#3c2742}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;margin:0;line-height:1.1}
+button,input,select{font:inherit;color:inherit}
+a{color:inherit}
+.top{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:12px 4vw;padding:12px max(4vw,16px);background:#2a1530;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.logo{font-family:Marcellus,serif;font-size:21px;text-decoration:none;display:flex;gap:10px;align-items:center}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin-left:auto;background:var(--bg);padding:4px;border-radius:999px;max-width:100%}
+.tabs button{border:0;background:transparent;padding:9px 15px;border-radius:999px;font-weight:700;cursor:pointer;white-space:nowrap}
+.tabs button[aria-selected=true]{background:var(--sun);color:#2a1530}
+.main{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(320px,1fr);gap:22px;padding:22px 4vw 40px;padding:22px max(4vw,16px) 40px;max-width:1400px;margin:0 auto}
+@media(max-width:900px){.main{grid-template-columns:minmax(0,1fr)}}
+.stage{background:radial-gradient(circle at 50% 40%,#3a1d3c 0%,#24122a 70%);border-radius:26px;padding:20px;display:flex;flex-direction:column;align-items:center;gap:12px;position:relative;min-height:560px;border:1px solid var(--line)}
+.stage:fullscreen{border-radius:0;justify-content:center}
+.meta{display:flex;justify-content:space-between;width:100%;font-size:14px;color:var(--soft);gap:10px;flex-wrap:wrap}
+.meta b{color:var(--ink)}
+.vis{position:relative;width:380px;width:min(380px,78vw);aspect-ratio:1;display:grid;align-items:center;justify-items:center;place-items:center}
+.stage:fullscreen .vis{width:56vh;width:min(56vh,80vw)}
+.vis svg.ring{position:absolute;top:0;right:0;bottom:0;left:0;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.ring .bgc{fill:none;stroke:rgba(255,255,255,.08);stroke-width:5}
+.ring .fgc{fill:none;stroke:var(--sun);stroke-width:5;stroke-linecap:round}
+.orb{position:absolute;width:74%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 40% 35%,#ffe3a6,#f3a53a 55%,#d9416f);box-shadow:0 0 60px rgba(243,165,58,.45);transform:scale(.55);will-change:transform}
+.orb.hold{box-shadow:0 0 0 10px rgba(240,122,160,.25),0 0 70px rgba(240,122,160,.5)}
+.figbox{position:absolute;width:62%;aspect-ratio:1;border-radius:50%;background:#fff6ea;display:grid;align-items:center;justify-items:center;place-items:center;padding:8%;box-shadow:0 10px 40px rgba(0,0,0,.35)}
+.figbox svg{width:100%;height:100%}
+.figbox .ph{position:absolute;top:11%;left:11%;right:11%;bottom:11%;display:flex;align-items:center;justify-content:center}
+.seq .mini .ph{display:flex;align-items:center;justify-content:center;width:100%;height:100%}
+.figbox .ph img,.seq .mini .ph img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.count{position:relative;font-family:Marcellus,serif;font-size:72px;font-size:clamp(46px,7vw,72px);color:#2a1530;text-shadow:0 1px 0 rgba(255,255,255,.4)}
+.mode-asana .count{position:absolute;bottom:-6px;right:4%;font-size:34px;background:var(--sun);color:#2a1530;border-radius:999px;min-width:74px;text-align:center;padding:2px 12px;text-shadow:none}
+.nost{position:absolute;top:6%;font-weight:700;letter-spacing:.04em;font-size:14px;background:rgba(0,0,0,.35);padding:4px 12px;border-radius:999px}
+.nost:empty{display:none}
+.phase{font-family:Marcellus,serif;font-size:40px;font-size:clamp(28px,4vw,40px);text-align:center}
+.sub{color:var(--soft);text-align:center;max-width:46ch;min-height:2.6em}
+.next{font-size:14px;color:var(--soft)}
+.bar{width:100%;height:6px;background:rgba(255,255,255,.08);border-radius:9px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--sun),var(--pink))}
+.ctrl{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:46px;padding:0 18px;border-radius:999px;border:0;background:rgba(255,255,255,.1);font-weight:700;cursor:pointer}
+.b:hover{background:rgba(255,255,255,.16)}
+.b.main1{background:var(--sun);color:#2a1530;min-width:130px}
+.b:disabled{opacity:.4;cursor:default}
+.b:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.panel{background:var(--panel);border-radius:22px;padding:20px;border:1px solid var(--line);display:flex;flex-direction:column;gap:18px;align-self:start}
+#setP,#setA{display:flex;flex-direction:column;gap:14px}
+.panel h2{font-size:26px}
+.panel h3{font-size:18px;color:var(--sun)}
+.presets{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:var(--panel2);padding:8px 14px;border-radius:999px;cursor:pointer;font-size:14px;font-weight:600}
+.chip[aria-pressed=true]{background:var(--pink);border-color:var(--pink);color:#2a1530}
+.desc{font-size:14.5px;color:var(--soft)}
+.warn{font-size:13.5px;color:#ffc2d4}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.fld{display:grid;gap:4px;font-size:14px;font-weight:600}
+.fld .row{display:flex;align-items:center;gap:8px}
+.fld input[type=range]{flex:1;accent-color:var(--sun)}
+.fld output{min-width:46px;text-align:right;font-variant-numeric:tabular-nums;color:var(--sun)}
+.fld select,.num{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.num{width:72px}
+.tg{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:600;cursor:pointer}
+.tg input{width:18px;height:18px;accent-color:var(--sun)}
+.seq{list-style:none;margin:0;padding:4px;display:grid;gap:8px;max-height:320px;overflow-y:auto;border:1px solid var(--line);border-radius:14px;background:rgba(0,0,0,.14)}
+.seq li{display:grid;grid-template-columns:46px minmax(0,1fr) auto;gap:10px;align-items:center;background:var(--panel2);border-radius:12px;padding:6px 8px}
+.seq li.cur{outline:2px solid var(--sun)}
+.seq .mini{width:46px;height:46px;background:#fff6ea;border-radius:8px;padding:3px}
+.seq .mini svg{width:100%;height:100%}
+.seq b{font-size:14.5px;display:block;line-height:1.2}
+.seq small{color:var(--soft);font-size:12.5px}
+.seq .act{display:flex;gap:4px;align-items:center}
+.ib{border:0;background:rgba(255,255,255,.08);border-radius:8px;width:30px;height:30px;cursor:pointer}
+.ib:hover{background:rgba(255,255,255,.16)}
+.add{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.add select{flex:1 1 190px;min-height:44px;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+.savebar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding-top:4px}
+.savebar input{flex:1 1 160px;min-height:40px;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:6px 10px}
+.savedseq{display:flex;flex-wrap:wrap;gap:6px}
+.savedseq .chip{display:inline-flex;align-items:center;gap:6px;padding:6px 11px;font-size:13px}
+.savedseq .x{opacity:.7;font-weight:800;margin-left:2px}
+.streakpill{font-size:13px;color:var(--sun);background:rgba(243,165,58,.12);border:1px solid rgba(243,165,58,.35);padding:5px 12px;border-radius:999px;font-weight:600}
+.b.iconbtn{min-height:34px;padding:0 10px;font-size:14px;border-radius:10px}
+@media(max-width:520px){
+  .main{padding:14px max(4vw,14px) 28px;gap:16px}
+  .stage{padding:16px 14px;min-height:480px}
+  .ctrl{gap:8px}
+  .ctrl .b{min-height:42px;padding:0 13px;font-size:14px}
+  .ctrl .b.main1{min-width:112px}
+}
+.hint{font-size:13px;color:var(--soft)}
+kbd{background:var(--panel2);border:1px solid var(--line);border-radius:5px;padding:0 5px;font-size:12px}
+/* figures */
+.fig .gr,.pz .gr{stroke:#ecdcc8;stroke-width:2}
+.fig .b{fill:none;stroke:#4a1f4f;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+.pz path{fill:none;stroke:#4a1f4f;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+.fig circle,.pz circle{fill:#d9416f}
+.fig .a{fill:none;stroke:#d9416f;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.fig .o{fill:#f8c165;stroke:#f3a53a;stroke-width:2.5;stroke-linejoin:round}
+.fig .w{fill:none;stroke:#5aa4d6;stroke-width:2.2}
+[hidden]{display:none!important}
+
+/* large screens and smart boards: scale the whole page up so it reads like a laptop */
+@media(min-width:2200px){html{zoom:1.3}}
+@media(min-width:2800px){html{zoom:1.55}}
+@media(min-width:3600px){html{zoom:2}}
+
+/* compat fallbacks */
+.nfg .top>*{margin-right:16px;margin-bottom:16px}.nfg .top>*:last-child{margin-right:0}
+.nfg .logo>*{margin-right:10px}.nfg .logo>*:last-child{margin-right:0}
+.nfg .tabs>*{margin-right:6px}.nfg .tabs>*:last-child{margin-right:0}
+.nfg .stage>*{margin-bottom:12px}.nfg .stage>*:last-child{margin-bottom:0}
+.nfg .meta>*{margin-right:10px;margin-bottom:10px}.nfg .meta>*:last-child{margin-right:0}
+.nfg .ctrl>*{margin-right:10px;margin-bottom:10px}.nfg .ctrl>*:last-child{margin-right:0}
+.nfg .b>*{margin-right:6px}.nfg .b>*:last-child{margin-right:0}
+.nfg .panel>*{margin-bottom:16px}.nfg .panel>*:last-child{margin-bottom:0}
+.nfg .presets>*{margin-right:8px;margin-bottom:8px}.nfg .presets>*:last-child{margin-right:0}
+.nfg .fld .row>*{margin-right:8px}.nfg .fld .row>*:last-child{margin-right:0}
+.nfg .tg>*{margin-right:8px}.nfg .tg>*:last-child{margin-right:0}
+.nfg .seq .act>*{margin-right:4px}.nfg .seq .act>*:last-child{margin-right:0}
+.nfg .add>*{margin-right:8px}.nfg .add>*:last-child{margin-right:0}
+@supports not (width:clamp(1px,1px,1px)){@media(max-width:720px){.count{font-size:46px}.phase{font-size:28px}}}
+@supports not (aspect-ratio:1){.vis{height:380px}.orb{height:74%}.figbox{height:62%}}
+</style>
+<script>
+/* compat: polyfills + flex-gap detection for older browsers (ES5) */
+(function(){
+var d=document.documentElement;
+try{var f=document.createElement('div');f.style.cssText='display:flex;flex-direction:column;row-gap:1px;position:absolute;visibility:hidden';f.appendChild(document.createElement('div'));f.appendChild(document.createElement('div'));d.appendChild(f);if(f.scrollHeight!==1){d.className+=' nfg';}d.removeChild(f);}catch(e){}
+if(!Object.fromEntries){Object.fromEntries=function(it){var o={};Array.prototype.forEach.call(Array.from?Array.from(it):it,function(p){o[p[0]]=p[1];});return o;};}
+if(!Object.entries){Object.entries=function(o){return Object.keys(o).map(function(k){return [k,o[k]];});};}
+if(!Object.values){Object.values=function(o){return Object.keys(o).map(function(k){return o[k];});};}
+if(!Array.prototype.flat){Array.prototype.flat=function(n){n=n===undefined?1:n;return this.reduce(function(a,v){return a.concat(Array.isArray(v)&&n>0?v.flat(n-1):v);},[]);};}
+if(!Array.prototype.includes){Array.prototype.includes=function(x){return this.indexOf(x)!==-1;};}
+if(!String.prototype.includes){String.prototype.includes=function(x,s){return this.indexOf(x,s||0)!==-1;};}
+if(!String.prototype.padStart){String.prototype.padStart=function(n,c){var s=String(this);c=c===undefined?' ':String(c);while(s.length<n){s=c+s;}return s.slice(-n);};}
+if(window.NodeList&&!NodeList.prototype.forEach){NodeList.prototype.forEach=Array.prototype.forEach;}
+if(!Element.prototype.matches){Element.prototype.matches=Element.prototype.webkitMatchesSelector||Element.prototype.msMatchesSelector;}
+if(!Element.prototype.closest){Element.prototype.closest=function(s){var e=this;while(e&&e.nodeType===1){if(e.matches(s)){return e;}e=e.parentNode;}return null;};}
+if(!Element.prototype.append){Element.prototype.append=function(){for(var i=0;i<arguments.length;i++){var a=arguments[i];this.appendChild(typeof a==='string'?document.createTextNode(a):a);}};}
+if(!Element.prototype.remove){Element.prototype.remove=function(){if(this.parentNode){this.parentNode.removeChild(this);}};}
+if(window.Promise&&!Promise.prototype.finally){Promise.prototype.finally=function(f){return this.then(function(v){f();return v;},function(e){f();throw e;});};}
+})();
+</script>
+</head>
+<body>
+<script>
+(function() {
+  var IN = {
+    en: [/neerja/i, /prabhat/i, /aarav/i, /ananya/i, /kavya/i, /kunal/i, /rehaan/i, /rishi/i, /veena/i, /sangeeta/i, /tarik/i, /vani/i, /kiyara/i, /neel/i, /isha/i, /heera/i, /ravi/i, /raveena/i, /aditi/i, /kajal/i, /india/i, /bharat/i, /indic/i],
+    hi: [/swara/i, /madhur/i, /aarav/i, /ananya/i, /kavya/i, /kunal/i, /rehaan/i, /lekha/i, /kalpana/i, /hemant/i, /aditi/i, /kajal/i, /हिन्दी|hindi/i, /india/i],
+    kn: [/sapna/i, /gagan/i, /kannada|ಕನ್ನಡ/i]
+  };
+  var ANY_IN = /neerja|prabhat|aarav|ananya|kavya|kunal|rehaan|rishi|veena|sangeeta|tarik|vani|kiyara|neel|isha|heera|ravi|raveena|aditi|kajal|swara|madhur|arjun|lekha|kalpana|hemant|sapna|gagan|pallavi|valluvar|mohan|shruti|dhwani|niranjan|tanishaa|bhaskar|bashkar|aarohi|manohar|sobhana|midhun|subhasini|sukanya|india|bharat|indic|हिन्दी|ಕನ್ನಡ|தமிழ்|తెలుగు|বাংলা|मराठी|ગુજરાતી|മലയാളം|ਪੰਜਾਬੀ/i;
+  var PREF_K = "stredVoicePref", cachedV = [];
+  function norm(l) {
+    return String(l || "").replace("_", "-").toLowerCase();
+  }
+  function pullVoices() {
+    var ss = window.speechSynthesis;
+    if (!ss) return [];
+    try {
+      var got = ss.getVoices() || [];
+      if (got.length) cachedV = got;
+    } catch (e) {}
+    return cachedV;
+  }
+  function isIndianVoice(v) {
+    var l = norm(v && v.lang), n = (v && v.name) || "";
+    return /-in$/.test(l) || ANY_IN.test(n);
+  }
+  function scoreVoice(v, code, base) {
+    var l = norm(v.lang), n = v.name || "", s = 0, ind = isIndianVoice(v);
+    if (l === code) s = 160;
+    else if (l.slice(0, 2) === base && /-in$/.test(l)) s = 140;
+    else if (base === "en" && l === "hi-in") s = 92;
+    else if (base === "en" && /-in$/.test(l)) s = 76;
+    else if (l.slice(0, 2) === base) s = base === "en" ? (ind ? 95 : 10) : 65;
+    else if (/-in$/.test(l) && base === "hi") s = 22;
+    else return -1;
+    var pref = IN[base] || [];
+    for (var i = 0; i < pref.length; i++) {
+      if (pref[i].test(n)) { s += 38 - i; break; }
+    }
+    if (ind) s += 24;
+    if (/natural|online|neural|enhanced|premium|expressive/i.test(n)) s += 16;
+    if (/google/i.test(n)) s += 8;
+    return s;
+  }
+  window.stredVoicePref = function(name) {
+    if (arguments.length) {
+      try { if (name) localStorage.setItem(PREF_K, name); else localStorage.removeItem(PREF_K); } catch (e) {}
+      return name;
+    }
+    try { return localStorage.getItem(PREF_K) || ""; } catch (e) { return ""; }
+  };
+  window.stredVoices = function(code) {
+    var vs = pullVoices();
+    code = norm(code || "en-in");
+    var base = code.slice(0, 2);
+    if (base === "sa") { base = "hi"; code = "hi-in"; }
+    return vs.slice().sort(function(a, b) {
+      var ai = isIndianVoice(a) ? 1 : 0, bi = isIndianVoice(b) ? 1 : 0;
+      if (ai !== bi) return bi - ai;
+      return scoreVoice(b, code, base) - scoreVoice(a, code, base);
+    });
+  };
+  window.stredVoice = function(code) {
+    var vs = pullVoices();
+    if (!vs.length) return null;
+    code = norm(code || "en-in");
+    var base = code.slice(0, 2);
+    if (base === "sa") { base = "hi"; code = "hi-in"; }
+    var saved = window.stredVoicePref();
+    if (saved) {
+      for (var j = 0; j < vs.length; j++) {
+        if (vs[j].name === saved) {
+          var vl = norm(vs[j].lang);
+          if (vl.slice(0, 2) === base || (base === "en" && /-in$/.test(vl))) return vs[j];
+        }
+      }
+    }
+    var best = null, bs = -1;
+    for (var k = 0; k < vs.length; k++) {
+      var s = scoreVoice(vs[k], code, base);
+      if (s > bs) { bs = s; best = vs[k]; }
+    }
+    return best;
+  };
+  var YOGA_PHON = [
+    [/\bS-?VYASA\b/gi, "Ess Vyaasa"],
+    [/\b[sś]av[aā]sana\b/gi, "Shavaasana"],
+    [/\bpr[aā][nṇ][aā]y[aā]ma\b/gi, "Praanaayaama"],
+    [/\b[aā]sana(s?)\b/gi, "Aasana$1"],
+    [/\bn[aā][dḍ][iī]\s*[sś](?:odh|uddh)[a-z]*/gi, "Naadi Shodhana"],
+    [/\bujj[aā]y[iī]\b/gi, "Ujjaayi"],
+    [/\bbhr[aā]mar[iī]\b/gi, "Bhraamari"],
+    [/\bkap[aā]labh[aā]ti\b/gi, "Kapaalabhaati"],
+    [/\bs[uū]rya\s*namask[aā]r[a]?\b/gi, "Soorya Namaskaar"],
+    [/\btr[aā][tṭ]aka\b/gi, "Traataka"],
+    [/\b(Om|Oṁ|ॐ)\b/g, "Aum"]
+  ];
+  window.stredSpeakText = function(text, code) {
+    var s = String(text || "").replace(/[।॥|]+/g, ", ").replace(/\s*[·•—–]\s*/g, ", ").replace(/\s+/g, " ").trim();
+    if (/^en/i.test(code || "en-IN")) {
+      for (var i = 0; i < YOGA_PHON.length; i++) s = s.replace(YOGA_PHON[i][0], YOGA_PHON[i][1]);
+      s = s.replace(/ā/g, "aa").replace(/Ā/g, "Aa").replace(/ī/g, "ee").replace(/Ī/g, "Ee").replace(/ū/g, "oo").replace(/Ū/g, "Oo").replace(/ṛ/g, "ri").replace(/Ṛ/g, "Ri").replace(/[śṣ]/g, "sh").replace(/[ŚṢ]/g, "Sh").replace(/ñ/g, "ny").replace(/ṅ/g, "ng").replace(/[ṭḍṇ]/g, function(c) { return { "ṭ": "t", "ḍ": "d", "ṇ": "n" }[c]; }).replace(/[ṬḌṆ]/g, function(c) { return { "Ṭ": "T", "Ḍ": "D", "Ṇ": "N" }[c]; }).replace(/[ṁṃ]/g, "m").replace(/ḥ/g, "ha");
+    }
+    return s;
+  };
+  window.stredUtter = function(text, code, rate) {
+    var c = code || "en-IN";
+    var u = new SpeechSynthesisUtterance(window.stredSpeakText(text, c));
+    var v = window.stredVoice(c);
+    u.lang = v ? v.lang : c;
+    if (v) u.voice = v;
+    u.rate = rate || (/^en/i.test(c) ? 0.91 : 0.86);
+    u.pitch = 1.02;
+    return u;
+  };
+  try {
+    if (window.speechSynthesis) {
+      pullVoices();
+      if (window.speechSynthesis.addEventListener) window.speechSynthesis.addEventListener("voiceschanged", pullVoices);
+    }
+  } catch (e) {}
+})();
+</script>
+
+<header class="top">
+  <a class="logo" href="index.html#top"><img src="images/stred-logo.jpg" alt="" width="34" height="34" style="width:34px;height:34px;border-radius:50%;object-fit:cover;border:2px solid var(--sun);flex:none">STRED YOGA · Guided practice</a>
+  <div class="tabs" role="tablist" aria-label="Practice type">
+    <button type="button" role="tab" id="tabP" aria-selected="true" data-m="pranayama">Pranayama</button>
+    <button type="button" role="tab" id="tabA" aria-selected="false" data-m="asana">Asana</button>
+    <button type="button" role="tab" id="tabY" aria-selected="false" data-m="yoganidra">Yog Nidra</button>
+    <button type="button" role="tab" id="tabM" aria-selected="false" data-m="mantras">Sacred Mantra</button>
+  </div>
+</header>
+
+<main class="main">
+  <section class="stage" id="stage" aria-label="Practice player">
+    <div class="meta"><span>Round <b id="mRound">–</b></span><span>Elapsed <b id="mEl">0:00</b> / <b id="mTot">0:00</b></span><span>Left <b id="mLeft">0:00</b></span><button type="button" class="b iconbtn" id="bFull" title="Full screen (F)" aria-label="Toggle full screen">⛶</button></div>
+    <div class="streakpill" id="pStreak" hidden></div>
+    <div class="vis">
+      <svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><circle class="bgc" cx="50" cy="50" r="47"/><circle class="fgc" id="ring" cx="50" cy="50" r="47" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/></svg>
+      <div class="orb" id="orb"></div>
+      <div class="figbox" id="figbox" hidden></div>
+      <div class="nost" id="nost"></div>
+      <div class="count" id="count" aria-hidden="true"></div>
+    </div>
+    <div class="phase" id="phase" aria-live="polite">Ready</div>
+    <p class="sub" id="sub">Choose a practice on the right, set your timings, then press Start.</p>
+    <p class="next" id="next"></p>
+    <div class="bar"><i id="prog"></i></div>
+    <div class="ctrl">
+      <button type="button" class="b" id="bPrev" title="Previous step (←)">⏮ Prev</button>
+      <button type="button" class="b" id="bMinus" title="Take 5 seconds off this step (−)">−5s</button>
+      <button type="button" class="b main1" id="bPlay" title="Start or pause (Space)">▶ Start</button>
+      <button type="button" class="b" id="bPlus" title="Add 5 seconds to this step (+)">+5s</button>
+      <button type="button" class="b" id="bNext" title="Next step (→)">Next ⏭</button>
+      <button type="button" class="b" id="bStop" title="Stop and reset (Esc)">■ Stop</button>
+    </div>
+    <div id="pCamMount" style="width:100%;max-width:560px"></div>
+    <p class="hint">Keys: <kbd>Space</kbd> start or pause, <kbd>←</kbd> <kbd>→</kbd> previous or next, <kbd>+</kbd> <kbd>−</kbd> add or remove 5 seconds, <kbd>F</kbd> full screen.</p>
+  </section>
+
+  <aside class="panel" id="panel">
+    <!-- PRANAYAMA SETTINGS -->
+    <div id="setP">
+      <h2>Pranayama</h2>
+      <div class="presets" id="pPresets" role="group" aria-label="Technique"></div>
+      <p class="desc" id="pDesc"></p>
+      <p class="warn" id="pWarn"></p>
+      <div class="grid2" id="pTimes"></div>
+      <div class="grid2">
+        <label class="fld">Rounds<div class="row"><input type="range" id="pRounds" min="1" max="40" step="1"><output id="oRounds"></output></div></label>
+        <label class="fld">Settle-in time<div class="row"><input type="range" id="pSettle" min="0" max="30" step="1"><output id="oSettle"></output></div></label>
+      </div>
+    </div>
+    <!-- ASANA SETTINGS -->
+    <div id="setA" hidden>
+      <h2>Asana sequence</h2>
+      <div class="presets" id="aPresets" role="group" aria-label="Ready-made sequences"></div>
+      <p class="desc" id="aDesc"></p>
+      <div class="grid2">
+        <label class="fld">Hold each pose<div class="row"><input type="range" id="aHold" min="5" max="180" step="5"><output id="oHold"></output></div></label>
+        <label class="fld">Get-ready time<div class="row"><input type="range" id="aPrep" min="0" max="20" step="1"><output id="oPrep"></output></div></label>
+        <label class="fld">Rounds<div class="row"><input type="range" id="aRounds" min="1" max="12" step="1"><output id="oARounds"></output></div></label>
+        <label class="tg"><input type="checkbox" id="aSides"> Do both sides for one-sided poses</label>
+      </div>
+      <button type="button" class="b" id="aApplyAll" style="justify-self:start">Use this hold time for every pose</button>
+      <h3>Your sequence</h3>
+      <ol class="seq" id="seq"></ol>
+      <div class="add"><select id="aPick" aria-label="Pose to add"></select><button type="button" class="b" id="aAdd">Add pose</button></div>
+      <div class="savebar"><input id="aSeqName" type="text" maxlength="40" placeholder="Name this sequence (e.g. Spine care)" aria-label="Sequence name"><button type="button" class="b" id="aSeqSave">Save sequence</button></div>
+      <div class="savedseq" id="aSavedList"></div>
+    </div>
+    <!-- YOG NIDRA SETTINGS -->
+    <div id="setY" hidden>
+      <h2>Yog Nidra · योग निद्रा</h2>
+      <div class="presets" id="yLangs" role="group" aria-label="Yog Nidra language">
+        <button type="button" class="chip" data-yl="hi" aria-pressed="true">हिन्दी · Hindi (Beginner · 27:28)</button>
+        <button type="button" class="chip" data-yl="en" aria-pressed="false">English (Intermediate · 28:56)</button>
+      </div>
+      <p class="desc" id="yDesc"></p>
+      <div class="grid2">
+        <label class="fld">Playback speed
+          <select id="yRate"><option value="0.9">0.9× slower</option><option value="1" selected>1.0× normal</option><option value="1.1">1.1× brisk</option></select>
+        </label>
+        <label class="fld">Audio duration<output id="yTotOut" style="padding-top:6px;text-align:left">27:28</output></label>
+      </div>
+      <audio id="yAudio" controls preload="metadata" src="audio/yoganidra-hindi.m4a" style="width:100%;height:42px;border-radius:10px;margin-top:8px"></audio>
+      <p class="hint" style="margin-top:8px">Swami Niranjanananda Saraswati · Bihar School of Yoga. Lie flat on your back in Śavāsana, keep eyes gently closed, and remain aware of the voice without falling asleep.</p>
+    </div>
+    <!-- SACRED MANTRA SETTINGS -->
+    <div id="setM" hidden>
+      <h2>Sacred Mantra · पवित्र मंत्र</h2>
+      <div class="presets" id="mTracks" role="group" aria-label="Sacred Mantra track">
+        <button type="button" class="chip" data-mk="gayatri" aria-pressed="true">Gāyatrī Mantra 108 (25:17)</button>
+        <button type="button" class="chip" data-mk="nirvana" aria-pressed="false">Nirvāṇa Ṣaṭkam (39:30)</button>
+        <button type="button" class="chip" data-mk="chants" aria-pressed="false">Sacred Chants Vol. 1 (33:57)</button>
+        <button type="button" class="chip" data-mk="bansuri" aria-pressed="false">Bānsurī Silence Reset (33:27)</button>
+      </div>
+      <p class="desc" id="mDesc"></p>
+      <div class="grid2">
+        <label class="fld">Playback speed
+          <select id="mRate"><option value="0.9">0.9× slower</option><option value="1" selected>1.0× normal</option><option value="1.1">1.1× brisk</option></select>
+        </label>
+        <label class="fld">Track duration<output id="mTotOut" style="padding-top:6px;text-align:left">25:17</output></label>
+      </div>
+      <label class="tg" style="margin-top:6px"><input type="checkbox" id="mLoop"> Repeat selected mantra continuously</label>
+      <audio id="mAudio" controls preload="metadata" src="audio/mantra-gayatri-108.m4a" style="width:100%;height:42px;border-radius:10px;margin-top:8px"></audio>
+      <p class="hint" style="margin-top:8px">Sit comfortably in Sukhāsana or Padmāsana, or rest in Śavāsana, keeping gentle awareness on the sacred vibration.</p>
+    </div>
+    <!-- SOUND -->
+    <div>
+      <h3>Sound and voice</h3>
+      <div class="grid2" style="margin-top:10px">
+        <label class="tg"><input type="checkbox" id="sVoice" checked> Spoken guidance</label>
+        <label class="tg"><input type="checkbox" id="sCount" checked> Count aloud</label>
+        <label class="tg"><input type="checkbox" id="sMantra" checked> Opening prayer (once at start)</label>
+        <label class="fld">Voice language<select id="sLang"><option value="en">English (India)</option><option value="hi">हिन्दी (Hindi)</option></select></label>
+        <label class="fld">Speaker voice<div class="row"><select id="sVoicePick" style="flex:1;min-width:0"></select><button type="button" class="b" id="sVoiceTest" style="min-height:38px;padding:0 12px">Test</button></div></label>
+        <label class="fld">Breath sound<select id="sBreath"><option value="ocean">Soft ocean breath</option><option value="tone">Rising and falling tone</option><option value="off">Off</option></select></label>
+        <label class="tg"><input type="checkbox" id="sBell" checked> Bell between steps</label>
+        <label class="tg"><input type="checkbox" id="sDrone"> Tanpura drone in background</label>
+        <label class="fld">Volume<div class="row"><input type="range" id="sVol" min="0" max="100" step="5"><output id="oVol"></output></div></label>
+      </div>
+    </div>
+    <p class="hint">Your settings are saved on this device. The screen stays awake while a practice is running. Stop at once if you feel dizzy or unwell, and breathe normally.</p>
+  </aside>
+</main>
+
+<script>
+var __defProp = Object.defineProperty;
+var __getOwnPropSymbols = Object.getOwnPropertySymbols;
+var __hasOwnProp = Object.prototype.hasOwnProperty;
+var __propIsEnum = Object.prototype.propertyIsEnumerable;
+var __defNormalProp = (obj, key, value) => key in obj ? __defProp(obj, key, { enumerable: true, configurable: true, writable: true, value }) : obj[key] = value;
+var __spreadValues = (a, b) => {
+  for (var prop in b || (b = {}))
+    if (__hasOwnProp.call(b, prop))
+      __defNormalProp(a, prop, b[prop]);
+  if (__getOwnPropSymbols)
+    for (var prop of __getOwnPropSymbols(b)) {
+      if (__propIsEnum.call(b, prop))
+        __defNormalProp(a, prop, b[prop]);
+    }
+  return a;
+};
+const poses = [
+  { sk: "Tadasana", en: "Mountain pose", cat: "Standing", lvl: "Beginner", d: "M50 27V58M50 58L46 91M50 58L54 91M50 31L44 58M50 31L56 58", h: [50, 19], b: "Improves posture and body awareness; the base of every standing pose.", c: "Feet together, weight even, crown lifting, shoulders soft.", x: "Widen the feet if balance is shaky." },
+  { sk: "Vrikshasana", en: "Tree pose", cat: "Balance", lvl: "Beginner", d: "M50 28V56M50 56V91M50 56L64 68L51 73M50 31L41 17L50 6M50 31L59 17L50 6", h: [50, 21], b: "Builds balance, ankle strength and focus.", c: "Place the foot on the calf or inner thigh, never on the knee. Fix your gaze on one point.", x: "Keep a hand on a wall at first." },
+  { sk: "Utkatasana", en: "Chair pose", cat: "Standing", lvl: "Beginner", d: "M52 91L64 70L42 62L48 33M48 35L60 9", h: [47, 25], b: "Strengthens thighs, glutes and back; warms the whole body.", c: "Sit back as if into a chair, knees behind the toes, chest lifting.", x: "Go less deep with knee pain." },
+  { sk: "Virabhadrasana II", en: "Warrior II", cat: "Standing", lvl: "Beginner", d: "M50 30V56M18 36H82M50 56L30 71L28 91M50 56L80 91", h: [50, 22], b: "Strengthens legs, opens hips and chest, builds stamina.", c: "Front knee over the ankle, arms level, gaze over the front fingers.", x: "Shorten the stance with knee or hip pain." },
+  { sk: "Trikonasana", en: "Triangle pose", cat: "Standing", lvl: "Beginner", d: "M50 58L22 91M50 58L80 91M50 58L30 40M31 42L27 80M31 42L35 8", h: [23, 36], b: "Stretches hamstrings, hips and the side body; tones the waist.", c: "Keep both sides of the waist long; reach out before you reach down.", x: "Rest the hand on a block or shin, not the floor." },
+  { sk: "Adho Mukha Svanasana", en: "Downward-facing dog", cat: "Inversion", lvl: "Beginner", d: "M18 91L34 64L54 40L82 91", h: [29, 72], b: "Lengthens the spine, stretches calves and hamstrings, strengthens arms.", c: "Press the floor away, lift the hips, bend the knees if the back rounds.", x: "Avoid with uncontrolled high blood pressure or late pregnancy." },
+  { sk: "Phalakasana", en: "Plank pose", cat: "Core", lvl: "Beginner", d: "M24 91V65L88 87", h: [17, 60], b: "Builds core, shoulder and arm strength for every flow.", c: "One straight line from head to heels; hands under shoulders.", x: "Lower the knees to the floor to make it easier." },
+  { sk: "Navasana", en: "Boat pose", cat: "Core", lvl: "Intermediate", d: "M50 84L80 52M50 84L31 54M33 60L62 60", h: [27, 46], b: "Strengthens abdominals and hip flexors; improves balance.", c: "Lift the chest, keep the spine long, knees bent until it stays straight.", x: "Skip during pregnancy or with lower-back injury." },
+  { sk: "Bhujangasana", en: "Cobra pose", cat: "Backbend", lvl: "Beginner", d: "M92 91H52Q36 82 34 58M35 64L37 91", h: [34, 50], b: "Strengthens the back, opens the chest, counters long sitting.", c: "Elbows hug in, lift from the upper back, not by pushing the arms straight.", x: "Stay low with back pain; avoid in pregnancy." },
+  { sk: "Setu Bandhasana", en: "Bridge pose", cat: "Backbend", lvl: "Beginner", d: "M21 88L50 62L66 68L70 91M22 91H48", h: [14, 87], b: "Opens chest and hip fronts, strengthens glutes and legs.", c: "Feet hip-width under the knees, press through the heels to lift.", x: "Keep the neck still; avoid with neck injury." },
+  { sk: "Marjaryasana Bitilasana", en: "Cat and cow", cat: "Backbend", lvl: "Beginner", d: "M30 91V58Q50 46 70 58V91H90", h: [22, 63], b: "Mobilises the whole spine and links movement with breath.", c: "Inhale to arch and look up, exhale to round and tuck the chin.", x: "Pad the knees with a folded blanket." },
+  { sk: "Paschimottanasana", en: "Seated forward bend", cat: "Forward fold", lvl: "Beginner", d: "M28 91H92M30 89Q48 70 68 78M52 76L88 86", h: [73, 80], b: "Stretches the back of the body; calms the nervous system.", c: "Fold from the hips with a long spine; bend the knees freely.", x: "Avoid deep folding with a disc injury." },
+  { sk: "Sukhasana", en: "Easy seated pose", cat: "Rest", lvl: "Beginner", d: "M50 39V70M28 84Q50 70 72 84M28 84L72 88M50 45L36 74M50 45L64 74", h: [50, 31], b: "A steady seat for breathing and meditation; opens the hips.", c: "Sit on a folded blanket so the knees drop below the hips.", x: "Use a chair if the knees or hips complain." },
+  { sk: "Balasana", en: "Child's pose", cat: "Rest", lvl: "Beginner", d: "M60 91L74 80Q56 62 36 80M40 80L10 91", h: [31, 84], b: "Releases the back and hips; a resting pose to return to any time.", c: "Knees wide or together, forehead down, breathe into the back.", x: "Place a cushion between heels and hips if needed." },
+  { sk: "Shavasana", en: "Corpse pose", cat: "Rest", lvl: "Beginner", d: "M21 87H90M28 88L48 91", h: [14, 85], b: "Deep relaxation that lets the body absorb the practice.", c: "Lie flat, palms up, feet falling open. Stay 5 to 10 minutes.", x: "Bolster under the knees for a sensitive lower back." }
+];
+const AT = "M50 47V77";
+const AKN = "M50 52L35 66L26 82M50 52L65 66L74 82";
+const ALAP = "M50 52L37 66L46 76M50 52L63 66L54 76";
+const ART = {
+  // ---------- asanas ----------
+  siddha: { t: "Siddhasana", e: "Accomplished pose", d: AT + "M50 78L25 84Q38 90 50 85M50 78L75 84Q62 89 51 81" + AKN, h: [50, 36], a: "M47 31H53" },
+  padma: { t: "Padmasana", e: "Lotus pose", d: AT + "M49 78L24 85L60 77M51 78L76 85L40 77" + AKN, h: [50, 36] },
+  baddhapadma: { t: "Baddha Padmasana", e: "Bound lotus", d: AT + "M49 78L24 85L60 77M51 78L76 85L40 77M50 52L33 62L41 78M50 52L67 62L59 78", h: [50, 36], a: "M45 50L55 50" },
+  bhadra: { t: "Bhadrasana", e: "Auspicious pose", d: AT + "M49 78L23 81L44 88H56L77 81L51 78M50 52L41 70L45 86M50 52L59 70L55 86", h: [50, 36] },
+  mukta: { t: "Muktasana", e: "Free pose", d: AT + "M50 78L25 85Q40 88 47 84M50 78L75 85Q60 88 53 84" + AKN, h: [50, 36] },
+  gupta: { t: "Guptasana", e: "Hidden pose", d: AT + "M50 78L26 84L54 82M50 78L74 84L46 82" + ALAP, h: [50, 36] },
+  swastika: { t: "Swastikasana", e: "Auspicious cross", d: AT + "M49 78L24 86L58 86M51 78L76 86L42 86" + AKN, h: [50, 36] },
+  vira: { t: "Virasana", e: "Hero pose", d: AT + "M49 78L24 85L58 78M51 78L74 84L60 90" + AKN, h: [50, 36] },
+  gomukha: { t: "Gomukhasana", e: "Cow-face pose", d: AT + "M48 78L54 86L28 88M52 78L58 80L74 87M53 48L64 27L54 56M50 52L35 66L53 58", h: [50, 36] },
+  yoga: { t: "Yogasana", e: "Yoga pose", d: AT + "M49 78L24 85L60 77M51 78L76 85L40 77M50 52L36 66L42 80M50 52L64 66L58 80", h: [50, 36], a: "M40 80h4M56 80h4" },
+  simha: { t: "Simhasana", e: "Lion pose", d: AT + "M47 78L36 90H30M53 78L64 90H70M50 52L37 68L33 80M50 52L63 68L67 80", h: [50, 36], a: "M28 80l3 -4M31 82l4 -3M72 80l-3 -4M69 82l-4 -3M50 40v5M40 30l-4 -3M60 30l4 -3" },
+  vajra: { t: "Vajrasana", e: "Thunderbolt pose", d: "M40 80L42 48M40 80L74 86L40 90L32 88M42 54L58 70L68 82", h: [43, 40] },
+  kurma: { t: "Kurmasana", e: "Tortoise pose", d: "M40 80L42 48M40 80L72 88L44 91M42 54L54 70L64 84", h: [43, 40], a: "M36 91l6 -4M42 91l-6 -4" },
+  mandu: { t: "Mandukasana", e: "Frog pose", d: AT + "M47 78L28 84L44 90M53 78L72 84L56 90" + AKN, h: [50, 36] },
+  uttanamanduka: { t: "Uttana Mandukasana", e: "Raised frog", d: AT + "M47 78L28 84L44 90M53 78L72 84L56 90M50 52L34 40L46 30M50 52L66 40L54 30", h: [50, 36] },
+  vrisha: { t: "Vrishasana", e: "Bull pose", d: AT + "M48 78L44 90L30 90M52 78L74 82L56 88" + AKN, h: [50, 36] },
+  goraksha: { t: "Gorakshasana", e: "Pose of Gorakshanath", d: AT + "M49 78L23 82L46 72M51 78L77 82L54 72M50 52L44 68L48 72M50 52L56 68L52 72", h: [50, 36], a: "M46 72h8" },
+  paschimottana: { t: "Paschimottanasana", e: "Back stretch", d: "M26 88H90M28 86Q46 66 68 76M50 74L86 86", h: [74, 80] },
+  dhanuraHYP: { t: "Dhanurasana (archer)", e: "Bow pose, Hatha Pradipika", d: "M30 88H88M30 86L37 56M30 86L62 72L50 44M37 58L50 46M37 60L84 86", h: [34, 47] },
+  dhanura: { t: "Dhanurasana", e: "Bow pose, Gheranda", d: "M30 74Q48 90 68 76L84 64L74 50M34 72L72 52", h: [25, 64] },
+  ushtra: { t: "Ushtrasana", e: "Camel pose, Gheranda", d: "M28 84Q46 90 64 86L84 84L74 62M34 82L72 64", h: [22, 80], a: "M54 92Q58 88 62 92" },
+  matsyendra: { t: "Matsyendrasana", e: "Spinal twist", d: AT + "M49 78L26 85L56 84M51 78L67 60L62 90M50 52L68 62L74 78M50 52L34 64L36 80", h: [50, 36], a: "M57 36h5" },
+  matsya: { t: "Matsyasana", e: "Fish pose", d: "M30 86Q48 64 70 82M70 82L88 78L78 88M38 74L28 70L22 80", h: [22, 86] },
+  kukkuta: { t: "Kukkutasana", e: "Cockerel pose", d: "M50 40V66M49 66L24 70L60 62M51 66L76 70L40 62M50 44L37 56L37 91M50 44L63 56L63 91", h: [50, 30] },
+  uttanakurma: { t: "Uttana Kurmasana", e: "Raised tortoise", d: "M24 86H56M56 86L68 70L58 64L54 74L66 76M30 84L40 72L28 70", h: [22, 80] },
+  mayura: { t: "Mayurasana", e: "Peacock pose", d: "M16 72L82 68M48 91V72M56 91V72", h: [88, 64], a: "M52 75q4 3 8 0" },
+  utkata: { t: "Utkatasana", e: "Squat on the toes", d: "M44 80L46 48M44 80L68 74L64 90M46 54L62 70L66 74", h: [47, 40], a: "M58 90h10" },
+  sankata: { t: "Sankatasana", e: "Dangerous pose", d: "M50 30V58M50 58L44 74L52 91M50 58L60 70L42 78L48 84M50 34L40 54L50 66M50 34L60 54L46 66", h: [50, 22] },
+  garuda: { t: "Garudasana", e: "Eagle pose", d: "M50 30V58M50 58L46 75L50 91M50 58L60 70L42 76L52 82M50 34L40 48L52 54M50 34L60 46L44 54", h: [50, 22] },
+  vriksha: { t: "Vrikshasana", e: "Tree pose", d: "M50 30V58M50 58V91M50 58L64 70L51 75M50 34L41 18L50 7M50 34L59 18L50 7", h: [50, 23] },
+  shalabha: { t: "Shalabhasana", e: "Locust pose", d: "M22 86L60 86L86 66M36 86L58 90", h: [16, 80] },
+  makara: { t: "Makarasana", e: "Crocodile pose", d: "M30 88H90M32 86L22 76L32 72", h: [22, 84] },
+  bhujanga: { t: "Bhujangasana", e: "Cobra pose", d: "M92 88H52Q36 80 34 58M35 64L38 88", h: [34, 50] },
+  shava: { t: "Shavasana", e: "Corpse pose", d: "M22 86H90M30 86L48 90", h: [14, 84] },
+  // ---------- pranayama ----------
+  nadi: { t: "Nadi shodhana", e: "Alternate-nostril breathing", d: AT + "M49 78L24 85L60 77M51 78L76 85L40 77M50 52L64 64L54 42M50 52L35 66L26 82", h: [50, 36], a: "M40 38H30M33 35L30 38L33 41" },
+  surya: { t: "Surya bhedana", e: "Right-nostril breath", d: AT + "M49 78L24 85L60 77M51 78L76 85L40 77M50 52L64 64L55 42M50 52L35 66L26 82", h: [50, 36], a: "M60 38H70M67 35L70 38L67 41M73 30l3 -3M76 36h4M73 44l3 3" },
+  ujjayi: { t: "Ujjayi", e: "Victorious breath", d: AT + "M49 78L24 85L60 77M51 78L76 85L40 77" + AKN, h: [50, 36], a: "M45 47q5 4 10 0M42 50q8 6 16 0" },
+  shitali: { t: "Shitali and Sitkari", e: "Cooling breaths", d: AT + "M49 78L24 85L60 77M51 78L76 85L40 77" + AKN, h: [50, 36], a: "M50 40v6M50 52V46M47 49L50 46L53 49M60 24q4 -4 0 -8M66 26q4 -4 0 -8" },
+  bhastrika: { t: "Bhastrika", e: "Bellows breath", d: AT + "M49 78L24 85L60 77M51 78L76 85L40 77" + AKN, h: [50, 36], a: "M40 66h-8M35 63l-3 3l3 3M60 66h8M65 63l3 3l-3 3" },
+  bhramari: { t: "Bhramari", e: "Humming-bee breath", d: AT + "M49 78L24 85L60 77M51 78L76 85L40 77M50 52L36 50L43 36M50 52L64 50L57 36", h: [50, 36], a: "M66 24q3 -4 6 0t6 0t6 0M16 24q3 -4 6 0t6 0t6 0" },
+  murchha: { t: "Murchha", e: "Fainting breath (with chin lock)", d: "M50 49V77M49 78L24 85L60 77M51 78L76 85L40 77" + AKN, h: [50, 41], a: "M40 26h20" },
+  plavini: { t: "Plavini", e: "Floating breath", d: "M18 76H82M24 74L22 66", h: [14, 72], a: "M46 76a10 7 0 1 0 0 -0.1M8 84q6 -4 12 0t12 0t12 0t12 0t12 0t12 0t12 0" },
+  kevala: { t: "Kevala kumbhaka", e: "Effortless retention", d: AT + "M49 78L24 85L60 77M51 78L76 85L40 77" + ALAP, h: [50, 36], a: "M22 46a30 30 0 0 1 56 0" },
+  // ---------- mudras and bandhas ----------
+  mahamudra: { t: "Maha Mudra", e: "Great seal", d: "M30 88H88M30 86L42 92M30 86L44 58M44 62L84 84", h: [48, 51], a: "M52 58l-4 2" },
+  mahabandha: { t: "Maha Bandha", e: "Great lock", d: "M36 84L40 50M36 84L68 86L44 90M36 84L22 88M40 56L56 70L64 82", h: [44, 43], a: "M48 46l-4 3M30 84h8" },
+  mahavedha: { t: "Maha Vedha", e: "Great piercing", d: "M38 76L40 46M38 76L68 80L44 84M40 52L30 70L30 91M40 52L52 70L52 91", h: [43, 38], a: "M38 82v6M35 85l3 3l3 -3" },
+  jalandhara: { t: "Jalandhara Bandha", e: "Chin lock", d: "M50 49V77M49 78L24 85L60 77M51 78L76 85L40 77" + AKN, h: [50, 41], a: "M44 50q6 3 12 0" },
+  uddiyana: { t: "Uddiyana Bandha", e: "Abdominal lift", d: "M42 91L44 60L56 34M44 60L56 91M54 38L64 58L60 64", h: [62, 26], a: "M50 50q-6 6 0 12M48 56l2 -6l3 5" },
+  mula: { t: "Mula Bandha", e: "Root lock", d: AT + "M50 78L25 84Q38 90 50 85M50 78L75 84Q62 89 51 81" + AKN, h: [50, 36], a: "M50 92v-6M47 89l3 -3l3 3" },
+  khechari: { t: "Khechari Mudra", e: "Tongue to the palate", d: "M40 80L42 48M40 80L74 86L40 90M42 54L58 70L68 82", h: [43, 40], a: "M58 30q6 6 -4 10M66 24q10 10 -6 18" },
+  viparita: { t: "Viparita Karani", e: "Reversed action", d: "M26 88L42 86L44 60L46 18M42 86L54 80L46 70", h: [18, 84] },
+  shaktichalana: { t: "Shakti Chalana", e: "Stirring the power", d: "M40 80L42 48M40 80L74 86L40 90M42 54L56 70L74 86", h: [43, 40], a: "M50 72a6 5 0 1 1 -0.1 0" },
+  shambhavi: { t: "Shambhavi Mudra", e: "Gaze of Shiva", d: AT + "M49 78L24 85L60 77M51 78L76 85L40 77" + AKN, h: [50, 36], a: "M45 30q5 -4 10 0M50 22v-8M44 18l-3 -4M56 18l3 -4" },
+  shanmukhi: { t: "Shanmukhi (Yoni) Mudra", e: "Closing the six gates", d: AT + "M49 78L24 85L60 77M51 78L76 85L40 77M50 52L36 54L44 36M50 52L64 54L56 36", h: [50, 36] },
+  tadagi: { t: "Tadagi Mudra", e: "Tank seal", d: "M26 88H90M28 86Q46 66 68 76M50 74L86 86", h: [74, 80], a: "M46 80q4 4 10 2" },
+  kaki: { t: "Kaki Mudra", e: "Crow beak breath", d: AT + "M49 78L24 85L60 77M51 78L76 85L40 77" + AKN, h: [50, 36], a: "M50 42v2M50 52v-4M47 49l3 -3l3 3" },
+  // ---------- shatkarma ----------
+  neti: { t: "Neti", e: "Nasal cleansing", d: AT + "M47 78L28 84M53 78L72 84M50 52L62 60L56 42M50 52L38 60L44 42", h: [50, 36], o: "M48 38C40 46 42 56 50 46", a: "M56 40C62 46 58 52 56 42" },
+  jalaneti: { t: "Jala Neti", e: "Water nasal wash", d: "M38 91L42 60M42 60L58 91M42 64L64 46", h: [46, 48], o: "M64 46l6 -6h10l-4 8z", w: "M42 54v12M40 66v6" },
+  dhauti: { t: "Dhauti", e: "Cleansing the stomach", d: "M40 80L42 48M40 80L74 86L40 90M42 54L58 60L58 44", h: [43, 40], o: "M48 42Q56 44 58 44L58 30" },
+  basti: { t: "Basti", e: "Colon cleansing", d: "M44 80L46 48M44 80L68 74L64 90M46 54L62 70L66 74", h: [47, 40], w: "M8 82q6 -4 12 0t12 0t12 0t12 0t12 0t12 0t12 0t12 0" },
+  nauli: { t: "Nauli", e: "Abdominal churning", d: "M36 91L38 62L34 40M38 62L54 91M34 44L52 58L56 66M34 44L50 58", h: [34, 32], a: "M44 54v10M47 52v4" },
+  trataka: { t: "Trataka", e: "Steady gazing", d: AT + "M49 78L24 85L60 77M51 78L76 85L40 77" + AKN, h: [50, 36], o: "M86 90V74M84 70q2 -6 2 -6q2 3 2 6z", a: "M57 36L80 68" },
+  kapalabhati: { t: "Kapalabhati", e: "Skull-shining breath", d: AT + "M49 78L24 85L60 77M51 78L76 85L40 77" + AKN, h: [50, 36], a: "M44 64h-8M39 61l-3 3l3 3M56 64h8M61 61l3 3l-3 3M42 26l-3 -4M50 22v-5M58 26l3 -4" }
+};
+const AREF = { "siddha": { "hyp": "1.37", "shiva-samhita": "3.85", "hatha-ratnavali": "3.25", "gheranda": "2.7–8" }, "padma": { "hyp": "1.46", "shiva-samhita": "3.87", "hatha-ratnavali": "3.34", "gheranda": "2.7–8" }, "baddhapadma": { "hyp": "1.46", "gheranda": "2.7–8" }, "bhadra": { "hyp": "1.55", "hatha-ratnavali": "3.30", "gheranda": "2.9" }, "mukta": { "gheranda": "2.10–11" }, "gupta": { "gheranda": "2.20" }, "swastika": { "hyp": "1.21", "shiva-samhita": "3.95", "hatha-ratnavali": "3.52", "gheranda": "2.13" }, "vira": { "hyp": "1.23", "gheranda": "2.17" }, "gomukha": { "hyp": "1.22", "gheranda": "2.15–16" }, "yoga": { "gheranda": "2.43–44" }, "simha": { "hyp": "1.52", "hatha-ratnavali": "3.33", "gheranda": "2.14" }, "vajra": { "hatha-ratnavali": "3.27", "gheranda": "2.12" }, "kurma": { "hyp": "1.24", "gheranda": "2.32" }, "mandu": { "gheranda": "2.34" }, "uttanamanduka": { "gheranda": "2.35" }, "vrisha": { "gheranda": "2.38" }, "goraksha": { "hyp": "1.56", "gheranda": "2.24–25" }, "paschimottana": { "hatha-ratnavali": "3.66", "hyp": "1.30", "gheranda": "2.26–27" }, "dhanuraHYP": { "hyp": "1.27" }, "dhanura": { "hatha-ratnavali": "3.51", "gheranda": "2.18" }, "ushtra": { "gheranda": "2.41" }, "matsyendra": { "hyp": "1.28", "hatha-ratnavali": "3.57", "gheranda": "2.22" }, "matsya": { "gheranda": "2.21" }, "kukkuta": { "hyp": "1.25", "hatha-ratnavali": "3.73", "gheranda": "2.30–31" }, "uttanakurma": { "hyp": "1.26", "gheranda": "2.33" }, "mayura": { "hyp": "1.32", "hatha-ratnavali": "3.42", "gheranda": "2.29" }, "utkata": { "gheranda": "2.26–27" }, "sankata": { "gheranda": "2.28" }, "garuda": { "gheranda": "2.37" }, "vriksha": { "gheranda": "2.36" }, "shalabha": { "gheranda": "2.39" }, "makara": { "gheranda": "2.40" }, "bhujanga": { "gheranda": "2.42" }, "shava": { "hatha-ratnavali": "3.76", "hyp": "1.34", "gheranda": "2.19" }, "nadi": { "hyp": "2.7", "gheranda": "5.38–39" }, "surya": { "hyp": "2.48", "hatha-ratnavali": "2.10", "gheranda": "5.60–61" }, "ujjayi": { "hyp": "2.51", "hatha-ratnavali": "2.13", "gheranda": "5.72" }, "shitali": { "hyp": "2.54", "hatha-ratnavali": "2.16", "gheranda": "5.75–76" }, "bhastrika": { "hyp": "2.59", "hatha-ratnavali": "2.22", "gheranda": "5.78–79" }, "bhramari": { "hyp": "2.68", "hatha-ratnavali": "2.26", "gheranda": "5.80–81" }, "murchha": { "hyp": "2.69", "hatha-ratnavali": "2.27", "gheranda": "5.85–86" }, "plavini": { "hyp": "2.70" }, "kevala": { "hyp": "2.72", "hatha-ratnavali": "2.28", "gheranda": "5.97" }, "mahamudra": { "hyp": "3.10", "shiva-samhita": "4.16", "hatha-ratnavali": "2.36", "gheranda": "3.6–7" }, "mahabandha": { "hyp": "3.19", "shiva-samhita": "4.21", "hatha-ratnavali": "2.43", "gheranda": "3.18–19" }, "mahavedha": { "hyp": "3.26", "shiva-samhita": "4.23", "hatha-ratnavali": "2.48", "gheranda": "3.21–22" }, "jalandhara": { "hyp": "3.70", "shiva-samhita": "4.38", "hatha-ratnavali": "2.7", "gheranda": "3.12" }, "uddiyana": { "hyp": "3.55", "shiva-samhita": "4.48", "hatha-ratnavali": "2.7", "gheranda": "3.10" }, "mula": { "hyp": "3.61", "shiva-samhita": "4.41", "hatha-ratnavali": "2.58", "gheranda": "3.14–15" }, "khechari": { "hyp": "3.32", "shiva-samhita": "4.31", "hatha-ratnavali": "2.128", "gheranda": "3.27" }, "viparita": { "hyp": "3.78", "shiva-samhita": "4.45", "hatha-ratnavali": "2.74", "gheranda": "3.33–35" }, "shaktichalana": { "hyp": "3.104", "shiva-samhita": "4.53", "hatha-ratnavali": "2.118", "gheranda": "3.52" }, "shambhavi": { "hyp": "4.36", "hatha-ratnavali": "4.27", "gheranda": "3.64" }, "shanmukhi": { "shiva-samhita": "4.1", "gheranda": "3.37–42" }, "tadagi": { "gheranda": "3.61" }, "kaki": { "gheranda": "3.86" }, "neti": { "hyp": "2.29", "hatha-ratnavali": "1.40", "gheranda": "1.50" }, "dhauti": { "hyp": "2.24", "hatha-ratnavali": "1.38", "gheranda": "1.40" }, "basti": { "hyp": "2.26", "hatha-ratnavali": "1.43", "gheranda": "1.46" }, "nauli": { "hyp": "2.33", "hatha-ratnavali": "1.33", "gheranda": "1.52" }, "trataka": { "hyp": "2.31", "hatha-ratnavali": "1.54", "gheranda": "1.53" }, "kapalabhati": { "hyp": "2.35", "gheranda": "1.15" } };
+const AK = Object.keys(ART);
+AK.forEach((k, i) => {
+  ART[k].c = i < AK.indexOf("nadi") ? "asana" : i < AK.indexOf("mahamudra") ? "prana" : i < AK.indexOf("neti") ? "mudra" : "kriya";
+});
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+const fig = (k) => {
+  const a = ART[k];
+  return `<svg class="fig" viewBox="0 0 100 100" aria-hidden="true"><line class="gr" x1="4" y1="92" x2="96" y2="92"/>${a.w ? `<path class="w" d="${a.w}"/>` : ""}<path class="b" d="${a.d}"/>${a.o ? `<path class="o" d="${a.o}"/>` : ""}<circle cx="${a.h[0]}" cy="${a.h[1]}" r="7"/>${a.a ? `<path class="a" d="${a.a}"/>` : ""}</svg>`;
+};
+const pz = (d, h) => `<svg class="pz" viewBox="0 0 100 100" aria-hidden="true"><line class="gr" x1="4" y1="92" x2="96" y2="92"/><path d="${d}"/><circle cx="${h[0]}" cy="${h[1]}" r="6"/></svg>`;
+const SIDED = /* @__PURE__ */ new Set(["Vrikshasana", "Virabhadrasana II", "Trikonasana", "Ashwa Sanchalanasana", "Gomukhasana", "Matsyendrasana", "Garudasana", "vriksha", "gomukha", "matsyendra", "garuda", "dhanuraHYP", "vrisha"]);
+const LIB = {};
+poses.forEach((p) => {
+  LIB["p:" + p.sk] = { n: p.sk, e: p.en, cue: p.c, svg: pz(p.d, p.h), side: SIDED.has(p.sk) };
+});
+const EXTRA = [
+  ["Pranamasana", "Prayer pose", "Stand tall, palms together at the heart, shoulders soft.", "M50 27V58M50 58L46 91M50 58L54 91M50 32L41 42L50 45M50 32L59 42L50 45", [50, 19]],
+  ["Hasta Uttanasana", "Raised arms", "Reach the arms up, lift the chest and gently arch back.", "M50 30V58M50 58L46 91M50 58L54 91M50 33L43 8M50 33L57 8", [50, 22]],
+  ["Hasta Padasana", "Standing forward fold", "Fold from the hips, palms beside the feet, bend the knees if needed.", "M48 91L50 56M52 91L50 56M50 56L45 80M47 64L44 91", [44, 86]],
+  ["Ashwa Sanchalanasana", "Low lunge", "One foot forward between the hands, back knee down, chest lifting.", "M42 70L28 72L28 91M42 70L70 88L90 91M42 70L36 44M37 50L24 90", [34, 36]],
+  ["Ashtanga Namaskara", "Eight-limbed salute", "Knees, chest and chin to the floor, hips lifted.", "M90 91L75 91L62 76L40 87M44 85L46 74L48 91", [31, 86]]
+];
+EXTRA.forEach(([n, e, c, d, h]) => {
+  LIB["p:" + n] = { n, e, cue: c, svg: pz(d, h), side: SIDED.has(n) };
+});
+Object.keys(ART).forEach((k) => {
+  if (ART[k].c !== "asana") return;
+  const a = ART[k];
+  LIB["a:" + k] = { n: a.t, e: a.e, cue: a.e + ". Keep the breath slow and steady.", svg: fig(k), side: SIDED.has(k) };
+});
+const STUDIO_ASANAS = [
+  ["ardha_chakrasana", "Ardha Cakrāsana", "Half-wheel standing backbend", "Support lower back, lift chest and gently arch back.", "ardha-chakrasana", false],
+  ["dandasana", "Daṇḍāsana", "Seated staff pose", "Sit upright, legs straight, palms beside hips.", "dandasana", false],
+  ["supta_vajra", "Supta Vajrāsana", "Reclining thunderbolt", "Lower back gently onto elbows from Vajrāsana.", "supta-vajrasana", false],
+  ["uttana_pada", "Uttāna Pādāsana", "Raised legs pose", "Lift straight legs evenly while pressing lower back softly.", "uttana-padasana", false],
+  ["urdhva_mukha", "Ūrdhva Mukha Śvānāsana", "Upward-facing dog", "Lift thighs and chest clear of the floor on straight arms.", "urdhva-mukha-svanasana", false],
+  ["chakrasana", "Cakrāsana", "Wheel pose", "Press palms and feet evenly to arch into a full wheel.", "chakrasana", false],
+  ["hanumanasana", "Hanumānāsana", "Monkey split pose", "Slide smoothly into front split with long spine and steady breath.", "hanumanasana", true],
+  ["tittibhasana", "Ṭiṭṭibhāsana", "Firefly pose", "Balance hips cleanly on palms with straight legs extended ahead.", "tittibhasana", false],
+  ["handstand", "Adho Mukha Vṛkṣāsana", "Handstand pose", "Stack wrists, shoulders and hips cleanly overhead.", "adho-mukha-vrikshasana", false],
+  ["hamsasana", "Haṁsāsana", "Swan pose", "Tuck elbows lightly under ribs with wrists turned back.", "hamsasana", false],
+  ["bakasana", "Bakāsana (Kākāsana)", "Crane / crow pose", "Rest knees high on triceps, lean ahead and lift feet calmly.", "bakasana", false],
+  ["purnabhujanga", "Pūrṇa Bhujaṅgāsana", "King cobra backbend", "Arch smoothly drawing toes toward crown without strain.", "purnabhujangasana", false],
+  ["vrischikasana", "Vṛścikāsana", "Scorpion balance", "Hold inverted balance while curving toes smoothly toward crown.", "vrischikasana", false],
+  ["purna_dhanura", "Pūrṇa Dhanurāsana", "Full overhead bow", "Flip elbows up and catch toes in a balanced prone arch.", "purna-dhanurasana", false]
+];
+STUDIO_ASANAS.forEach(([id, n, e, cue, slug, side]) => {
+  LIB["c:" + id] = { n, e, cue, svg: `<picture class="ph"><img src="images/asana/t/${slug}.jpg" alt="${n}" decoding="async"></picture>`, side };
+});
+const PHOTO = {
+  "p:Tadasana": "tadasana", "p:Vrikshasana": "vrikshasana", "p:Phalakasana": "phalakasana", "p:Ashwa Sanchalanasana": "ashwa-sanchalanasana", "p:Balasana": "shashankasana", "p:Shavasana": "shavasana",
+  "p:Pranamasana": "pranamasana", "p:Hasta Uttanasana": "hasta-uttanasana", "p:Hasta Padasana": "padahastasana", "p:Bhujangasana": "bhujangasana", "p:Adho Mukha Svanasana": "adho-mukha-svanasana", "p:Virabhadrasana II": "virabhadrasana-2", "p:Trikonasana": "trikonasana", "p:Navasana": "naukasana", "p:Setu Bandhasana": "setu-bandhasana", "p:Paschimottanasana": "paschimottanasana",
+  "a:padma": "padmasana", "a:baddhapadma": "baddha-padmasana", "a:bhadra": "baddha-konasana", "a:gomukha": "gomukhasana", "a:simha": "simhasana", "a:vajra": "vajrasana", "a:paschimottana": "paschimottanasana", "a:dhanuraHYP": "akarna-dhanurasana", "a:dhanura": "dhanurasana", "a:mayura": "mayurasana", "a:bhujanga": "bhujangasana",
+  "a:mandu": "mandukasana", "a:uttanamanduka": "uttana-mandukasana", "a:matsyendra": "ardha-matsyendrasana", "a:kurma": "kurmasana", "a:vriksha": "vrikshasana", "a:makara": "makarasana", "a:shava": "shavasana", "a:viparita": "viparita-karani"
+};
+const JPG_ONLY = /* @__PURE__ */ new Set(["tadasana", "vrikshasana", "phalakasana", "ashwa-sanchalanasana", "shashankasana", "shavasana", "mandukasana", "uttana-mandukasana", "ardha-matsyendrasana", "kurmasana", "makarasana", "viparita-karani"]);
+Object.keys(PHOTO).forEach((k) => {
+  const sl = PHOTO[k];
+  if (LIB[k]) {
+    LIB[k].svg = JPG_ONLY.has(sl)
+      ? `<picture class="ph"><img src="images/asana/t/${sl}.jpg" alt="" decoding="async"></picture>`
+      : `<picture class="ph"><source type="image/webp" srcset="images/asana/t/${sl}.webp"><img src="images/asana/${sl}.jpg" alt="" decoding="async"></picture>`;
+  }
+});
+const L = (k) => LIB[k] || { n: k, e: "", cue: "", svg: "", side: false };
+const APRESETS = {
+  morning: { t: "Morning flow", d: "A gentle 15-minute wake-up for every body: standing, balance, backbends and rest.", hold: 30, prep: 5, rounds: 1, sides: true, seq: [["p:Tadasana", 30], ["p:Utkatasana", 30], ["p:Virabhadrasana II", 30], ["p:Trikonasana", 30], ["p:Vrikshasana", 30], ["p:Adho Mukha Svanasana", 40], ["p:Phalakasana", 20], ["p:Bhujangasana", 30], ["p:Marjaryasana Bitilasana", 40], ["p:Paschimottanasana", 45], ["p:Shavasana", 120]] },
+  studio: { t: "Studio Complete Flow", d: "Standing, balance, core, backbends and twists featuring studio photographs.", hold: 30, prep: 5, rounds: 1, sides: true, seq: [["p:Tadasana", 25], ["p:Vrikshasana", 30], ["c:ardha_chakrasana", 20], ["p:Ashwa Sanchalanasana", 25], ["p:Phalakasana", 25], ["c:urdhva_mukha", 20], ["c:chakrasana", 20], ["a:matsyendra", 35], ["a:makara", 40], ["p:Shavasana", 90]] },
+  surya: { t: "Surya Namaskar", d: "The twelve Sun Salutation steps, one breath each. Raise the hold to move slower.", hold: 5, prep: 0, rounds: 6, sides: false, seq: [["p:Pranamasana", 5], ["p:Hasta Uttanasana", 5], ["p:Hasta Padasana", 5], ["p:Ashwa Sanchalanasana", 5], ["p:Phalakasana", 5], ["p:Ashtanga Namaskara", 5], ["p:Bhujangasana", 5], ["p:Adho Mukha Svanasana", 5], ["p:Ashwa Sanchalanasana", 5], ["p:Hasta Padasana", 5], ["p:Hasta Uttanasana", 5], ["p:Tadasana", 5]] },
+  hatha: { t: "Classical hatha seats", d: "Seated postures from the Hatha Yoga Pradipika, held longer for steadiness.", hold: 60, prep: 8, rounds: 1, sides: true, seq: [["a:swastika", 60], ["a:vajra", 60], ["a:gomukha", 45], ["a:simha", 30], ["a:bhadra", 60], ["a:paschimottana", 60], ["a:matsyendra", 45], ["a:padma", 90], ["a:shava", 120]] },
+  evening: { t: "Evening calm", d: "Slow, low and quiet poses to unwind before sleep.", hold: 60, prep: 6, rounds: 1, sides: true, seq: [["p:Sukhasana", 60], ["p:Marjaryasana Bitilasana", 60], ["p:Setu Bandhasana", 45], ["p:Paschimottanasana", 90], ["p:Shavasana", 240]] },
+  custom: { t: "My sequence", d: "Build your own: add poses below, set each hold, and reorder with the arrows.", hold: 30, prep: 5, rounds: 1, sides: true, seq: [] }
+};
+const PP = {
+  calm: { t: "Calm breathing", d: "Longer out-breath than in-breath. Relaxes the nervous system in a few minutes.", in: 4, hi: 0, out: 6, ho: 0, r: 10, type: "normal" },
+  nadi: { t: "Nadi Shodhana", d: "Alternate nostril breathing. One round: in left, out right, in right, out left. Use the right thumb and ring finger.", in: 4, hi: 4, out: 6, ho: 0, r: 9, type: "nadi" },
+  box: { t: "Box breathing (Sama Vritti)", d: "Equal in, hold, out and hold. Steadies attention.", in: 4, hi: 4, out: 4, ho: 4, r: 8, type: "normal" },
+  b478: { t: "4-7-8 breath", d: "In for 4, hold for 7, out for 8. A slow, sleep-friendly rhythm.", in: 4, hi: 7, out: 8, ho: 0, r: 6, type: "normal" },
+  ujjayi: { t: "Ujjayi", d: "Ocean breath. Narrow the back of the throat so the breath makes a soft sea sound, in and out through the nose.", in: 5, hi: 0, out: 5, ho: 0, r: 12, type: "normal" },
+  bhramari: { t: "Bhramari", d: "Humming bee breath. Close the ears with the index fingers, breathe in, then hum on the out-breath.", in: 4, hi: 0, out: 8, ho: 0, r: 7, type: "bhramari" },
+  kapal: { t: "Kapalabhati", d: "Quick, strong out-breaths through the nose by snapping the belly in. The in-breath is passive. Rest between rounds.", in: 2, hi: 0, out: 0.6, ho: 30, r: 3, strokes: 30, type: "kapal", warn: "Avoid in pregnancy, during menstruation, or with high blood pressure, heart disease, hernia or recent surgery." },
+  sheetali: { t: "Sheetali", d: "Cooling breath. Breathe in through a rolled tongue, close the mouth, breathe out through the nose.", in: 5, hi: 2, out: 6, ho: 0, r: 10, type: "normal", warn: "Skip in cold weather or with asthma." }
+};
+const YN = {
+  hi: { t: "योग निद्रा (हिन्दी · Beginner)", d: "Guided Yog Nidra in Hindi by Swami Niranjanananda Saraswati (Bihar School of Yoga · 27 min 28 sec). Includes Śavāsana relaxation, Saṅkalpa, rotation of consciousness, breath awareness & visualization.", src: "audio/yoganidra-hindi.m4a", dur: 1648 },
+  en: { t: "Yog Nidra (English · Intermediate)", d: "Guided Yog Nidra in English by Swami Niranjanananda Saraswati (Bihar School of Yoga · 28 min 56 sec). Intermediate Pratyāhāra, rapid rotation of awareness, subtle prāṇic & cakra observation & Saṅkalpa.", src: "audio/yoganidra-english.m4a", dur: 1736 }
+};
+const MN = {
+  gayatri: { t: "Gāyatrī Mantra (108 Times)", d: "Anuradha Paudwal · Ṛgveda 3.62.10 (25 min 17 sec). Traditional 108-repetition Gāyatrī Mantra for Japa focus and clarity.", src: "audio/mantra-gayatri-108.m4a", dur: 1517 },
+  nirvana: { t: "Nirvāṇa Ṣaṭkam (निर्वाणषट्कम्)", d: "Ādi Śaṅkarācārya (39 min 30 sec). Advaita Vedānta contemplation on pure Consciousness (Cidānandarūpaḥ Śivo’ham).", src: "audio/mantra-nirvana-shatkam.m4a", dur: 2370 },
+  chants: { t: "Sacred Chants Vol. 1", d: "Classical Vedic & Sanskrit peace chants (33 min 57 sec) for daily dhyāna, prāṇāyāma background, and quiet reflection.", src: "audio/mantra-sacred-chants.m4a", dur: 2037 },
+  bansuri: { t: "Sacred Bānsurī & Silence", d: "Indian classical bamboo flute meditation (33 min 27 sec) for calming overstimulation and resting in Nāda.", src: "audio/mantra-bansuri-silence.m4a", dur: 2007 }
+};
+const W = {
+  en: { in: "Breathe in", out: "Breathe out", hi: "Hold", ho: "Hold empty", left: "left nostril", right: "right nostril", inL: "Breathe in left", inR: "Breathe in right", outL: "Breathe out left", outR: "Breathe out right", hum: "Hum", pump: "Pump", rest: "Rest and breathe normally", settle: "Sit tall and settle. Breathe normally.", ready: "Get ready", next: "Next", hold: "Hold", other: "Other side", done: "Practice complete. Sit quietly for a moment.", half: "Halfway", ten: "Ten seconds", round: "Round" },
+  hi: { in: "साँस लें", out: "साँस छोड़ें", hi: "रोकें", ho: "खाली रोकें", left: "बाईं नासिका", right: "दाईं नासिका", inL: "बाईं ओर से साँस लें", inR: "दाईं ओर से साँस लें", outL: "बाईं ओर से छोड़ें", outR: "दाईं ओर से छोड़ें", hum: "गुंजन करें", pump: "झटके से छोड़ें", rest: "आराम करें, सामान्य साँस लें", settle: "सीधे बैठें और शांत हो जाएँ।", ready: "तैयार हो जाएँ", next: "अगला", hold: "रुकें", other: "दूसरी ओर", done: "अभ्यास पूरा हुआ। कुछ क्षण शांत बैठें।", half: "आधा समय", ten: "दस सेकंड", round: "चक्र" }
+};
+const $ = (id) => document.getElementById(id);
+const DEF = { mode: "pranayama", pKey: "calm", p: {}, aKey: "morning", a: {}, ynLang: "hi", ynRate: 1, mnKey: "gayatri", mnRate: 1, mnLoop: false, voice: true, count: true, mantra: true, lang: "en", breath: "ocean", bell: true, drone: false, vol: 70 };
+let S;
+try {
+  S = Object.assign({}, DEF, JSON.parse(localStorage.getItem("stredPractice") || "{}"));
+} catch (e) {
+  S = __spreadValues({}, DEF);
+}
+const save = () => {
+  try {
+    localStorage.setItem("stredPractice", JSON.stringify(S));
+  } catch (e) {
+  }
+};
+const pCfg = () => {
+  const k = S.pKey;
+  if (!S.p[k]) S.p[k] = __spreadValues({}, PP[k]);
+  return S.p[k];
+};
+const aCfg = () => {
+  const k = S.aKey;
+  if (!S.a[k]) {
+    const p = APRESETS[k];
+    S.a[k] = { hold: p.hold, prep: p.prep, rounds: p.rounds, sides: p.sides, seq: p.seq.map((x) => [...x]) };
+  }
+  return S.a[k];
+};
+const fmt = (s) => {
+  s = Math.max(0, Math.round(s));
+  return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
+};
+const fmtS = (v) => v >= 60 ? fmt(v) : Math.round(v * 10) / 10 + "s";
+const T = () => W[S.lang] || W.en;
+const TF = [["in", "Breathe in", 1, 20, 0.5], ["hi", "Hold after in", 0, 40, 0.5], ["out", "Breathe out", 0.5, 30, 0.5], ["ho", "Hold after out", 0, 60, 0.5]];
+const drawP = () => {
+  var _a, _b;
+  $("pPresets").innerHTML = Object.entries(PP).map(([k, v]) => `<button type="button" class="chip" data-k="${k}" aria-pressed="${k === S.pKey}">${v.t}</button>`).join("");
+  const c = pCfg(), d = PP[S.pKey];
+  $("pDesc").textContent = d.d;
+  $("pWarn").textContent = d.warn || "";
+  const lab = d.type === "kapal" ? { in: "Settle breath before", hi: "Hold after in", out: "Time per stroke", ho: "Rest between rounds" } : {};
+  $("pTimes").innerHTML = TF.filter(([k]) => !(d.type === "kapal" && k === "hi")).map(([k, l, mn, mx, st]) => `<label class="fld">${lab[k] || l}<div class="row"><input type="range" data-f="${k}" min="${mn}" max="${mx}" step="${st}" value="${c[k]}"><output>${fmtS(c[k])}</output></div></label>`).join("") + (d.type === "kapal" ? `<label class="fld">Strokes per round<div class="row"><input type="range" data-f="strokes" min="10" max="120" step="5" value="${c.strokes}"><output>${c.strokes}</output></div></label>` : "");
+  $("pRounds").value = c.r;
+  $("oRounds").textContent = c.r;
+  $("pSettle").value = (_a = c.settle) != null ? _a : 5;
+  $("oSettle").textContent = ((_b = c.settle) != null ? _b : 5) + "s";
+};
+$("pPresets").addEventListener("click", (e) => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  S.pKey = b.dataset.k;
+  save();
+  drawP();
+  rebuild();
+});
+$("pTimes").addEventListener("input", (e) => {
+  const i = e.target;
+  if (!i.dataset.f) return;
+  const v = +i.value;
+  pCfg()[i.dataset.f] = v;
+  i.nextElementSibling.textContent = i.dataset.f === "strokes" ? v : fmtS(v);
+  save();
+  rebuild();
+});
+$("pRounds").addEventListener("input", (e) => {
+  pCfg().r = +e.target.value;
+  $("oRounds").textContent = e.target.value;
+  save();
+  rebuild();
+});
+$("pSettle").addEventListener("input", (e) => {
+  pCfg().settle = +e.target.value;
+  $("oSettle").textContent = e.target.value + "s";
+  save();
+  rebuild();
+});
+const drawA = () => {
+  $("aPresets").innerHTML = Object.entries(APRESETS).map(([k, v]) => `<button type="button" class="chip" data-k="${k}" aria-pressed="${k === S.aKey}">${v.t}</button>`).join("");
+  const c = aCfg();
+  $("aDesc").textContent = APRESETS[S.aKey].d;
+  $("aHold").value = c.hold;
+  $("oHold").textContent = fmtS(c.hold);
+  $("aPrep").value = c.prep;
+  $("oPrep").textContent = c.prep + "s";
+  $("aRounds").value = c.rounds;
+  $("oARounds").textContent = c.rounds;
+  $("aSides").checked = c.sides;
+  drawSeq();
+};
+const drawSeq = () => {
+  const c = aCfg();
+  $("seq").innerHTML = c.seq.length ? c.seq.map(([k, h], i) => {
+    const p = L(k);
+    return `<li data-i="${i}"><span class="mini">${p.svg}</span><span><b>${esc(p.n)}</b><small>${esc(p.e)}${p.side && c.sides ? " · both sides" : ""}</small></span><span class="act"><input class="num" type="number" min="3" max="600" step="1" value="${h}" aria-label="Hold seconds for ${esc(p.n)}" data-a="h">s<button type="button" class="ib" data-a="up" aria-label="Move up">↑</button><button type="button" class="ib" data-a="dn" aria-label="Move down">↓</button><button type="button" class="ib" data-a="rm" aria-label="Remove">✕</button></span></li>`;
+  }).join("") : '<li style="display:block" class="hint">No poses yet. Pick one below and press Add pose.</li>';
+};
+$("aPresets").addEventListener("click", (e) => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  S.aKey = b.dataset.k;
+  save();
+  drawA();
+  rebuild();
+});
+const aSet = (f, v, o, t) => {
+  aCfg()[f] = v;
+  if (o) $(o).textContent = t;
+  save();
+  rebuild();
+};
+$("aHold").addEventListener("input", (e) => aSet("hold", +e.target.value, "oHold", fmtS(+e.target.value)));
+$("aPrep").addEventListener("input", (e) => aSet("prep", +e.target.value, "oPrep", e.target.value + "s"));
+$("aRounds").addEventListener("input", (e) => aSet("rounds", +e.target.value, "oARounds", e.target.value));
+$("aSides").addEventListener("change", (e) => {
+  aSet("sides", e.target.checked);
+  drawSeq();
+});
+$("aApplyAll").addEventListener("click", () => {
+  const c = aCfg();
+  c.seq.forEach((x) => x[1] = c.hold);
+  save();
+  drawSeq();
+  rebuild();
+});
+$("seq").addEventListener("click", (e) => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  const i = +b.closest("li").dataset.i, s = aCfg().seq;
+  if (b.dataset.a === "rm") s.splice(i, 1);
+  else if (b.dataset.a === "up" && i > 0) [s[i - 1], s[i]] = [s[i], s[i - 1]];
+  else if (b.dataset.a === "dn" && i < s.length - 1) [s[i + 1], s[i]] = [s[i], s[i + 1]];
+  save();
+  drawSeq();
+  rebuild();
+});
+$("seq").addEventListener("change", (e) => {
+  if (e.target.dataset.a !== "h") return;
+  const i = +e.target.closest("li").dataset.i;
+  aCfg().seq[i][1] = Math.max(3, Math.min(600, +e.target.value || 30));
+  save();
+  rebuild();
+});
+$("aPick").innerHTML = `<optgroup label="Studio poses">${Object.keys(LIB).filter((k) => k.startsWith("p:")).map((k) => `<option value="${k}">${esc(LIB[k].n)} · ${esc(LIB[k].e)}</option>`).join("")}</optgroup><optgroup label="Classical hatha asanas">${Object.keys(LIB).filter((k) => k.startsWith("a:")).map((k) => `<option value="${k}">${esc(LIB[k].n)} · ${esc(LIB[k].e)}</option>`).join("")}</optgroup><optgroup label="More photographed asanas">${Object.keys(LIB).filter((k) => k.startsWith("c:")).map((k) => `<option value="${k}">${esc(LIB[k].n)} · ${esc(LIB[k].e)}</option>`).join("")}</optgroup>`;
+$("aAdd").addEventListener("click", () => {
+  var _a;
+  const c = aCfg();
+  c.seq.push([$("aPick").value, c.hold]);
+  save();
+  drawSeq();
+  rebuild();
+  (_a = $("seq").lastElementChild) == null ? void 0 : _a.scrollIntoView({ block: "nearest" });
+});
+const sb = (id, f, ev = "change", get = (e) => e.target.checked) => {
+  $(id).addEventListener(ev, (e) => {
+    S[f] = get(e);
+    save();
+    if (f === "drone") droneSet();
+    if (f === "vol") {
+      $("oVol").textContent = S.vol + "%";
+      volSet();
+    }
+  });
+};
+$("sVoice").checked = S.voice;
+$("sCount").checked = S.count;
+$("sMantra").checked = S.mantra !== false;
+$("sLang").value = S.lang;
+$("sBreath").value = S.breath;
+$("sBell").checked = S.bell;
+$("sDrone").checked = S.drone;
+$("sVol").value = S.vol;
+$("oVol").textContent = S.vol + "%";
+sb("sVoice", "voice");
+sb("sCount", "count");
+const MANTRA_SS_KEY = "stredMantraPlayed";
+const hasMantraPlayed = () => { try { return sessionStorage.getItem(MANTRA_SS_KEY) === "1"; } catch (e) { return false; } };
+const markMantraPlayed = () => { try { sessionStorage.setItem(MANTRA_SS_KEY, "1"); } catch (e) {} };
+const clearMantraPlayed = () => { try { sessionStorage.removeItem(MANTRA_SS_KEY); } catch (e) {} };
+$("sMantra").addEventListener("change", (e) => {
+  S.mantra = e.target.checked;
+  if (e.target.checked) clearMantraPlayed();
+  save();
+  rebuild();
+});
+sb("sBell", "bell");
+sb("sDrone", "drone");
+sb("sLang", "lang", "change", (e) => e.target.value);
+sb("sBreath", "breath", "change", (e) => e.target.value);
+sb("sVol", "vol", "input", (e) => +e.target.value);
+let AC = null, master = null, noiseBuf = null, droneNodes = null, breathNode = null;
+const audio = () => {
+  if (AC) return AC;
+  const C = window.AudioContext || window.webkitAudioContext;
+  if (!C) return null;
+  AC = new C();
+  master = AC.createGain();
+  master.connect(AC.destination);
+  volSet();
+  noiseBuf = AC.createBuffer(1, AC.sampleRate * 2, AC.sampleRate);
+  const d = noiseBuf.getChannelData(0);
+  let l = 0;
+  for (let i = 0; i < d.length; i++) {
+    const w = Math.random() * 2 - 1;
+    l = (l + 0.02 * w) / 1.02;
+    d[i] = l * 3.5;
+  }
+  return AC;
+};
+const volSet = () => {
+  if (master) master.gain.value = S.vol / 100 * 0.9;
+  if (mantraEl) mantraEl.volume = Math.max(0, Math.min(1, S.vol / 100));
+  if ($("yAudio")) $("yAudio").volume = Math.max(0, Math.min(1, S.vol / 100));
+  if ($("mAudio")) $("mAudio").volume = Math.max(0, Math.min(1, S.vol / 100));
+};
+const yAudio = $("yAudio");
+const mAudio = $("mAudio");
+let yInternalPlay = false;
+const activeTrackEl = (s) => s && s.kind === "nidra" ? yAudio : s && s.kind === "mantratrack" ? mAudio : null;
+const drawM = () => {
+  const mk = MN[S.mnKey] ? S.mnKey : "gayatri";
+  S.mnKey = mk;
+  const tr = MN[mk];
+  document.querySelectorAll("#mTracks button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.mk === mk)));
+  if ($("mDesc")) $("mDesc").textContent = tr.d;
+  if ($("mRate")) $("mRate").value = String(S.mnRate || 1);
+  if ($("mLoop")) $("mLoop").checked = !!S.mnLoop;
+  if ($("mTotOut")) $("mTotOut").textContent = fmt(tr.dur);
+  if (mAudio && mAudio.getAttribute("src") !== tr.src) {
+    mAudio.pause();
+    mAudio.setAttribute("src", tr.src);
+    mAudio.src = tr.src;
+    mAudio.load();
+  }
+  if (mAudio) mAudio.loop = !!S.mnLoop;
+};
+if ($("mTracks")) $("mTracks").addEventListener("click", (e) => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  if (running) stop();
+  S.mnKey = MN[b.dataset.mk] ? b.dataset.mk : "gayatri";
+  save();
+  drawM();
+  rebuild();
+});
+if ($("mRate")) $("mRate").addEventListener("change", (e) => {
+  S.mnRate = parseFloat(e.target.value) || 1;
+  save();
+  if (mAudio) mAudio.playbackRate = S.mnRate;
+});
+if ($("mLoop")) $("mLoop").addEventListener("change", (e) => {
+  S.mnLoop = !!e.target.checked;
+  save();
+  if (mAudio) mAudio.loop = S.mnLoop;
+});
+if (mAudio) {
+  mAudio.volume = Math.max(0, Math.min(1, S.vol / 100));
+  mAudio.addEventListener("loadedmetadata", () => {
+    const mk = MN[S.mnKey] ? S.mnKey : "gayatri";
+    if (isFinite(mAudio.duration) && mAudio.duration > 5) {
+      MN[mk].dur = Math.round(mAudio.duration);
+      if ($("mTotOut")) $("mTotOut").textContent = fmt(MN[mk].dur);
+      if (!running && S.mode === "mantras") rebuild();
+    }
+  });
+  mAudio.addEventListener("play", () => {
+    if (!yInternalPlay && S.mode === "mantras" && !running) {
+      mAudio.pause();
+      play();
+    }
+  });
+}
+const drawY = () => {
+  const yl = S.ynLang === "en" ? "en" : "hi";
+  S.ynLang = yl;
+  const tr = YN[yl];
+  document.querySelectorAll("#yLangs button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.yl === yl)));
+  if ($("yDesc")) $("yDesc").textContent = tr.d;
+  if ($("yRate")) $("yRate").value = String(S.ynRate || 1);
+  if ($("yTotOut")) $("yTotOut").textContent = fmt(tr.dur);
+  if (yAudio && yAudio.getAttribute("src") !== tr.src) {
+    yAudio.pause();
+    yAudio.setAttribute("src", tr.src);
+    yAudio.src = tr.src;
+    yAudio.load();
+  }
+};
+if ($("yLangs")) $("yLangs").addEventListener("click", (e) => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  if (running) stop();
+  S.ynLang = b.dataset.yl === "en" ? "en" : "hi";
+  save();
+  drawY();
+  rebuild();
+});
+if ($("yRate")) $("yRate").addEventListener("change", (e) => {
+  S.ynRate = parseFloat(e.target.value) || 1;
+  save();
+  if (yAudio) yAudio.playbackRate = S.ynRate;
+});
+if (yAudio) {
+  yAudio.volume = Math.max(0, Math.min(1, S.vol / 100));
+  yAudio.addEventListener("loadedmetadata", () => {
+    const yl = S.ynLang === "en" ? "en" : "hi";
+    if (isFinite(yAudio.duration) && yAudio.duration > 5) {
+      YN[yl].dur = Math.round(yAudio.duration);
+      if ($("yTotOut")) $("yTotOut").textContent = fmt(YN[yl].dur);
+      if (!running && S.mode === "yoganidra") rebuild();
+    }
+  });
+  yAudio.addEventListener("play", () => {
+    if (!yInternalPlay && S.mode === "yoganidra" && !running) {
+      yAudio.pause();
+      play();
+    }
+  });
+}
+let mantraDur = 48;
+const mantraEl = typeof Audio !== "undefined" ? new Audio("audio/shanti-mantra.mp3") : null;
+if (mantraEl) {
+  mantraEl.preload = "metadata";
+  mantraEl.volume = Math.max(0, Math.min(1, S.vol / 100));
+  mantraEl.addEventListener("loadedmetadata", () => {
+    if (isFinite(mantraEl.duration) && mantraEl.duration > 5) {
+      mantraDur = Math.round(mantraEl.duration);
+      if (!running) rebuild();
+    }
+  });
+}
+const stopMantra = () => {
+  if (!mantraEl) return;
+  try { mantraEl.pause(); mantraEl.currentTime = 0; } catch (e) {}
+};
+const pauseMantra = () => {
+  if (!mantraEl) return;
+  try { mantraEl.pause(); } catch (e) {}
+};
+const bell = (f = 528, dur = 2.6, g = 0.35) => {
+  if (!S.bell || !audio()) return;
+  const t = AC.currentTime;
+  [[1, 1], [2.76, 0.35], [5.4, 0.12]].forEach(([m, a]) => {
+    const o = AC.createOscillator(), v = AC.createGain();
+    o.type = "sine";
+    o.frequency.value = f * m;
+    v.gain.setValueAtTime(0, t);
+    v.gain.linearRampToValueAtTime(g * a, t + 0.01);
+    v.gain.exponentialRampToValueAtTime(1e-4, t + dur / m ** 0.3);
+    o.connect(v);
+    v.connect(master);
+    o.start(t);
+    o.stop(t + dur + 0.1);
+  });
+};
+const tick = () => {
+  if (!audio()) return;
+  const t = AC.currentTime, o = AC.createOscillator(), v = AC.createGain();
+  o.frequency.value = 880;
+  v.gain.setValueAtTime(0.08, t);
+  v.gain.exponentialRampToValueAtTime(1e-4, t + 0.12);
+  o.connect(v);
+  v.connect(master);
+  o.start(t);
+  o.stop(t + 0.15);
+};
+const stopBreath = () => {
+  if (breathNode) {
+    try {
+      breathNode.forEach((n) => n.stop && n.stop());
+    } catch (e) {
+    }
+    breathNode = null;
+  }
+};
+const breathSound = (kind, dur) => {
+  stopBreath();
+  if (!audio()) return;
+  const t = AC.currentTime;
+  if (kind === "hum") {
+    const o = AC.createOscillator(), o2 = AC.createOscillator(), v2 = AC.createGain();
+    o.type = "sawtooth";
+    o.frequency.value = 140;
+    o2.type = "sine";
+    o2.frequency.value = 280;
+    const f2 = AC.createBiquadFilter();
+    f2.type = "lowpass";
+    f2.frequency.value = 600;
+    v2.gain.setValueAtTime(0, t);
+    v2.gain.linearRampToValueAtTime(0.07, t + 0.4);
+    v2.gain.setValueAtTime(0.07, t + Math.max(0.5, dur - 0.5));
+    v2.gain.linearRampToValueAtTime(0, t + dur);
+    o.connect(f2);
+    o2.connect(f2);
+    f2.connect(v2);
+    v2.connect(master);
+    o.start(t);
+    o2.start(t);
+    o.stop(t + dur + 0.05);
+    o2.stop(t + dur + 0.05);
+    breathNode = [o, o2];
+    return;
+  }
+  if (S.breath === "off") return;
+  if (kind === "pump") {
+    const s2 = AC.createBufferSource();
+    s2.buffer = noiseBuf;
+    const f2 = AC.createBiquadFilter();
+    f2.type = "bandpass";
+    f2.frequency.value = 1200;
+    f2.Q.value = 0.8;
+    const v2 = AC.createGain();
+    v2.gain.setValueAtTime(0, t);
+    v2.gain.linearRampToValueAtTime(0.5, t + 0.03);
+    v2.gain.exponentialRampToValueAtTime(1e-3, t + Math.min(0.35, dur * 0.6));
+    s2.connect(f2);
+    f2.connect(v2);
+    v2.connect(master);
+    s2.start(t);
+    s2.stop(t + 0.5);
+    return;
+  }
+  const up = kind === "in";
+  if (S.breath === "tone") {
+    const o = AC.createOscillator(), v2 = AC.createGain();
+    o.type = "sine";
+    o.frequency.setValueAtTime(up ? 196 : 294, t);
+    o.frequency.linearRampToValueAtTime(up ? 294 : 196, t + dur);
+    v2.gain.setValueAtTime(0, t);
+    v2.gain.linearRampToValueAtTime(0.12, t + Math.min(0.6, dur / 3));
+    v2.gain.setValueAtTime(0.12, t + dur * 0.75);
+    v2.gain.linearRampToValueAtTime(0, t + dur);
+    o.connect(v2);
+    v2.connect(master);
+    o.start(t);
+    o.stop(t + dur + 0.05);
+    breathNode = [o];
+    return;
+  }
+  const s = AC.createBufferSource();
+  s.buffer = noiseBuf;
+  s.loop = true;
+  const f = AC.createBiquadFilter();
+  f.type = "bandpass";
+  f.Q.value = 0.7;
+  f.frequency.setValueAtTime(up ? 350 : 900, t);
+  f.frequency.linearRampToValueAtTime(up ? 900 : 300, t + dur);
+  const v = AC.createGain();
+  v.gain.setValueAtTime(0, t);
+  v.gain.linearRampToValueAtTime(0.35, t + Math.min(1, dur / 3));
+  v.gain.setValueAtTime(0.35, t + dur * 0.7);
+  v.gain.linearRampToValueAtTime(0, t + dur);
+  s.connect(f);
+  f.connect(v);
+  v.connect(master);
+  s.start(t);
+  s.stop(t + dur + 0.05);
+  breathNode = [s];
+};
+const droneSet = () => {
+  if (S.drone && running && !paused) {
+    if (droneNodes || !audio()) return;
+    const t = AC.currentTime, g = AC.createGain();
+    g.gain.setValueAtTime(0, t);
+    g.gain.linearRampToValueAtTime(0.05, t + 3);
+    g.connect(master);
+    const ns = [110, 164.8, 220, 110.4].map((f, i) => {
+      const o = AC.createOscillator();
+      o.type = i === 3 ? "triangle" : "sine";
+      o.frequency.value = f;
+      const lf = AC.createOscillator(), lg = AC.createGain();
+      lf.frequency.value = 0.07 + i * 0.03;
+      lg.gain.value = 0.4;
+      lf.connect(lg);
+      lg.connect(o.detune);
+      o.connect(g);
+      o.start();
+      lf.start();
+      return [o, lf];
+    }).flat();
+    droneNodes = { g, ns };
+  } else if (droneNodes) {
+    const { g, ns } = droneNodes;
+    droneNodes = null;
+    try {
+      g.gain.linearRampToValueAtTime(0, AC.currentTime + 1);
+      setTimeout(() => ns.forEach((n) => n.stop()), 1200);
+    } catch (e) {
+    }
+  }
+};
+const synth = window.speechSynthesis;
+let voices = [];
+const loadV = () => {
+  voices = synth ? synth.getVoices() : [];
+};
+if (synth) {
+  loadV();
+  synth.onvoiceschanged = loadV;
+}
+const HINDI_COUNT = ["", "एक", "दो", "तीन", "चार", "पाँच", "छह", "सात", "आठ", "नौ", "दस", "ग्यारह", "बारह", "तेरह", "चौदह", "पंद्रह", "सोलह", "सत्रह", "अठारह", "उन्नीस", "बीस"];
+const numWord = (n) => S.lang === "hi" && n >= 1 && n < HINDI_COUNT.length ? HINDI_COUNT[n] : String(n);
+const say = (txt, interrupt = true, rateOverride) => {
+  if (!S.voice || !synth || !txt) return;
+  if (interrupt) synth.cancel();
+  const lang = S.lang === "hi" ? "hi-IN" : "en-IN";
+  const u = window.stredUtter(txt, lang, rateOverride || (S.lang === "hi" ? 0.88 : 0.91));
+  synth.speak(u);
+};
+const sayNum = (n) => {
+  if (!S.voice || !S.count || !synth) return;
+  const lang = S.lang === "hi" ? "hi-IN" : "en-IN";
+  synth.speak(window.stredUtter(numWord(n), lang, 1.18));
+};
+const mantraStep = () => ({
+  kind: "mantra",
+  dur: mantraDur || 48,
+  title: S.lang === "hi" ? "प्रारंभिक शांति मंत्र" : "Opening Śānti Mantra",
+  sub: "ॐ सह नाववतु । सह नौ भुनक्तु । सह वीर्यं करवावहै । तेजस्वि नावधीतमस्तु मा विद्विषावहै ॥ ॐ शान्तिः शान्तिः शान्तिः ॥",
+  say: "",
+  round: 0
+});
+let steps = [], total = 0;
+const rebuild = () => {
+  if (running) return;
+  steps = S.mode === "pranayama" ? buildP() : S.mode === "yoganidra" ? buildY() : S.mode === "mantras" ? buildM() : buildA();
+  total = steps.reduce((a, s) => a + s.dur, 0);
+  idx = 0;
+  el = 0;
+  render(0);
+};
+const buildY = () => {
+  const yl = S.ynLang === "en" ? "en" : "hi";
+  const tr = YN[yl];
+  const out = [];
+  if (S.mantra !== false && !hasMantraPlayed()) out.push(mantraStep());
+  out.push({ kind: "nidra", dur: tr.dur, title: tr.t, sub: "Lie in Śavāsana with eyes softly closed. Follow Swami Niranjanananda Saraswati’s voice without falling asleep.", say: "", round: 0 });
+  return out;
+};
+const buildM = () => {
+  const mk = MN[S.mnKey] ? S.mnKey : "gayatri";
+  const tr = MN[mk];
+  const out = [];
+  if (S.mantra !== false && !hasMantraPlayed()) out.push(mantraStep());
+  out.push({ kind: "mantratrack", dur: tr.dur, title: tr.t, sub: tr.d, say: "", round: 0 });
+  return out;
+};
+const buildP = () => {
+  var _a, _b;
+  const c = pCfg(), d = PP[S.pKey], w = T(), out = [];
+  const R = c.r;
+  if (S.mantra !== false && !hasMantraPlayed()) out.push(mantraStep());
+  if (((_a = c.settle) != null ? _a : 5) > 0) out.push({ kind: "settle", dur: (_b = c.settle) != null ? _b : 5, title: w.ready, sub: d.t + ". " + w.settle, say: d.t + ". " + w.settle, round: 0 });
+  for (let r = 1; r <= R; r++) {
+    if (d.type === "kapal") {
+      out.push({ kind: "in", dur: c.in, title: w.in, sub: "Take a deep breath in to begin the round.", say: w.round + " " + r + ". " + w.in, round: r });
+      out.push({ kind: "pump", dur: c.strokes * c.out, strokes: c.strokes, title: w.pump, sub: "Snap the belly in for each out-breath. Let the in-breath happen by itself.", say: w.pump, round: r });
+      if (c.ho > 0) out.push({ kind: "rest", dur: c.ho, title: w.rest, sub: "Breathe naturally and notice the stillness.", say: w.rest, round: r });
+      continue;
+    }
+    if (d.type === "nadi") {
+      const half = (nIn, nOut, sIn, sOut) => {
+        out.push({ kind: "in", dur: c.in, title: sIn, sub: "Close the " + (nIn === "L" ? "right" : "left") + " nostril.", say: sIn, round: r, nost: nIn === "L" ? "◀ LEFT" : "RIGHT ▶" });
+        if (c.hi > 0) out.push({ kind: "hi", dur: c.hi, title: w.hi, sub: "Close both nostrils gently.", say: w.hi, round: r, nost: "●" });
+        out.push({ kind: "out", dur: c.out, title: sOut, sub: "Release the " + (nOut === "L" ? "left" : "right") + " nostril.", say: sOut, round: r, nost: nOut === "L" ? "◀ LEFT" : "RIGHT ▶" });
+        if (c.ho > 0) out.push({ kind: "ho", dur: c.ho, title: w.ho, sub: "Stay empty and soft.", say: w.ho, round: r });
+      };
+      half("L", "R", w.inL, w.outR);
+      half("R", "L", w.inR, w.outL);
+      continue;
+    }
+    out.push({ kind: "in", dur: c.in, title: w.in, sub: d.type === "bhramari" ? "Fingers on the ear flaps, mouth closed." : "Slow and full, through the nose.", say: w.in, round: r });
+    if (c.hi > 0) out.push({ kind: "hi", dur: c.hi, title: w.hi, sub: "Hold gently. Never strain.", say: w.hi, round: r });
+    out.push({ kind: d.type === "bhramari" ? "hum" : "out", dur: c.out, title: d.type === "bhramari" ? w.hum : w.out, sub: d.type === "bhramari" ? "A long, low hum, like a bee." : "Slowly and completely.", say: d.type === "bhramari" ? w.hum : w.out, round: r });
+    if (c.ho > 0) out.push({ kind: "ho", dur: c.ho, title: w.ho, sub: "Rest with the lungs empty.", say: w.ho, round: r });
+  }
+  return out;
+};
+const buildA = () => {
+  const c = aCfg(), w = T(), out = [];
+  if (S.mantra !== false && !hasMantraPlayed() && c.seq.length) out.push(mantraStep());
+  for (let r = 1; r <= c.rounds; r++) c.seq.forEach(([k, h], i) => {
+    const p = L(k);
+    const sides = p.side && c.sides ? [" (right side)", " (left side)"] : [""];
+    sides.forEach((sd, j) => {
+      const nm = p.n + sd;
+      if (c.prep > 0) out.push({ kind: "prep", dur: c.prep, title: j ? w.other : w.next + ": " + p.n, sub: p.e + (sd ? " · " + sd.trim().replace(/[()]/g, "") : "") + ". " + p.cue, say: (j ? w.other + ". " : w.next + ". ") + p.n + (S.lang === "en" ? ", " + p.e + ". " + p.cue : ""), round: r, pose: k, i });
+      out.push({ kind: "hold", dur: h, title: nm, sub: p.e + ". " + p.cue, say: c.prep > 0 ? w.hold : nm + ". " + (S.lang === "en" ? p.e : ""), round: r, pose: k, i });
+    });
+  });
+  return out;
+};
+let running = false, paused = false, idx = 0, el = 0, t0 = 0, raf = 0, lastSec = -1, lastBeat = -1, wake = null, spokeHalf = false, spokeTen = false, lastStroke = -1;
+const orb = $("orb"), ring = $("ring"), cnt = $("count"), figbox = $("figbox");
+const doneBefore = (i) => steps.slice(0, i).reduce((a, s) => a + s.dur, 0);
+const enter = (i) => {
+  idx = i;
+  el = 0;
+  t0 = performance.now();
+  lastSec = -1;
+  lastBeat = -1;
+  spokeHalf = spokeTen = false;
+  lastStroke = -1;
+  const s = steps[i];
+  if (!s) return finish();
+  if (s.kind === "mantra") {
+    markMantraPlayed();
+    stopBreath();
+    if (synth) synth.cancel();
+    if (mantraEl) {
+      try {
+        mantraEl.currentTime = 0;
+        mantraEl.volume = Math.max(0, Math.min(1, S.vol / 100));
+        mantraEl.onended = () => {
+          if (running && !paused && steps[idx] && steps[idx].kind === "mantra") enter(idx + 1);
+        };
+        mantraEl.play().catch(() => {});
+      } catch (e) {}
+    }
+    render(0);
+    return;
+  }
+  stopMantra();
+  if (s.kind === "nidra" || s.kind === "mantratrack") {
+    stopBreath();
+    if (synth) synth.cancel();
+    const audEl = activeTrackEl(s);
+    if (audEl) {
+      try {
+        audEl.currentTime = 0;
+        audEl.playbackRate = s.kind === "nidra" ? (+S.ynRate || 1) : (+S.mnRate || 1);
+        audEl.loop = s.kind === "mantratrack" && !!S.mnLoop;
+        audEl.volume = Math.max(0, Math.min(1, S.vol / 100));
+        audEl.onended = () => {
+          if (audEl.loop) return;
+          if (running && !paused && steps[idx] && steps[idx].kind === s.kind) finish();
+        };
+        yInternalPlay = true;
+        audEl.play().catch(() => {});
+        setTimeout(() => { yInternalPlay = false; }, 120);
+      } catch (e) { yInternalPlay = false; }
+    }
+    render(0);
+    return;
+  }
+  if (i > 0 && (S.mode === "asana" || s.kind === "settle" || s.round !== steps[i - 1].round)) bell(S.mode === "asana" && s.kind === "hold" ? 660 : 528, 2.2, 0.3);
+  const countPhase = ["in", "out", "hi", "ho", "hum"].includes(s.kind);
+  if (S.count && countPhase) {
+    lastBeat = 1;
+    say(s.say + ", " + numWord(1), true, 1.1);
+  } else if (S.count && S.mode === "asana" && s.kind === "hold") {
+    lastBeat = 1;
+    const isShortCue = s.say === T().hold;
+    say(isShortCue ? s.say + ", " + numWord(1) : s.say, true, isShortCue ? 1.1 : undefined);
+  } else {
+    say(s.say);
+  }
+  if (["in", "out", "hum"].includes(s.kind)) breathSound(s.kind === "hum" ? "hum" : s.kind, s.dur);
+  else stopBreath();
+  render(0);
+};
+const logSession = (sec) => {
+  try {
+    const LK = "stredPracticeLog";
+    const list = JSON.parse(localStorage.getItem(LK) || "[]");
+    const day = (/* @__PURE__ */ new Date()).toISOString().slice(0, 10);
+    list.push({ day, sec: Math.round(sec), mode: S.mode, name: S.mode === "pranayama" ? PP[S.pKey].t : S.mode === "yoganidra" ? YN[S.ynLang === "en" ? "en" : "hi"].t : S.mode === "mantras" ? MN[MN[S.mnKey] ? S.mnKey : "gayatri"].t : APRESETS[S.aKey].t });
+    const trimmed = list.slice(-300);
+    localStorage.setItem(LK, JSON.stringify(trimmed));
+    const aid = localStorage.getItem("stredActiveUser");
+    if (aid) {
+      const us = JSON.parse(localStorage.getItem("stredUsers") || "[]");
+      const ix = us.findIndex((x) => x.id === aid);
+      if (ix >= 0) {
+        us[ix].records = us[ix].records || {};
+        us[ix].records.stredPracticeLog = trimmed;
+        localStorage.setItem("stredUsers", JSON.stringify(us));
+      }
+    }
+  } catch (e) {}
+};
+const paintStreak = () => {
+  const el2 = $("pStreak");
+  if (!el2) return;
+  try {
+    const aid = localStorage.getItem("stredActiveUser") || "";
+    const users = aid ? JSON.parse(localStorage.getItem("stredUsers") || "[]") : [];
+    const u = users.find((x) => x.id === aid);
+    const list = JSON.parse(localStorage.getItem("stredPracticeLog") || "[]");
+    if (!list.length && !u) { el2.hidden = true; return; }
+    const mins = Math.round(list.reduce((a, x) => a + (x.sec || 0), 0) / 60);
+    const days = {};
+    list.forEach((x) => { if (x.day) days[x.day] = 1; });
+    let streak = 0, d = /* @__PURE__ */ new Date();
+    for (let i = 0; i < 365; i++) {
+      const k = d.toISOString().slice(0, 10);
+      if (days[k]) { streak++; d.setDate(d.getDate() - 1); }
+      else if (i === 0) d.setDate(d.getDate() - 1);
+      else break;
+    }
+    el2.hidden = false;
+    const greet = u ? `Namaste, ${u.name.trim().split(/\s+/)[0]} · ` : "";
+    el2.textContent = list.length ? `${greet}${streak}-day streak · ${list.length} session${list.length === 1 ? "" : "s"} · ${mins} min practised` : `${greet}Ready for your first logged session`;
+  } catch (e) { el2.hidden = true; }
+};
+const finish = () => {
+  running = false;
+  paused = false;
+  cancelAnimationFrame(raf);
+  stopMantra();
+  if (yAudio) { try { yAudio.pause(); yAudio.currentTime = 0; } catch (e) {} }
+  if (mAudio) { try { mAudio.pause(); mAudio.currentTime = 0; } catch (e) {} }
+  stopBreath();
+  if (synth) synth.cancel();
+  droneSet();
+  bell(432, 4, 0.4);
+  say(T().done);
+  logSession(total);
+  paintStreak();
+  if (pCam && pCam.isLive()) {
+    pCam.capture(total);
+    pCam.stop();
+  }
+  $("phase").textContent = T().done.split(".")[0];
+  $("sub").textContent = T().done;
+  $("next").textContent = "";
+  $("bPlay").textContent = "▶ Start again";
+  cnt.textContent = "✓";
+  ring.style.strokeDashoffset = 0;
+  $("prog").style.width = "100%";
+  relWake();
+  idx = 0;
+  el = 0;
+  markSeq(-1);
+};
+const loop = (now) => {
+  if (!running || paused) return;
+  const s = steps[idx];
+  const trackAud = activeTrackEl(s);
+  el = trackAud && !trackAud.paused ? trackAud.currentTime : (now - t0) / 1e3;
+  if (trackAud && !trackAud.loop && trackAud.ended) return finish();
+  if (!trackAud && el >= s.dur) {
+    if (idx + 1 >= steps.length) return finish();
+    enter(idx + 1);
+  } else {
+    render(el);
+    const maxBeat = Math.max(1, Math.round(s.dur));
+    const curBeat = Math.min(maxBeat, Math.floor(el) + 1);
+    const leftInt = Math.ceil(s.dur - el);
+    if (S.mode === "asana" && s.kind === "hold") {
+      if (leftInt !== lastSec) {
+        lastSec = leftInt;
+        if (leftInt <= 3 && leftInt > 0) tick();
+        if (!spokeHalf && s.dur >= 40 && el >= s.dur / 2) {
+          spokeHalf = true;
+          say(T().half + ". " + (S.lang === "en" ? "Keep breathing slowly." : ""), false);
+        }
+        if (!spokeTen && s.dur >= 25 && leftInt === 10) {
+          spokeTen = true;
+          say(T().ten, false);
+        }
+      }
+      if (S.count && curBeat !== lastBeat && curBeat >= 2 && curBeat <= maxBeat) {
+        lastBeat = curBeat;
+        if (!synth || !synth.speaking || curBeat >= 4) sayNum(curBeat);
+      }
+    } else if (["in", "out", "hi", "ho", "hum"].includes(s.kind)) {
+      if (curBeat !== lastBeat) {
+        lastBeat = curBeat;
+        if (S.count && curBeat >= 2 && curBeat <= maxBeat) {
+          if (!synth || !synth.speaking || curBeat <= 4) sayNum(curBeat);
+        }
+      }
+    }
+    if (s.kind === "pump") {
+      const k = Math.floor(el / (s.dur / s.strokes));
+      if (k !== lastStroke && k < s.strokes) {
+        lastStroke = k;
+        breathSound("pump", s.dur / s.strokes);
+        const strokeNum = k + 1;
+        if (S.count) {
+          const perStroke = s.dur / s.strokes;
+          if (perStroke >= 0.9 || strokeNum === 1 || strokeNum % 5 === 0 || strokeNum === s.strokes) sayNum(strokeNum);
+        }
+      }
+    }
+  }
+  raf = requestAnimationFrame(loop);
+};
+const ease = (x) => 0.5 - 0.5 * Math.cos(Math.PI * Math.min(1, Math.max(0, x)));
+const render = (e) => {
+  const s = steps[idx];
+  const p = S.mode === "pranayama";
+  const isNidra = S.mode === "yoganidra";
+  const isMantra = S.mode === "mantras";
+  document.body.classList.toggle("mode-asana", S.mode === "asana");
+  if (!s) {
+    $("phase").textContent = p ? "Ready" : isNidra ? "Yog Nidra Ready" : isMantra ? "Sacred Mantra Ready" : "Add a pose";
+    $("sub").textContent = p ? "Set your timings, then press Start." : isNidra ? "Choose Hindi or English on the right, lie in Śavāsana, then press Start." : isMantra ? "Choose a Sacred Mantra track on the right, then press Start." : "Build a sequence on the right, then press Start.";
+    cnt.textContent = isNidra || isMantra ? "ॐ" : "";
+    $("mTot").textContent = fmt(total);
+    $("mLeft").textContent = fmt(total);
+    return;
+  }
+  const frac = s.dur ? e / s.dur : 1;
+  $("phase").textContent = s.title;
+  $("sub").textContent = s.sub;
+  const nx = steps[idx + 1];
+  $("next").textContent = nx ? "Next: " + nx.title + " · " + fmtS(nx.dur) : "Last step";
+  $("mRound").textContent = s.round ? s.round + " of " + (p ? pCfg().r : aCfg().rounds) : "–";
+  const done = doneBefore(idx) + e;
+  $("mEl").textContent = fmt(done);
+  $("mTot").textContent = fmt(total);
+  $("mLeft").textContent = fmt(total - done);
+  $("prog").style.width = (total ? done / total * 100 : 0) + "%";
+  ring.style.strokeDashoffset = String(100 - frac * 100);
+  const left = s.dur - e;
+  if (s.kind === "mantra" || s.kind === "nidra" || s.kind === "mantratrack") {
+    cnt.textContent = "ॐ";
+  } else if (s.kind === "pump") {
+    cnt.textContent = String(Math.min(s.strokes, Math.floor(e / (s.dur / s.strokes)) + 1));
+  } else {
+    const maxBeat = Math.max(1, Math.round(s.dur));
+    cnt.textContent = String(Math.min(maxBeat, Math.floor(e) + 1));
+  }
+  $("nost").textContent = s.nost || "";
+  if (p || isNidra || isMantra || s.kind === "mantra") {
+    figbox.hidden = true;
+    orb.hidden = false;
+    let sc = 0.55;
+    if (s.kind === "mantra") sc = 0.78 + 0.06 * Math.sin(e * 1.4);
+    else if (s.kind === "nidra" || s.kind === "mantratrack") sc = 0.72 + 0.05 * Math.sin(e * 0.8);
+    else if (s.kind === "in") sc = 0.55 + 0.45 * ease(frac);
+    else if (s.kind === "out" || s.kind === "hum") sc = 1 - 0.45 * ease(frac);
+    else if (s.kind === "hi") sc = 1;
+    else if (s.kind === "ho") sc = 0.55;
+    else if (s.kind === "pump") {
+      const ph = e / (s.dur / s.strokes) % 1;
+      sc = 0.8 - 0.18 * (ph < 0.25 ? ph / 0.25 : 1 - (ph - 0.25) / 0.75);
+    } else if (s.kind === "rest" || s.kind === "settle") sc = 0.7 + 0.04 * Math.sin(e * 1.2);
+    orb.style.transform = `scale(${sc})`;
+    orb.classList.toggle("hold", s.kind === "hi" || s.kind === "ho");
+  } else {
+    orb.hidden = true;
+    figbox.hidden = false;
+    const k = s.pose;
+    if (figbox.dataset.k !== k) {
+      figbox.innerHTML = L(k).svg;
+      figbox.dataset.k = k;
+    }
+    figbox.style.opacity = s.kind === "prep" ? 0.55 : 1;
+    markSeq(s.i);
+  }
+};
+const markSeq = (i) => {
+  document.querySelectorAll("#seq li").forEach((li) => li.classList.toggle("cur", +li.dataset.i === i));
+};
+const getWake = async () => {
+  try {
+    if ("wakeLock" in navigator) wake = await navigator.wakeLock.request("screen");
+  } catch (e) {
+  }
+};
+const relWake = () => {
+  try {
+    wake && wake.release();
+  } catch (e) {
+  }
+  wake = null;
+};
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "visible" && running && !paused) getWake();
+});
+const startStudio = () => {
+  audio();
+  if (AC && AC.state === "suspended") AC.resume();
+  rebuild();
+  if (!steps.length) {
+    render(0);
+    return;
+  }
+  running = true;
+  paused = false;
+  getWake();
+  droneSet();
+  enter(0);
+  raf = requestAnimationFrame(loop);
+  $("bPlay").textContent = "⏸ Pause";
+};
+const play = () => {
+  if (!running) {
+    if (typeof pCam !== "undefined" && pCam && pCam.askBeforeStart) {
+      pCam.askBeforeStart(startStudio);
+      return;
+    }
+    startStudio();
+    return;
+  }
+  audio();
+  if (AC && AC.state === "suspended") AC.resume();
+  if (paused) {
+    paused = false;
+    t0 = performance.now() - el * 1e3;
+    getWake();
+    droneSet();
+    const s = steps[idx];
+    const trackAud = activeTrackEl(s);
+    if (s && s.kind === "mantra" && mantraEl) mantraEl.play().catch(() => {});
+    else if (trackAud) {
+      yInternalPlay = true;
+      trackAud.playbackRate = s.kind === "nidra" ? (+S.ynRate || 1) : (+S.mnRate || 1);
+      trackAud.play().catch(() => {});
+      setTimeout(() => { yInternalPlay = false; }, 120);
+    }
+    else if (["in", "out", "hum"].includes(s.kind)) breathSound(s.kind === "hum" ? "hum" : s.kind, s.dur - el);
+    raf = requestAnimationFrame(loop);
+  } else {
+    paused = true;
+    cancelAnimationFrame(raf);
+    pauseMantra();
+    if (yAudio) { try { yAudio.pause(); } catch (e) {} }
+    if (mAudio) { try { mAudio.pause(); } catch (e) {} }
+    stopBreath();
+    if (synth) synth.cancel();
+    droneSet();
+    relWake();
+  }
+  $("bPlay").textContent = running && !paused ? "⏸ Pause" : "▶ Resume";
+};
+const stop = () => {
+  const elapsedSec = running ? Math.round(doneBefore(idx) + el) : 0;
+  running = false;
+  paused = false;
+  cancelAnimationFrame(raf);
+  stopMantra();
+  if (yAudio) { try { yAudio.pause(); yAudio.currentTime = 0; } catch (e) {} }
+  if (mAudio) { try { mAudio.pause(); mAudio.currentTime = 0; } catch (e) {} }
+  stopBreath();
+  if (synth) synth.cancel();
+  droneSet();
+  relWake();
+  $("bPlay").textContent = "▶ Start";
+  if (elapsedSec >= 15) {
+    logSession(elapsedSec);
+    paintStreak();
+    if (pCam && pCam.isLive()) pCam.capture(elapsedSec);
+  }
+  if (pCam && pCam.isLive()) pCam.stop();
+  rebuild();
+  markSeq(-1);
+};
+const jump = (d) => {
+  if (!steps.length) return;
+  const trackAud = running ? activeTrackEl(steps[idx]) : null;
+  if (trackAud) {
+    const nt = Math.max(0, Math.min(trackAud.duration || steps[idx].dur, (trackAud.currentTime || 0) + d * 15));
+    trackAud.currentTime = nt;
+    el = nt;
+    t0 = performance.now() - nt * 1e3;
+    render(el);
+    return;
+  }
+  if (!running) {
+    rebuild();
+    running = true;
+    paused = true;
+    $("bPlay").textContent = "▶ Resume";
+  }
+  let j = idx + d;
+  if (d < 0 && el > 2) j = idx;
+  j = Math.max(0, Math.min(steps.length - 1, j));
+  if (paused) {
+    idx = j;
+    el = 0;
+    stopMantra();
+    stopBreath();
+    render(0);
+    if (steps[j].kind !== "mantra") say(steps[j].say);
+  } else enter(j);
+};
+const adj = (d) => {
+  const s = steps[idx];
+  if (!s) return;
+  const trackAud = running ? activeTrackEl(s) : null;
+  if (trackAud) {
+    const nt = Math.max(0, Math.min(trackAud.duration || s.dur, (trackAud.currentTime || 0) + d));
+    trackAud.currentTime = nt;
+    el = nt;
+    t0 = performance.now() - nt * 1e3;
+    render(el);
+    return;
+  }
+  const nd = Math.max(1, s.dur + d);
+  if (nd <= el + 0.5) return;
+  s.dur = nd;
+  total = steps.reduce((a, x) => a + x.dur, 0);
+  if (!running || paused) render(el);
+  if (running && !paused && ["in", "out", "hum"].includes(s.kind)) breathSound(s.kind === "hum" ? "hum" : s.kind, s.dur - el);
+};
+$("bPlay").addEventListener("click", play);
+$("bStop").addEventListener("click", stop);
+$("bNext").addEventListener("click", () => jump(1));
+$("bPrev").addEventListener("click", () => jump(-1));
+$("bPlus").addEventListener("click", () => adj(5));
+$("bMinus").addEventListener("click", () => adj(-5));
+$("bFull").addEventListener("click", () => {
+  const st = $("stage");
+  if (document.fullscreenElement) document.exitFullscreen();
+  else if (st.requestFullscreen) st.requestFullscreen().catch(() => {
+  });
+});
+document.addEventListener("keydown", (e) => {
+  if (/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) return;
+  if (e.code === "Space") {
+    e.preventDefault();
+    play();
+  } else if (e.key === "ArrowRight") jump(1);
+  else if (e.key === "ArrowLeft") jump(-1);
+  else if (e.key === "+" || e.key === "=") adj(5);
+  else if (e.key === "-") adj(-5);
+  else if (e.key === "Escape" && !document.fullscreenElement) stop();
+  else if (e.key === "f" || e.key === "F") $("bFull").click();
+});
+const setMode = (m) => {
+  if (running) stop();
+  S.mode = m;
+  save();
+  $("tabP").setAttribute("aria-selected", m === "pranayama");
+  $("tabA").setAttribute("aria-selected", m === "asana");
+  $("tabY").setAttribute("aria-selected", m === "yoganidra");
+  $("tabM").setAttribute("aria-selected", m === "mantras");
+  $("setP").hidden = m !== "pranayama";
+  $("setA").hidden = m !== "asana";
+  $("setY").hidden = m !== "yoganidra";
+  $("setM").hidden = m !== "mantras";
+  figbox.dataset.k = "";
+  if (m === "yoganidra") drawY();
+  if (m === "mantras") drawM();
+  rebuild();
+  if (location.hash.slice(1) !== m) history.replaceState(null, "", "#" + m);
+};
+document.querySelector(".tabs").addEventListener("click", (e) => {
+  const b = e.target.closest("button");
+  if (b) setMode(b.dataset.m);
+});
+window.addEventListener("hashchange", () => {
+  const h = location.hash.slice(1);
+  if (h === "asana" || h === "pranayama" || h === "yoganidra" || h === "mantras") setMode(h);
+});
+{
+  const [m, k] = location.hash.slice(1).split("/");
+  if (m === "asana" || m === "pranayama" || m === "yoganidra" || m === "mantras") S.mode = m;
+  if (m === "pranayama" && PP[k]) S.pKey = k;
+  if (m === "asana" && APRESETS[k]) S.aKey = k;
+  if (m === "yoganidra" && (k === "hi" || k === "en")) S.ynLang = k;
+  if (m === "mantras" && MN[k]) S.mnKey = k;
+}
+drawP();
+drawA();
+drawY();
+drawM();
+setMode(S.mode);
+paintStreak();
+{
+  const SK = "stredCustomSeqs";
+  const loadSeqs = () => { try { return JSON.parse(localStorage.getItem(SK) || "[]"); } catch (e) { return []; } };
+  const saveSeqs = (l) => { try { localStorage.setItem(SK, JSON.stringify(l.slice(0, 20))); } catch (e) {} };
+  const drawSaved = () => {
+    const list = loadSeqs();
+    $("aSavedList").innerHTML = list.map((x, i) => `<button type="button" class="chip" data-si="${i}">${esc(x.name)} (${x.seq.length}) <span class="x" data-sd="${i}" aria-label="Delete ${esc(x.name)}">×</span></button>`).join("");
+  };
+  $("aSeqSave").addEventListener("click", () => {
+    const nm = ($("aSeqName").value || "").trim() || "Saved flow " + (loadSeqs().length + 1);
+    const c = aCfg();
+    if (!c.seq.length) return;
+    const list = loadSeqs().filter((x) => x.name !== nm);
+    list.unshift({ name: nm, hold: c.hold, prep: c.prep, rounds: c.rounds, sides: c.sides, seq: c.seq.map((p) => p.slice()) });
+    saveSeqs(list);
+    $("aSeqName").value = "";
+    drawSaved();
+  });
+  $("aSavedList").addEventListener("click", (e) => {
+    const del = e.target.closest("[data-sd]");
+    if (del) {
+      e.stopPropagation();
+      const list = loadSeqs();
+      list.splice(+del.dataset.sd, 1);
+      saveSeqs(list);
+      drawSaved();
+      return;
+    }
+    const b = e.target.closest("[data-si]");
+    if (!b) return;
+    const item = loadSeqs()[+b.dataset.si];
+    if (!item) return;
+    S.aKey = "custom";
+    S.a.custom = { hold: item.hold, prep: item.prep, rounds: item.rounds, sides: item.sides, seq: item.seq.map((p) => p.slice()) };
+    save();
+    drawA();
+    rebuild();
+  });
+  drawSaved();
+}
+{
+  const vp = $("sVoicePick"), vt = $("sVoiceTest");
+  const fillVoices = () => {
+    if (!vp || !window.stredVoices) return;
+    const lang = S.lang === "hi" ? "hi-IN" : "en-IN";
+    const list = window.stredVoices(lang);
+    const cur = window.stredVoicePref();
+    const best = window.stredVoice(lang);
+    vp.innerHTML = `<option value="">Auto (Indian${best ? ": " + esc(best.name.replace(/\s*\(.*$/, "")) : ""})</option>` + list.map((v) => {
+      const ind = /-in$/i.test(v.lang || "") || /india|neerja|prabhat|rishi|veena|lekha|swara|madhur|heera|ravi|aditi|kajal/i.test(v.name || "");
+      return `<option value="${esc(v.name)}"${v.name === cur ? " selected" : ""}>${ind ? "🇮🇳 " : ""}${esc(v.name)} (${esc(v.lang)})</option>`;
+    }).join("");
+  };
+  fillVoices();
+  if (synth && synth.addEventListener) synth.addEventListener("voiceschanged", fillVoices);
+  $("sLang").addEventListener("change", fillVoices);
+  if (vp) vp.addEventListener("change", () => window.stredVoicePref(vp.value));
+  if (vt) vt.addEventListener("click", () => {
+    if (!synth) return;
+    synth.cancel();
+    const lang = S.lang === "hi" ? "hi-IN" : "en-IN";
+    const msg = S.lang === "hi" ? "नमस्ते, स्ट्रेड योग में आपका स्वागत है। गहरी साँस लें।" : "Namaste. Welcome to STRED Yoga. Breathe in slowly for Praanaayaama.";
+    synth.speak(window.stredUtter(msg, lang));
+  });
+}
+</script>
+<script src="auth-gate.js"></script>
+<script src="cam-evidence.js"></script>
+<script>
+var pCam = window.stredCam ? window.stredCam.mount("pCamMount", function() {
+  return { mode: S.mode, name: S.mode === "pranayama" ? PP[S.pKey].t : S.mode === "yoganidra" ? YN[S.ynLang === "en" ? "en" : "hi"].t : S.mode === "mantras" ? MN[MN[S.mnKey] ? S.mnKey : "gayatri"].t : APRESETS[S.aKey].t, sec: running ? Math.round(doneBefore(idx) + el) : Math.round(total) };
+}) : null;
+</script>
+<script src="elevenlabs-speech.js"></script>
+</body>
+</html>

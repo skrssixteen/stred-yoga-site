@@ -1,0 +1,1073 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UGC NET Yoga PYQs</title>
+<link rel="icon" type="image/jpeg" href="../images/stred-logo.jpg">
+<meta name="claude:search" content="A question bank for UGC NET Yoga (code 100): previous-year questions from 14 papers (2018 to 2025), topics repeated across papers, and unit-wise predicted questions, in English with a Kannada option and read-aloud, each with answer and explanation. Filter by unit, session or type, search, reveal answers, or switch to a self-quiz with a live score dial. Saffron study-manual look, like a solved question book or practice test.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Hind:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE exam-hall practice: focused, warm, quick to scan
+   IDEA a solved question book with a tear-off answer strip; the quiz dial is a japa-mala of beads
+   PICTURE a mala ring of 108 beads in the header that fills saffron as you score
+   COLOUR white ground, saffron band, kumkum red for wrong/flags, leaf green only for correct
+   TYPE Rozha One display + Hind text
+   LAYOUT band: title + facts left, mala dial right; sticky filter bar; one column of question cards; sources at the end */
+:root{color-scheme:light;--bg:#ffffff;--ink:#22180f;--mute:#6b5a4b;--saf:#e8730c;--kum:#a3162b;--ok:#1d7a3a;--okt:#e6f5ea;--bad:#fbe6e8;--tint:#fff1df;--card:#ffffff;--line:#ecdcc8;--hl:#ffe3a8}:root[data-theme=dark]{color-scheme:dark;--bg:#17120e;--ink:#f2e9df;--mute:#b8a898;--saf:#a84f08;--kum:#ff8f98;--ok:#7fd69a;--okt:#173322;--bad:#3a1a1e;--tint:#2a1d13;--card:#1f1812;--line:#3a2c20;--hl:#5a3f12}@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#17120e;--ink:#f2e9df;--mute:#b8a898;--saf:#a84f08;--kum:#ff8f98;--ok:#7fd69a;--okt:#173322;--bad:#3a1a1e;--tint:#2a1d13;--card:#1f1812;--line:#3a2c20;--hl:#5a3f12}}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Hind,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Rozha One",Georgia,serif;font-weight:400;line-height:1.06;text-wrap:balance;margin:0}
+.band{padding:52px 5vw;padding:clamp(26px,4vw,52px) max(5vw,16px)}
+.top{background:var(--saf);color:#fff}
+.topin{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:56px;gap:clamp(20px,4vw,56px);align-items:center}
+.top h1{font-size:52px;font-size:clamp(34px,5vw,52px)}
+.top p{margin:10px 0;max-width:62ch}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.facts span{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.4);border-radius:12px;padding:8px 14px;font-weight:600}
+.facts b{font-family:"Rozha One",Georgia,serif;font-weight:400;font-size:24px;margin-right:6px}
+.dial{position:relative;aspect-ratio:1;width:100%;max-width:300px;justify-self:center}
+.dial svg{width:100%;height:100%;display:block}
+.dial .mid{position:absolute;top:0;right:0;bottom:0;left:0;inset:0;display:grid;place-content:center;text-align:center}
+.dial .big{font-family:"Rozha One",Georgia,serif;font-size:56px;font-size:clamp(40px,7vw,56px);line-height:1}
+.dial .sm{font-size:14px;font-weight:600}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.barin{max-width:1100px;margin:0 auto;padding:8px 5vw;padding:8px max(5vw,16px);display:flex;flex-direction:column;gap:8px}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.seg{display:flex;border:1.5px solid var(--saf);border-radius:10px;overflow:hidden}
+.seg button{border:0;border-radius:0}
+button,select,input{font:600 15px Hind,sans-serif;color:var(--ink)}
+button{height:42px;padding:0 14px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);cursor:pointer;white-space:nowrap}
+button[aria-pressed=true]{background:var(--saf);color:#fff;border-color:var(--saf)}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--kum);outline-offset:2px}
+select,input{height:42px;border:1.5px solid var(--line);border-radius:10px;background:var(--card);padding:0 12px;font-size:16px;line-height:1.2}
+input{flex:1 1 200px}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:thin;padding-bottom:2px}
+.chips button{flex:none;min-width:44px;height:38px;border-radius:19px;background:var(--tint);border-color:transparent}
+.chips button[aria-pressed=true]{background:var(--saf);color:#fff}
+@media(min-width:720px){.chips{flex-wrap:wrap;overflow-x:visible}}
+@media(max-width:719px){.chips{-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent 100%);mask-image:linear-gradient(90deg,#000 88%,transparent 100%);padding-right:24px}}
+.topbars{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:14px}
+.topbars .lang{margin-bottom:0}
+.backbtn{display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:0 14px;border-radius:10px;border:1.5px solid rgba(255,255,255,.7);color:#fff;text-decoration:none;font-weight:700;font-size:15px}
+.backbtn:hover{background:rgba(255,255,255,.15)}
+.bmbtn{float:right;margin:-4px 4px 4px 0;height:40px;padding:0 11px;border-radius:20px;font-size:14px}
+.bmbtn[aria-pressed=true]{background:var(--hl);border-color:var(--saf);color:var(--ink)}
+.mast{display:flex;flex-wrap:wrap;gap:6px;padding:6px 0 2px}
+.mast span{font-size:12.5px;font-weight:600;padding:3px 9px;border-radius:999px;background:var(--tint);border:1px solid var(--line)}
+.mast span.good{background:var(--okt);color:var(--ok);border-color:var(--ok)}
+.mast span.weak{background:var(--bad);color:var(--kum);border-color:var(--kum)}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;border-color:var(--saf)}
+.timer.on{background:var(--saf);color:#fff}
+.cnt{font-size:14px;color:var(--mute)}
+main{max-width:1100px;margin:0 auto;padding:16px 5vw 40px;padding:16px max(5vw,16px) 40px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin:14px 0}
+.meta{display:flex;flex-wrap:wrap;gap:6px;font-size:13px;font-weight:700;margin-bottom:6px}
+.meta span{padding:2px 9px;border-radius:9px;background:var(--tint)}
+.meta .pyq{background:var(--saf);color:#fff}
+.meta .pred{background:transparent;border:1.5px dashed var(--saf);color:var(--saf)}
+.meta .fl{background:var(--bad);color:var(--kum)}
+.q{font-size:17px;font-weight:600;margin:0 0 10px}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.opts button{height:auto;min-height:44px;text-align:left;white-space:normal;font-weight:400;padding:8px 12px;display:flex;gap:8px}
+.opts button i{font-style:normal;font-weight:700;color:var(--saf)}
+.opts button.ok{background:var(--okt);border-color:var(--ok)}
+.opts button.no{background:var(--bad);border-color:var(--kum)}
+.ans{margin-top:10px;padding:10px 12px;border-left:4px solid var(--ok);background:var(--okt);border-radius:0 10px 10px 0}
+.ans b{color:var(--ok)}
+.self{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+.ks{font-weight:600}.kk{background:var(--okt)!important;color:var(--ok)}.kc{background:var(--tint)}.ku{background:var(--bad)!important;color:var(--kum)}
+.it{margin:0 0 10px;padding-left:1.6em}.it li{margin:2px 0}
+.lt{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 16px;margin:0 0 10px;font-size:15.5px}.lt div{border-bottom:1px solid var(--line);padding:3px 0}
+.ps{margin:0 0 10px;font-size:15px}.ps summary{cursor:pointer;color:var(--saf);font-weight:700;min-height:32px}
+.ar{margin:0 0 10px}.ar p{margin:4px 0}
+.more{display:block;margin:10px auto;border-color:var(--saf)}
+.lang{display:inline-flex;border:1.5px solid rgba(255,255,255,.7);border-radius:10px;overflow:hidden;margin-bottom:14px}
+.lang button{border:0;border-radius:0;background:transparent;color:#fff}.lang button[aria-pressed=true]{background:#fff;color:var(--saf)}
+.facts i{font-style:normal}
+.spk{float:right;margin:-4px -6px 4px 8px;width:44px;height:40px;padding:0;display:grid;align-items:center;justify-items:center;place-items:center;border-radius:20px}
+.spk svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+.spk[aria-pressed=true]{background:var(--saf);color:#fff;border-color:var(--saf)}
+.grp h3{font-family:"Rozha One",Georgia,serif;font-weight:400;font-size:22px;margin:0 0 6px;line-height:1.15}
+.fact{background:var(--tint);border-radius:10px;padding:10px 12px;margin:8px 0}
+.gq{border-top:1px solid var(--line);padding:8px 0;font-size:15.5px}
+.gq .gsrc{font-size:13px;font-weight:700;color:var(--saf);margin:0}
+.gq .ga{color:var(--ok);font-weight:600}
+.empty{padding:40px 0;text-align:center;color:var(--mute)}
+.src{max-width:1100px;margin:0 auto;padding:0 5vw 48px;padding:0 max(5vw,16px) 48px}
+.src h2{font-size:36px;font-size:clamp(26px,3.4vw,36px);border-top:6px solid var(--saf);padding-top:14px;margin-bottom:8px}
+.src li{margin:4px 0}
+.src a{color:var(--kum)}
+.note{font-size:14px;color:var(--mute)}
+@media(max-width:700px){.bar{position:static}.topin{grid-template-columns:minmax(0,1fr)}.dial{max-width:220px}.opts{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){.bead{transition:fill .35s}}
+
+/* compat fallbacks */
+.nfg .facts>*{margin-right:10px;margin-bottom:10px}.nfg .facts>*:last-child{margin-right:0}
+.nfg .barin>*{margin-bottom:8px}.nfg .barin>*:last-child{margin-bottom:0}
+.nfg .row>*{margin-right:8px;margin-bottom:8px}.nfg .row>*:last-child{margin-right:0}
+.nfg .chips>*{margin-right:6px}.nfg .chips>*:last-child{margin-right:0}
+.nfg .meta>*{margin-right:6px;margin-bottom:6px}.nfg .meta>*:last-child{margin-right:0}
+.nfg .opts button>*{margin-right:8px}.nfg .opts button>*:last-child{margin-right:0}
+.nfg .self>*{margin-right:8px;margin-bottom:8px}.nfg .self>*:last-child{margin-right:0}
+@supports not (width:clamp(1px,1px,1px)){@media(max-width:720px){.band{padding:26px 5vw}.topin{gap:20px}.top h1{font-size:34px}.dial .big{font-size:40px}.src h2{font-size:26px}}}
+@supports not (aspect-ratio:1){}
+</style><script>
+/* compat: polyfills + flex-gap detection for older browsers (ES5) */
+(function(){
+var d=document.documentElement;
+try{var f=document.createElement('div');f.style.cssText='display:flex;flex-direction:column;row-gap:1px;position:absolute;visibility:hidden';f.appendChild(document.createElement('div'));f.appendChild(document.createElement('div'));d.appendChild(f);if(f.scrollHeight!==1){d.className+=' nfg';}d.removeChild(f);}catch(e){}
+if(!Object.fromEntries){Object.fromEntries=function(it){var o={};Array.prototype.forEach.call(Array.from?Array.from(it):it,function(p){o[p[0]]=p[1];});return o;};}
+if(!Object.entries){Object.entries=function(o){return Object.keys(o).map(function(k){return [k,o[k]];});};}
+if(!Object.values){Object.values=function(o){return Object.keys(o).map(function(k){return o[k];});};}
+if(!Array.prototype.flat){Array.prototype.flat=function(n){n=n===undefined?1:n;return this.reduce(function(a,v){return a.concat(Array.isArray(v)&&n>0?v.flat(n-1):v);},[]);};}
+if(!Array.prototype.includes){Array.prototype.includes=function(x){return this.indexOf(x)!==-1;};}
+if(!String.prototype.includes){String.prototype.includes=function(x,s){return this.indexOf(x,s||0)!==-1;};}
+if(!String.prototype.padStart){String.prototype.padStart=function(n,c){var s=String(this);c=c===undefined?' ':String(c);while(s.length<n){s=c+s;}return s.slice(-n);};}
+if(window.NodeList&&!NodeList.prototype.forEach){NodeList.prototype.forEach=Array.prototype.forEach;}
+if(!Element.prototype.matches){Element.prototype.matches=Element.prototype.webkitMatchesSelector||Element.prototype.msMatchesSelector;}
+if(!Element.prototype.closest){Element.prototype.closest=function(s){var e=this;while(e&&e.nodeType===1){if(e.matches(s)){return e;}e=e.parentNode;}return null;};}
+if(!Element.prototype.append){Element.prototype.append=function(){for(var i=0;i<arguments.length;i++){var a=arguments[i];this.appendChild(typeof a==='string'?document.createTextNode(a):a);}};}
+if(!Element.prototype.remove){Element.prototype.remove=function(){if(this.parentNode){this.parentNode.removeChild(this);}};}
+if(window.Promise&&!Promise.prototype.finally){Promise.prototype.finally=function(f){return this.then(function(v){f();return v;},function(e){f();throw e;});};}
+})();
+</script>
+</head><body>
+<script>
+(function() {
+  var IN = {
+    en: [/neerja/i, /prabhat/i, /aarav/i, /ananya/i, /kavya/i, /kunal/i, /rehaan/i, /rishi/i, /veena/i, /sangeeta/i, /tarik/i, /vani/i, /kiyara/i, /neel/i, /isha/i, /heera/i, /ravi/i, /raveena/i, /aditi/i, /kajal/i, /india/i, /bharat/i, /indic/i],
+    hi: [/swara/i, /madhur/i, /aarav/i, /ananya/i, /kavya/i, /kunal/i, /rehaan/i, /lekha/i, /kalpana/i, /hemant/i, /aditi/i, /kajal/i, /हिन्दी|hindi/i, /india/i],
+    kn: [/sapna/i, /gagan/i, /kannada|ಕನ್ನಡ/i]
+  };
+  var ANY_IN = /neerja|prabhat|aarav|ananya|kavya|kunal|rehaan|rishi|veena|sangeeta|tarik|vani|kiyara|neel|isha|heera|ravi|raveena|aditi|kajal|swara|madhur|arjun|lekha|kalpana|hemant|sapna|gagan|pallavi|valluvar|mohan|shruti|dhwani|niranjan|tanishaa|bhaskar|bashkar|aarohi|manohar|sobhana|midhun|subhasini|sukanya|india|bharat|indic|हिन्दी|ಕನ್ನಡ|தமிழ்|తెలుగు|বাংলা|मराठी|ગુજરાતી|മലയാളം|ਪੰਜਾਬੀ/i;
+  var PREF_K = "stredVoicePref", cachedV = [];
+  function norm(l) {
+    return String(l || "").replace("_", "-").toLowerCase();
+  }
+  function pullVoices() {
+    var ss = window.speechSynthesis;
+    if (!ss) return [];
+    try {
+      var got = ss.getVoices() || [];
+      if (got.length) cachedV = got;
+    } catch (e) {}
+    return cachedV;
+  }
+  function isIndianVoice(v) {
+    var l = norm(v && v.lang), n = (v && v.name) || "";
+    return /-in$/.test(l) || ANY_IN.test(n);
+  }
+  function scoreVoice(v, code, base) {
+    var l = norm(v.lang), n = v.name || "", s = 0, ind = isIndianVoice(v);
+    if (l === code) s = 160;
+    else if (l.slice(0, 2) === base && /-in$/.test(l)) s = 140;
+    else if (base === "en" && l === "hi-in") s = 92;
+    else if (base === "en" && /-in$/.test(l)) s = 76;
+    else if (l.slice(0, 2) === base) s = base === "en" ? (ind ? 95 : 10) : 65;
+    else if (/-in$/.test(l) && base === "hi") s = 22;
+    else return -1;
+    var pref = IN[base] || [];
+    for (var i = 0; i < pref.length; i++) {
+      if (pref[i].test(n)) { s += 38 - i; break; }
+    }
+    if (ind) s += 24;
+    if (/natural|online|neural|enhanced|premium|expressive/i.test(n)) s += 16;
+    if (/google/i.test(n)) s += 8;
+    return s;
+  }
+  window.stredVoicePref = function(name) {
+    if (arguments.length) {
+      try { if (name) localStorage.setItem(PREF_K, name); else localStorage.removeItem(PREF_K); } catch (e) {}
+      return name;
+    }
+    try { return localStorage.getItem(PREF_K) || ""; } catch (e) { return ""; }
+  };
+  window.stredVoice = function(code) {
+    var vs = pullVoices();
+    if (!vs.length) return null;
+    code = norm(code || "en-in");
+    var base = code.slice(0, 2);
+    if (base === "sa") { base = "hi"; code = "hi-in"; }
+    var saved = window.stredVoicePref();
+    if (saved) {
+      for (var j = 0; j < vs.length; j++) {
+        if (vs[j].name === saved) {
+          var vl = norm(vs[j].lang);
+          if (vl.slice(0, 2) === base || (base === "en" && /-in$/.test(vl))) return vs[j];
+        }
+      }
+    }
+    var best = null, bs = -1;
+    for (var k = 0; k < vs.length; k++) {
+      var s = scoreVoice(vs[k], code, base);
+      if (s > bs) { bs = s; best = vs[k]; }
+    }
+    return best;
+  };
+  var YOGA_PHON = [
+    [/\bS-?VYASA\b/gi, "Ess Vyaasa"],
+    [/\bIAYT\b/g, "I A Y T"],
+    [/\bUGC[\s-]NET\b/gi, "U G C Net"],
+    [/\b[sś]av[aā]sana\b/gi, "Shavaasana"],
+    [/\bpr[aā][nṇ][aā]y[aā]ma\b/gi, "Praanaayaama"],
+    [/\b[aā]sana(s?)\b/gi, "Aasana$1"],
+    [/\bg[iī]t[aā]\b/gi, "Geetaa"],
+    [/\bupani[sṣ]ad(s?)\b/gi, "Upanishad$1"],
+    [/\bs[uū]tra(s?)\b/gi, "Sootra$1"]
+  ];
+  window.stredSpeakText = function(text, code) {
+    var s = String(text || "").replace(/[।॥|]+/g, ", ").replace(/\s*[·•—–]\s*/g, ", ").replace(/\s+/g, " ").trim();
+    if (/^en/i.test(code || "en-IN")) {
+      for (var i = 0; i < YOGA_PHON.length; i++) s = s.replace(YOGA_PHON[i][0], YOGA_PHON[i][1]);
+      s = s.replace(/ā/g, "aa").replace(/Ā/g, "Aa").replace(/ī/g, "ee").replace(/Ī/g, "Ee").replace(/ū/g, "oo").replace(/Ū/g, "Oo").replace(/ṛ/g, "ri").replace(/Ṛ/g, "Ri").replace(/[śṣ]/g, "sh").replace(/[ŚṢ]/g, "Sh").replace(/ñ/g, "ny").replace(/ṅ/g, "ng").replace(/[ṭḍṇ]/g, function(c) { return { "ṭ": "t", "ḍ": "d", "ṇ": "n" }[c]; }).replace(/[ṬḌṆ]/g, function(c) { return { "Ṭ": "T", "Ḍ": "D", "Ṇ": "N" }[c]; }).replace(/[ṁṃ]/g, "m").replace(/ḥ/g, "ha");
+    }
+    return s;
+  };
+  window.stredUtter = function(text, code, rate) {
+    var c = code || "en-IN";
+    var u = new SpeechSynthesisUtterance(window.stredSpeakText(text, c));
+    var v = window.stredVoice(c);
+    u.lang = v ? v.lang : c;
+    if (v) u.voice = v;
+    u.rate = rate || (/^en/i.test(c) ? 0.91 : 0.86);
+    u.pitch = 1.02;
+    return u;
+  };
+  try {
+    if (window.speechSynthesis) {
+      pullVoices();
+      if (window.speechSynthesis.addEventListener) window.speechSynthesis.addEventListener("voiceschanged", pullVoices);
+    }
+  } catch (e) {}
+})();
+</script>
+
+<header class="band top"><div class="topin">
+<div>
+<div class="topbars">
+<a id="stredBack" class="backbtn" href="../#qbank">&#8592; STRED YOGA</a>
+<div class="lang" role="group" aria-label="Language"><button data-lang="en" aria-pressed="true">English</button><button data-lang="kn" aria-pressed="false" lang="kn">ಕನ್ನಡ</button></div>
+<span id="stuBadge" style="display:none;font-size:13.5px;font-weight:700;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.4)"></span>
+</div>
+<h1 data-i="h1">UGC NET Yoga: previous-year and predicted questions</h1>
+<p data-i="p1">Paper 2, subject code 100. Real questions from 14 papers, July 2018 to June 2025, plus predicted questions for all ten units. Every question has an answer and a short reason.</p>
+<p style="font-size:14px" data-i="p2">Each previous-year answer shows where it comes from: NTA key, cross-checked, or worked out from the texts when no key was available. Several papers are in Hindi, as printed.</p>
+<div class="facts"><span><b id="fS">0</b><i data-i="fS">papers</i></span><span><b id="fP">0</b><i data-i="fP">previous-year</i></span><span><b id="fG">0</b><i data-i="fG">repeated topics</i></span><span><b id="fR">0</b><i data-i="fR">predicted</i></span></div>
+</div>
+<div class="dial" aria-live="polite"><svg viewBox="0 0 300 300" id="mala" aria-hidden="true"></svg><div class="mid"><div class="big" id="dScore">0</div><div class="sm" id="dSub">quiz score</div></div></div>
+</div></header>
+
+<div class="bar"><div class="barin">
+<div class="row">
+<div class="seg" role="group" aria-label="Question type"><button data-t="all" aria-pressed="true" data-i="all">All</button><button data-t="p" aria-pressed="false" data-i="pyq">Previous year</button><button data-t="g" aria-pressed="false" data-i="rep">Repeated</button><button data-t="r" aria-pressed="false" data-i="pred">Predicted</button></div>
+<select id="sess" aria-label="Session"><option value="">All sessions</option></select>
+<input id="q" type="search" placeholder="Search a word, e.g. Nadabindu" aria-label="Search">
+</div>
+<div class="row">
+<div class="chips" id="units" role="group" aria-label="Unit"></div>
+</div>
+<div class="row">
+<button id="bAns" aria-pressed="false" data-i="show">Show answers</button>
+<button id="bQuiz" aria-pressed="false" data-i="quiz">Quiz mode</button>
+<button id="bShuf" data-i="shuf">Shuffle</button>
+<button id="bReset" data-i="reset">Reset score</button>
+<select id="fStatus" aria-label="Filter by progress">
+  <option value="all">All questions</option>
+  <option value="todo">Unanswered</option>
+  <option value="wrong">Wrong answers</option>
+  <option value="saved">Saved / flagged</option>
+</select>
+<button id="bTimer" class="timer" aria-pressed="false" title="Start a 30-minute timed sprint">⏱ 30m Sprint</button>
+<span class="cnt" id="cnt"></span>
+</div>
+<div class="mast" id="mast" hidden></div>
+<p class="note" id="vnote" hidden></p>
+</div></div>
+
+<main id="list"></main>
+
+<section class="src">
+<h2>Sources and coverage</h2>
+<p>Only questions taken from actual papers are marked as previous-year. Nothing in the predicted set is presented as a past question.</p>
+<ul>
+<li><b>Included (14 papers, 1,371 questions):</b> Jul 2018 (8 Jul), Dec 2018 (22 Dec S1), Jun 2019 (26 Jun S1), Dec 2019 (6 Dec S1), Jun 2020 cycle (5 Nov 2020 S2), Dec 2020 + Jun 2021 (22 Nov 2021 S1), Dec 2021 + Jun 2022 (9 Jul 2022), Dec 2022 cycle (21 Feb 2023 S2), Jun 2023 (21 Jun 2023), Dec 2023 (8 Dec 2023 S2), Jun 2024 (18 Jun, the cancelled exam), Jun 2024 re-exam (4 Sep 2024), Dec 2024 cycle (7 Jan 2025 S2), Jun 2025 (27 Jun 2025 S2).</li>
+<li><b>Where they come from:</b> 13 papers are from the open <a href="https://github.com/imeditatedaily/NETPYQ">NETPYQ question bank</a>, transcribed from NTA question papers and response sheets. Its answers follow NTA's key for Dec 2018, Jun 2019 and Jun 2025. They're cross-checked for most of Jul 2018 and part of Dec 2019, and worked out from the texts for the rest. The 22 Nov 2021 set (71 questions, English) is my own, read from the NTA paper text on <a href="https://docs.aglasem.com/view/046090de-a142-11ec-9431-0a5e36bc6706">AglaSem Docs</a>.</li>
+<li><b>Still missing:</b> the Dec 2025 cycle (held 2 Jan 2026) and Jun 2026 (held 30 Jun 2026). Both papers exist only as image PDFs (<a href="https://docs.aglasem.com/view/da4a3a10-7ad7-11f1-9d7d-0aa932765c8b">Jan 2026</a>, <a href="https://docs.aglasem.com/view/fe9bca20-eb3c-11f1-a70d-0aa932765c8b">Jun 2026</a>), which I couldn't read. Only one shift per cycle is included; other shifts of the same cycle aren't.</li>
+<li><b>Language:</b> Jul 2018, Dec 2018, Jun 2019, Dec 2019 and Sep 2024 are the Hindi versions, and Jun 2025 mixes Hindi and English as on the response sheet.</li>
+<li><b>Repeated topics</b> group questions that came up in two or more papers (55 topics), found by comparing all the papers and checked by hand. Topics asked most often come first.</li>
+<li><b>Kannada</b> covers the page controls, all predicted questions and the repeated-topic summaries. Previous-year questions stay in the language they were printed in. Read-aloud uses your device's voices; for Kannada, add a Kannada text-to-speech voice in your phone settings if none is installed.</li>
+<li><b>Predicted questions</b> are my picks from the syllabus and from patterns in these papers.</li>
+</ul>
+<p class="note">Your quiz score is saved only in this browser.</p>
+</section>
+
+<script>
+const S21 = "Dec 2020 + Jun 2021 (22 Nov 2021, S1)";
+const Q = [
+  // ===== PYQs: UGC NET Yoga (100), held 22 Nov 2021 Shift 1 (Dec 2020 + June 2021 cycle) =====
+  { t: "p", k: "u", s: S21, n: 1, u: 2, q: "According to the Muktika Upanishad, how many Upanishads are there?", o: ["11", "10", "108", "223"], a: 2, e: "Muktika Upanishad lists 108 Upanishads (Rama tells Hanuman)." },
+  { t: "p", k: "u", s: S21, n: 2, u: 1, q: "The famous theory (vada) of Samkhya Darshana is:", o: ["Satkaryavada", "Asatkaryavada", "Vivartavada", "Sadasatkhyativada"], a: 0, e: "Samkhya holds that the effect pre-exists in its material cause (sat-karya). Asatkaryavada belongs to Nyaya-Vaisheshika; Vivartavada to Advaita Vedanta." },
+  { t: "p", k: "u", s: S21, n: 3, u: 1, q: 'The term "Shruti" refers to:', o: ["Yajnavalkya Smriti", "Bhagavad Gita", "Veda", "Purana"], a: 2, e: "Shruti = revealed literature, the Vedas (with Upanishads). Smritis, Puranas, Gita are Smriti/remembered texts." },
+  { t: "p", k: "u", s: S21, n: 4, u: 1, q: "Gautama, the propounder of Nyaya, is also known as:", o: ["Pragya Chakshu", "Akshapada", "Prabhupada", "Vatsyayana"], a: 1, e: "Gautama is called Akshapada. Vatsyayana wrote the Nyaya Bhashya on his sutras." },
+  { t: "p", k: "u", s: S21, n: 5, u: 2, q: `Taittiriya Upanishad's "Yato vacho nivartante aprapya manasa saha" describes:`, o: ["The world", "Education", "Brahma (Brahman)", "Cause and effect"], a: 2, e: "Brahmananda Valli: Brahman (its bliss) is that from which words return, along with the mind, not reaching it." },
+  { t: "p", k: "u", s: S21, n: 6, u: 2, q: "In the Gita, the sthitaprajna withdraws his senses from their objects like a:", o: ["Boat", "Soil", "Turtle", "Elephant"], a: 2, e: `Gita 2.58: "yada samharate chayam kurmo'nganiva sarvashah" — like a tortoise drawing in its limbs.` },
+  { t: "p", k: "u", s: S21, n: 8, u: 2, q: "Yoga Vasishtha: the movement (spanda) of prana sets ____ in motion; fill the blank.", o: ["Buddhi", "Hridayam", "Indriyah", "Manah"], a: 3, e: "Yoga Vasishtha links prana-spanda and the mind: when prana moves the mind moves, and stilling prana stills the mind (manah). Verify against your text.", v: 1 },
+  { t: "p", k: "u", s: S21, n: 10, u: 3, q: "In the Nadabindu Upanishad, the name of the 12th matra is:", o: ["Dhriti", "Ghoshini", "Vayuvegini", "Brahmi"], a: 3, e: "12 matras: Ghoshini, Vidyunmali, Patangini, Vayuvegini, Namadheya, Aindri, Vaishnavi, Shankari, Mahati, Dhriti, Nari, Brahmi." },
+  { t: "p", k: "u", s: S21, n: 11, u: 2, q: 'Which Upanishad explains the form of God in "Mayam tu prakritim vidyan mayinam tu maheshvaram"?', o: ["Yogaraja", "Yogatattva", "Shvetashvatara", "Trishikhibrahmana"], a: 2, e: "Shvetashvatara Upanishad 4.10: know Prakriti as maya and the great Lord as the wielder of maya." },
+  { t: "p", k: "u", s: S21, n: 13, u: 4, q: 'In the Yoga Sutra, "Prakasha" (illumination) relates to:', o: ["Atma", "Sattva guna", "Rajas guna", "Surya"], a: 1, e: "YS 2.18 prakasha-kriya-sthiti-shilam: prakasha = sattva, kriya = rajas, sthiti = tamas." },
+  { t: "p", k: "u", s: S21, n: 14, u: 4, q: '"Shabdartha-jnana-vikalpaih sankirna" is the description of which samapatti?', o: ["Savitarka", "Nirvitarka", "Nirvichara", "Asmita"], a: 0, e: "YS 1.42: savitarka samapatti is mixed with word, meaning and idea. Nirvitarka (1.43) is free of them." },
+  { t: "p", k: "u", s: S21, n: 15, u: 4, q: "Purushakhyati relates to:", o: ["Asamprajnata samadhi", "Nirbija samadhi", "Para vairagya", "Apara vairagya"], a: 2, e: "YS 1.16: tat param purushakhyater gunavaitrishnyam — para vairagya follows Purusha-knowledge." },
+  { t: "p", k: "u", s: S21, n: 16, u: 4, q: "Which of these is described as klishta and aklishta?", o: ["Chittabhumi", "Chittavritti", "Klesha", "Karma"], a: 1, e: "YS 1.5: vrittayah panchatayyah klishta aklishtah." },
+  { t: "p", k: "u", s: S21, n: 18, u: 5, q: "According to Hatha Pradipika, on perfecting which asana do the three bandhas come about by themselves?", o: ["Siddhasana", "Paschimottanasana", "Kukkutasana", "Uttanakurmasana"], a: 0, e: "HP 1.42-43: when Siddhasana is mastered, the three bandhas arise spontaneously." },
+  { t: "p", k: "u", s: S21, n: 20, u: 3, q: "How many yamas are given in the Vasishtha Samhita?", o: ["5", "7", "10", "12"], a: 2, e: "Vasishtha Samhita (like Shandilya Upanishad and HP tradition) lists 10 yamas." },
+  { t: "p", k: "u", s: S21, n: 22, u: 6, q: "Who first discovered the cell?", o: ["Robert Hooke (1665)", "Leeuwenhoek", "Schleiden", "Schwann"], a: 0, e: "Robert Hooke described cells in cork in Micrographia, 1665. (Options here are shortened from the paper.)" },
+  { t: "p", k: "u", s: S21, n: 23, u: 6, q: "The volume of air breathed in and out in normal quiet breathing is:", o: ["Residual volume", "Tidal volume", "Vital capacity", "Total lung capacity"], a: 1, e: "Tidal volume, about 500 mL in an adult." },
+  { t: "p", k: "u", s: S21, n: 24, u: 6, q: 'Who defined stress as "the nonspecific response of the body to any demand"?', o: ["Baron", "Hans Selye", "Morgan and King", "Holmes and Masuda"], a: 1, e: "Hans Selye, father of stress research (General Adaptation Syndrome)." },
+  { t: "p", k: "u", s: S21, n: 26, u: 6, q: "How many rasas (tastes) are there in Ayurveda?", o: ["Six", "Seven", "Eight", "Nine"], a: 0, e: "Madhura, amla, lavana, katu, tikta, kashaya." },
+  { t: "p", k: "u", s: S21, n: 27, u: 6, q: "Which vayu aids speech?", o: ["Udana", "Samana", "Apana", "Prana"], a: 0, e: "Udana, in the throat region, governs speech and upward movement." },
+  { t: "p", k: "u", s: S21, n: 29, u: 6, q: "The correct formula for BMI is:", o: ["Weight (kg) / height (m)²", "Weight (g) / height (m)", "Weight (kg) / height (m)", "Weight (g) / height (cm)²"], a: 0, e: "BMI = kg/m². Option wording condensed from the paper." },
+  { t: "p", k: "u", s: S21, n: 30, u: 8, q: "Hot flashes, disturbed sleep and emotional changes are features of:", o: ["Pre-menstrual syndrome", "Metabolic syndrome", "Nephrotic syndrome", "Menopausal syndrome"], a: 3, e: "Classic menopausal symptoms (falling oestrogen)." },
+  { t: "p", k: "u", s: S21, n: 31, u: 6, q: "Acromegaly results from excess of:", o: ["Adrenaline", "Growth hormone", "Calcium", "Vasopressin"], a: 1, e: "Excess GH after growth plates close gives acromegaly; before closure, gigantism." },
+  { t: "p", k: "u", s: S21, n: 33, u: 9, q: '"Simple to complex" and "known to unknown" are which principles of teaching?', o: ["Psychological", "Educational", "Sociological", "Yogic"], a: 1, e: "These are maxims of teaching (educational principles).", v: 1 },
+  { t: "p", k: "u", s: S21, n: 34, u: 5, q: "Sagarbha and Nigarbha kumbhakas are mentioned in:", o: ["Shiva Samhita", "Hatha Pradipika", "Gheranda Samhita", "Vasishtha Samhita"], a: 2, e: "Gheranda Samhita 5: sahita kumbhaka is of two kinds, sagarbha (with bija mantra) and nigarbha (without)." },
+  { t: "p", k: "u", s: S21, n: 35, u: 5, q: "When should pranayama be practised?", o: ["Before shatkarma", "Before perfection in asana", "After perfection in asana", "After perfection in pratyahara"], a: 2, e: "HP 2.1: athasane dridhe yogi... once asana is firm, practise pranayama." },
+  { t: "p", k: "u", s: S21, n: 38, u: 6, q: "The ability of a nerve fibre to carry impulses away from the stimulated area is:", o: ["Excitability", "Contractibility", "Elasticity", "Conductivity"], a: 3, e: "Conductivity = propagation of the impulse; excitability = responding to a stimulus." },
+  { t: "p", k: "u", s: S21, n: 39, u: 3, q: "According to the Yoga Kundali Upanishad, the sahita kumbhakas are:", o: ["Plavani, Murchha, Sitkari", "Suryabhedana, Ujjayi, Shitali, Bhastrika", "Bahya, Abhyantara, Stambha", "Mitahara and Asana"], a: 1, e: "Yoga Kundali Up. 1: sahita kumbhaka is fourfold: suryabheda, ujjayi, shitali, bhastrika." },
+  { t: "p", k: "u", s: S21, n: 40, u: 6, q: "Difficulty in swallowing food is called:", o: ["Achalasia", "Dysphagia", "Dysplasia", "Dyspnoea"], a: 1, e: "Dysphagia. Dyspnoea = breathlessness." },
+  { t: "p", k: "u", s: S21, n: 42, u: 1, q: "Works of Tulsidas: (A) Ramayana (B) Ramcharitmanas (C) Vinay Patrika (D) Vairagya Shataka (E) Niti Shataka", o: [], a: -1, e: "Answer: B and C. Vairagya and Niti Shatakas are by Bhartrihari." },
+  { t: "p", k: "u", s: S21, n: 43, u: 5, q: "Works attributed to Gorakhnath: (A) Hatha Ratnavali (B) Siddha Siddhanta Paddhati (C) Gheranda Samhita (D) Yoga Bija (E) Hatha Pradipika", o: [], a: -1, e: "Answer: B and D. Hatha Ratnavali is by Srinivasa, HP by Swatmarama, GS by Gheranda." },
+  { t: "p", k: "u", s: S21, n: 44, u: 2, q: "Per Yoga Vasishtha, on Adhi and Vyadhi: (A) two causes of jnana (B) two causes of sorrow (C) freedom from them is pleasant (D) their decay is moksha (E) freedom from them is sorrowful", o: ["A, B, C", "B, D, E", "A, D, E", "B, C, D"], a: 3, e: "Adhi (mental) and vyadhi (physical) cause sorrow; their destruction is bliss and moksha." },
+  { t: "p", k: "u", s: S21, n: 46, u: 3, q: "Per Yoga Kundali Upanishad: (A) three causes of chitta flicker: vasana, vayu, heavy diet (B) two causes: vasana and vayu (C) two means to conquer prana: asana, shakti chalana (D) three means: mitahara, asana, shakti chalana", o: ["A, C", "B, C", "B, D", "A, D"], a: 2, e: "Opening verses: hetudvayam hi chittasya vasana cha samiranah; prana is conquered by mitahara, asana and shakti chalana." },
+  { t: "p", k: "u", s: S21, n: 47, u: 3, q: "Per Yogatattva Upanishad, first signs of yoga siddhi: (A) lightness of body (B) freedom from cruelty (C) stoutness (D) increased digestive fire (E) reduced digestive fire", o: ["B, C", "B, E", "A, D", "C, E"], a: 2, e: "Lightness, glow, increased digestive fire and slimness appear first." },
+  { t: "p", k: "u", s: S21, n: 48, u: 3, q: "Per Nadabindu Upanishad: (A) 2nd matra is Vidyunmatra (B) 2nd is Patangi (C) 10th is Dhriti (D) 10th is Aindri (E) 12th is Brahmi", o: ["B, A, D", "D, C, E", "A, C, E", "B, C, D"], a: 2, e: "See the 12-matra list: 2 Vidyunmali, 10 Dhriti, 12 Brahmi." },
+  { t: "p", k: "u", s: S21, n: 49, u: 4, q: "Mahavrata (yamas as the great vow) is not limited by: (A) Samkhya (B) Jati (C) Desha (D) Kala (E) Samaya", o: [], a: -1, e: "Answer: B, C, D, E. YS 2.31 jati-desha-kala-samaya-anavacchinnah sarvabhaumah mahavratam." },
+  { t: "p", k: "u", s: S21, n: 51, u: 4, q: "Smriti and samskara remain uniform even when separated by: (A) Mrityu (B) Roga (C) Jati (D) Desha (E) Kala", o: [], a: -1, e: "Answer: C, D, E. YS 4.9 jati-desha-kala-vyavahitanam apy anantaryam." },
+  { t: "p", k: "u", s: S21, n: 52, u: 5, q: "Benefits of Suryabhedana per Hatha Pradipika: (A) purifies forehead/skull (B) relieves cough (C) digestive fire (D) removes worm disorders (E) power of creation/destruction", o: [], a: -1, e: "Answer: A and D. HP 2.50 kapalashodhanam vatadoshaghnam krimidoshaharam. Option combinations not captured.", v: 1 },
+  { t: "p", k: "u", s: S21, n: 53, u: 3, q: "Yamas in Vasishtha Samhita include: (A) Aparigraha (B) Dhriti (C) Daya (D) Santosha (E) Tapa", o: [], a: -1, e: "Answer: B and C. Ten yamas: ahimsa, satya, asteya, brahmacharya, daya, arjava, kshama, dhriti, mitahara, shaucha." },
+  { t: "p", k: "u", s: S21, n: 54, u: 5, q: "Asanas described in Shiva Samhita: (A) Swastikasana (B) Kukkutasana (C) Paschimottanasana (D) Gomukhasana (E) Virasana", o: [], a: -1, e: "Answer: A and C. Shiva Samhita 3 gives four: Siddha, Padma, Ugra (Paschimottana), Swastika." },
+  { t: "p", k: "u", s: S21, n: 55, u: 6, q: "Forms of malnutrition: (A) over-nutrition (B) good nutrition (C) under-nutrition (D) balanced nutrition (E) imbalanced nutrition", o: [], a: -1, e: "Answer: A, C, E." },
+  { t: "p", k: "u", s: S21, n: 56, u: 6, q: "Bones of the axial skeleton: (A) Clavicle (B) Vertebrae (C) Scapula (D) Skull (E) Hyoid", o: [], a: -1, e: "Answer: B, D, E. Clavicle and scapula are appendicular (shoulder girdle)." },
+  { t: "p", k: "u", s: S21, n: 57, u: 4, q: "Kinds of dukha per Yoga Sutra: (A) Adhidaivika (B) Adhibhautika (C) Parinama (D) Adhyatmika (E) Samskara", o: [], a: -1, e: "Answer: C and E (with tapa). YS 2.15 parinama-tapa-samskara-duhkhaih. The A, B, D triad is from Samkhya." },
+  { t: "p", k: "u", s: S21, n: 58, u: 5, q: "Which are NOT pathya (wholesome) per Hatha Pradipika? (A) Shashtika rice (B) Curd (C) Honey (D) Mishri (E) Til", o: [], a: -1, e: "Answer: B and E. HP 1.59-60 lists sesame and curd/buttermilk among apathya.", v: 1 },
+  { t: "p", k: "u", s: S21, n: 60, u: 2, q: "Per Gita, lifestyle that removes sorrow: (A) Asana (B) Yukta ahara (C) Shatkarma (D) Mudra (E) Yukta vihara", o: [], a: -1, e: "Answer: B and E. Gita 6.17 yuktahara-viharasya... yogo bhavati duhkha-ha." },
+  { t: "p", k: "u", s: S21, n: 64, u: 9, q: 'Latin roots of "Education": (A) Educere (B) Educol (C) Educare (D) Edulom', o: [], a: -1, e: "Answer: A and C (also Educatum)." },
+  { t: "p", k: "u", s: S21, n: 66, u: 5, q: "Per Gheranda Samhita, yoga practice should not be started in: (A) Hemanta (B) Shishira (C) Varsha (D) Vasanta (E) Sharad", o: ["A, B, C", "B, C, D", "C, D, E", "A, C, E"], a: 0, e: "GS 5: begin in Vasanta or Sharad; avoid Hemanta, Shishira, Grishma and Varsha." },
+  { t: "p", k: "u", s: S21, n: 67, u: 1, q: "Match: A Sri Aurobindo, B Dayananda, C Lahiri Mahasaya, D Ramana Maharshi with I Jnana yoga, II Purna yoga, III Upasana yoga, IV Kriya yoga", o: ["A-I, B-III, C-II, D-IV", "A-II, B-IV, C-I, D-III", "A-II, B-III, C-IV, D-I", "A-III, B-IV, C-II, D-I"], a: 2, e: "Aurobindo: Integral/Purna; Lahiri: Kriya; Ramana: Jnana (self-enquiry); Dayananda: Upasana." },
+  { t: "p", k: "u", s: S21, n: 68, u: 2, q: "Kathopanishad chariot: match A Atma, B Sharira, C Buddhi, D Manas with I charioteer, II reins, III passenger (rathi), IV chariot", o: ["A-II, B-III, C-IV, D-I", "A-I, B-II, C-III, D-IV", "A-IV, B-I, C-II, D-III", "A-III, B-IV, C-I, D-II"], a: 3, e: "Katha 1.3.3: atmanam rathinam viddhi, shariram ratham eva tu, buddhim tu sarathim, manah pragraham." },
+  { t: "p", k: "u", s: S21, n: 69, u: 3, q: "Yoga Kundali Up.: match A Khechari, B Vyana, C Krikala, D Jalandhara with I Upaprana, II Mudra, III Bandha, IV Prana", o: ["A-III, B-II, C-IV, D-I", "A-I, B-III, C-II, D-IV", "A-IV, B-I, C-III, D-II", "A-II, B-IV, C-I, D-III"], a: 3, e: "Khechari = mudra; vyana = one of 5 pranas; krikala = upaprana (sneeze); jalandhara = bandha." },
+  { t: "p", k: "u", s: S21, n: 70, u: 4, q: 'Match pada with sutra: A Samadhi, B Sadhana, C Vibhuti, D Kaivalya with I "tasya saptadha pranta bhumih", II "tatah prashantavahita samskarat", III "tivra samveganam asannah", IV "tatra dhyanajam anashayam"', o: ["A-II, B-III, C-I, D-IV", "A-III, B-I, C-II, D-IV", "A-IV, B-III, C-II, D-I", "A-I, B-III, C-II, D-IV"], a: 1, e: "1.21, 2.27, 3.10, 4.6." },
+  { t: "p", k: "u", s: S21, n: 72, u: 6, q: "Match vitamins A B, B C, C D, D E (as given) with deficiency: I malnutrition, II rickets, III scurvy, IV pellagra", o: ["A-IV, B-III, C-II, D-I", "A-I, B-II, C-III, D-IV", "A-I, B-IV, C-III, D-II", "A-IV, B-II, C-III, D-I"], a: 0, e: "B (niacin) pellagra; C scurvy; D rickets; leaving E with I.", v: 1 },
+  { t: "p", k: "u", s: S21, n: 73, u: 4, q: "Match A Maitri, B Karuna, C Mudita, D Upeksha with I virtuous, II happy, III suffering, IV non-virtuous", o: ["A-II, B-III, C-I, D-IV", "A-III, B-II, C-IV, D-I", "A-IV, B-I, C-III, D-II", "A-II, B-I, C-IV, D-III"], a: 0, e: "YS 1.33 maitri-karuna-mudita-upekshanam sukha-duhkha-punya-apunya-vishayanam." },
+  { t: "p", k: "u", s: S21, n: 74, u: 5, q: "Match A Matsyendrasana, B Mayurasana, C Paschimottanasana, D Trataka with I removes laziness, II rise of gastric fire, III increases digestive fire, IV digests poison", o: ["A-III, B-II, C-IV, D-I", "A-II, B-I, C-III, D-IV", "A-IV, B-II, C-III, D-I", "A-III, B-IV, C-II, D-I"], a: 3, e: "HP: Mayurasana digests even halahala; trataka removes tandra; Matsyendra and Paschimottana both kindle the gastric fire." },
+  { t: "p", k: "u", s: S21, n: 75, u: 10, q: "Match A Jalandhara, B Uddiyana, C Mula, D Jihva bandha with I abdomen, II tongue/palate, III throat, IV perineum/anus", o: ["A-III, B-IV, C-I, D-II", "A-III, B-I, C-IV, D-II", "A-IV, B-I, C-III, D-II", "A-III, B-II, C-IV, D-I"], a: 1, e: "Throat, abdomen, perineum, tongue." },
+  { t: "p", k: "u", s: S21, n: 76, u: 2, q: "Kathopanishad, lower to higher: (A) sense objects (B) senses (C) Atma/Purusha (D) Manas (E) Buddhi", o: ["A, B, C, D, E", "D, E, A, B, C", "A, B, D, E, C", "B, A, D, E, C"], a: 3, e: "Katha 1.3.10: beyond the senses are the objects, beyond objects the mind, beyond mind the intellect, beyond that the Self." },
+  { t: "p", k: "u", s: S21, n: 77, u: 3, q: "Dhyanabindu Up.: (A) asana, pranasamrodha, pratyahara, dharana, dhyana, samadhi are six limbs (B) Siddha, Bhadra, Simha, Padma are four asanas (C) ... (D) Svastika, Kurma, Sarvanga, Shirsha are four asanas (E) yama, niyama, asana, pratyahara, dhyana, samadhi are six limbs", o: ["A, E", "C, D", "A, B", "B, E"], a: 2, e: "Dhyanabindu gives shadanga yoga (A) and the four asanas Siddha, Bhadra, Simha, Padma (B)." },
+  { t: "p", k: "u", s: S21, n: 78, u: 4, q: "Order the guna-parvas (gross to subtle): (A) Lingamatra (B) Alinga (C) Vishesha (D) Avishesha", o: ["A, B, C, D", "B, C, A, D", "C, D, A, B", "D, C, A, B"], a: 2, e: "YS 2.19 vishesha-avishesha-lingamatra-alingani gunaparvani." },
+  { t: "p", k: "u", s: S21, n: 79, u: 6, q: "Arrange mono → poly: (A) Fructose (B) Sucrose (C) Galactose (D) Lactose (E) Starch", o: ["A, B, C, D, E", "A, C, B, D, E", "E, A, C, B, D", "E, B, C, A, D"], a: 1, e: "Monosaccharides fructose, galactose; disaccharides sucrose, lactose; polysaccharide starch." },
+  { t: "p", k: "u", s: S21, n: 80, u: 4, q: "Order the antarayas as in YS 1.30: (A) Styana (B) Pramada (C) Samshaya (D) Bhrantidarshana (E) Alasya", o: ["B, C, D, A, E", "A, C, B, E, D", "C, A, E, B, D", "E, B, C, A, D"], a: 1, e: "vyadhi, styana, samshaya, pramada, alasya, avirati, bhrantidarshana, alabdhabhumikatva, anavasthitatva." },
+  { t: "p", k: "u", s: S21, n: 82, u: 5, q: "Order of Gheranda's saptanga: (A) Mudra (B) Asana (C) Shatkarma (D) Dhyana (E) Pranayama", o: ["C, B, E, A, D", "C, D, B, A, E", "C, B, A, E, D", "C, A, B, E, D"], a: 2, e: "Shatkarma, asana, mudra, pratyahara, pranayama, dhyana, samadhi." },
+  { t: "p", k: "u", s: S21, n: 83, u: 1, q: "I: Sri Aurobindo was a freedom fighter and a yogi. II: His disciple The Mother did not establish the Aurobindo Ashram in Pondicherry.", o: ["Both true", "Both false", "I true, II false", "I false, II true"], a: 2, e: "The Mother (Mirra Alfassa) organised the Sri Aurobindo Ashram in 1926." },
+  { t: "p", k: "u", s: S21, n: 84, u: 2, q: "Mandukya: I: Taijasa (dream) is the third pada of Om. II: Prajna (deep sleep) is the second pada.", o: ["Both correct", "Both incorrect", "I correct, II incorrect", "I incorrect, II correct"], a: 1, e: "Vaishvanara (waking) 1st, Taijasa (dream) 2nd, Prajna (deep sleep) 3rd, Turiya 4th." },
+  { t: "p", k: "u", s: S21, n: 85, u: 4, q: "I: Cessation of chitta vrittis is yoga. II: Cessation of all vrittis is nirbija samadhi.", o: ["Both true", "Both false", "I true, II false", "I false, II true"], a: 0, e: "YS 1.2 and 1.51 (sarva-nirodhan nirbijah samadhih)." },
+  { t: "p", k: "u", s: S21, n: 88, u: 6, q: "I: Increased thyroid hormone secretion is hyperthyroidism. II: Graves' disease, an autoimmune disease, is its most common cause.", o: ["Both true", "Both false", "I true, II false", "I false, II true"], a: 0, e: "Both are standard facts." },
+  { t: "p", k: "u", s: S21, n: 90, u: 5, q: "A: Asana and shatkarma are needed before kumbhaka. R: Kumbhaka is fully beneficial only when the body is steadied by asana and purified by shatkarma.", o: ["Both true, R explains A", "Both true, R does not explain A", "A true, R false", "A false, R true"], a: 0, e: "HP 2.1 and 2.21: firm asana and purified nadis precede pranayama.", v: 1 },
+  { t: "p", k: "u", s: S21, n: 91, u: 8, q: "(Passage on diabetes) Storage of glucose in the body is called:", o: [], a: -1, e: "Answer: Glycogenesis; glucose is stored as glycogen (liver and muscle)." },
+  { t: "p", k: "u", s: S21, n: 93, u: 8, q: "(Passage on diabetes) Inadequate insulin production characterises:", o: [], a: -1, e: "Answer: Type 1 diabetes. The passage also says babies of mothers with gestational diabetes face higher risk of type 2 later." },
+  { t: "p", k: "u", s: S21, n: 97, u: 4, q: "(Passage on chitta vritti) How many kinds of vritti does Patanjali give?", o: ["Three", "Four", "Five", "Six"], a: 2, e: "Pramana, viparyaya, vikalpa, nidra, smriti (YS 1.6)." },
+  { t: "p", k: "u", s: S21, n: 98, u: 4, q: '(Passage on chitta vritti) Which vritti is "mithya jnana" (false knowledge)?', o: ["Viparyaya", "Pramana", "Vikalpa", "Nidra"], a: 0, e: "YS 1.8 viparyayo mithyajnanam atadrupa-pratishtham." },
+  { t: "p", k: "u", s: S21, n: 99, u: 4, q: "(Passage on chitta vritti) The vritti based on retained experience is:", o: ["Smriti", "Vikalpa", "Nidra", "Pramana"], a: 0, e: "YS 1.11 anubhuta-vishaya-asampramoshah smritih." },
+  // ===== PREDICTED =====
+  // Unit 1
+  { t: "r", u: 1, q: "Who is the founder of Vaisheshika darshana?", o: ["Kapila", "Kanada", "Jaimini", "Gautama"], a: 1, e: "Kanada (Ulooka). Kapila: Samkhya; Jaimini: Mimamsa; Gautama: Nyaya." },
+  { t: "r", u: 1, q: "How many tattvas does classical Samkhya enumerate?", o: ["16", "24", "25", "36"], a: 2, e: "Purusha + Prakriti + 23 evolutes = 25. 36 tattvas are Kashmir Shaivism." },
+  { t: "r", u: 1, q: "Per Yajnavalkya Smriti, the original propounder (vakta) of Yoga is:", o: ["Patanjali", "Hiranyagarbha", "Kapila", "Vyasa"], a: 1, e: '"Hiranyagarbho yogasya vakta nanyah puratanah."' },
+  { t: "r", u: 1, q: "The Jaina Triratna are:", o: ["Shila, samadhi, prajna", "Samyak darshana, jnana, charitra", "Ahimsa, satya, asteya", "Buddha, dhamma, sangha"], a: 1, e: "Right faith, knowledge, conduct (Tattvartha Sutra 1.1). Shila-samadhi-prajna is the Buddhist threefold training." },
+  { t: "r", u: 1, q: "Kaivalyadhama, Lonavla was founded by Swami Kuvalayananda in:", o: ["1918", "1920", "1924", "1936"], a: 2, e: "1924. The Yoga Institute, Santacruz (Shri Yogendra) dates to 1918." },
+  { t: "r", u: 1, q: "Match: A Bihar School of Yoga, B Divine Life Society, C Krishnamacharya Yoga Mandiram, D S-VYASA with I Swami Sivananda, II Swami Satyananda, III T.K.V. Desikachar, IV H.R. Nagendra", o: ["A-II, B-I, C-III, D-IV", "A-I, B-II, C-III, D-IV", "A-II, B-I, C-IV, D-III", "A-III, B-I, C-II, D-IV"], a: 0, e: "BSY Munger 1964 (Satyananda); DLS Rishikesh 1936 (Sivananda); KYM Chennai 1976 (Desikachar); S-VYASA Bengaluru (Nagendra)." },
+  { t: "r", u: 1, q: "In Buddhism, the first limb of the Noble Eightfold Path is:", o: ["Samyak vak", "Samyak drishti", "Samyak samadhi", "Samyak karmanta"], a: 1, e: "Right view. Samyak samadhi is the eighth." },
+  // Unit 2
+  { t: "r", u: 2, q: '"Yogah karmasu kaushalam" is from Gita chapter:', o: ["2", "3", "4", "6"], a: 0, e: 'Gita 2.50. "Samatvam yoga uchyate" is 2.48.' },
+  { t: "r", u: 2, q: "The panchakosha doctrine is taught in which part of the Taittiriya Upanishad?", o: ["Shiksha Valli", "Brahmananda Valli", "Bhrigu Valli only", "Narayana Valli"], a: 1, e: "Brahmananda Valli (also taught experientially to Bhrigu in Bhrigu Valli)." },
+  { t: "r", u: 2, q: "How many mantras does the Mandukya Upanishad have?", o: ["8", "12", "18", "24"], a: 1, e: "12 — the shortest principal Upanishad." },
+  { t: "r", u: 2, q: "Kena Upanishad belongs to which Veda?", o: ["Rigveda", "Krishna Yajurveda", "Samaveda", "Atharvaveda"], a: 2, e: "Samaveda (Talavakara Brahmana). Isha: Shukla Yajur; Katha: Krishna Yajur; Mundaka, Mandukya, Prashna: Atharva." },
+  { t: "r", u: 2, q: "The first of the seven jnana bhumikas in Yoga Vasishtha is:", o: ["Vicharana", "Shubheccha", "Tanumanasa", "Sattvapatti"], a: 1, e: "Shubheccha, vicharana, tanumanasa, sattvapatti, asamsakti, padartha-abhavini, turyaga." },
+  { t: "r", u: 2, q: "Gita chapter 6 is titled:", o: ["Karma yoga", "Jnana-karma-sannyasa yoga", "Atma-samyama (Dhyana) yoga", "Bhakti yoga"], a: 2, e: "6.10-17 gives the method of dhyana: clean place, seat neither too high nor low, moderation." },
+  { t: "r", u: 2, q: '"Sthitaprajna lakshana" is described in Gita:', o: ["2.54-72", "3.1-10", "12.13-20", "14.22-27"], a: 0, e: "12.13-20 = bhakta lakshana; 14.22-27 = gunatita lakshana." },
+  { t: "r", u: 2, q: "Yoga Vasishtha is a dialogue between:", o: ["Krishna and Arjuna", "Vasishtha and Rama", "Yama and Nachiketa", "Janaka and Yajnavalkya"], a: 1, e: "Six prakaranas, starting with Vairagya and ending with Nirvana." },
+  // Unit 3
+  { t: "r", u: 3, q: 'Which Upanishad includes "tarka" as a limb of yoga?', o: ["Dhyanabindu", "Amritanada", "Yogatattva", "Shandilya"], a: 1, e: "Amritanada: pratyahara, dhyana, pranayama, dharana, tarka, samadhi." },
+  { t: "r", u: 3, q: "Yogatattva Upanishad names four yogas. Which is NOT among them?", o: ["Mantra", "Laya", "Hatha", "Karma"], a: 3, e: "Mantra, laya, hatha, raja." },
+  { t: "r", u: 3, q: "Shandilya Upanishad lists:", o: ["5 yamas, 5 niyamas", "10 yamas, 10 niyamas", "10 yamas, 5 niyamas", "8 yamas, 8 niyamas"], a: 1, e: "Ten each, as also in Vasishtha Samhita and HP tradition." },
+  { t: "r", u: 3, q: "The ten kinds of nada (from chini to megha) are described in:", o: ["Hamsa Upanishad", "Isha Upanishad", "Kena Upanishad", "Yogachudamani"], a: 0, e: "Hamsa Upanishad: chini, chinichini, ghanta, shankha, tantri, tala, venu, mridanga, bheri, megha." },
+  { t: "r", u: 3, q: "Per Yogachudamani Upanishad, yoga has how many limbs?", o: ["Six", "Seven", "Eight", "Fifteen"], a: 0, e: "Asana, pranarodha, pratyahara, dharana, dhyana, samadhi. 15 limbs = Tejobindu (and Aparokshanubhuti)." },
+  { t: "r", u: 3, q: "Match: A Tejobindu, B Amritanada, C Yogatattva, D Nadabindu with I fifteen-limbed yoga, II tarka as a limb, III four yogas, IV twelve matras of Om", o: ["A-I, B-II, C-III, D-IV", "A-II, B-I, C-III, D-IV", "A-I, B-III, C-II, D-IV", "A-IV, B-II, C-III, D-I"], a: 0, e: "Direct recall pattern seen in 2021 (Nadabindu, Yoga Kundali items)." },
+  // Unit 4
+  { t: "r", u: 4, q: "How many sutras are in Samadhi Pada?", o: ["34", "51", "55", "56"], a: 1, e: "51; Sadhana 55; Vibhuti 55; Kaivalya 34 (total 195 in the common reading)." },
+  { t: "r", u: 4, q: "Which klesha is the field (kshetra) of the others?", o: ["Asmita", "Raga", "Avidya", "Abhinivesha"], a: 2, e: "YS 2.4 avidya kshetram uttaresham." },
+  { t: "r", u: 4, q: "Kriya yoga in YS 2.1 consists of:", o: ["Yama, niyama, asana", "Tapas, svadhyaya, Ishvara pranidhana", "Shaucha, santosha, tapas", "Dharana, dhyana, samadhi"], a: 1, e: "Its aims: samadhi-bhavana and klesha-tanukarana (2.2)." },
+  { t: "r", u: 4, q: "Which is NOT a sahabhuva (companion of distraction) in YS 1.31?", o: ["Duhkha", "Daurmanasya", "Angamejayatva", "Alasya"], a: 3, e: "Sahabhuvas: duhkha, daurmanasya, angamejayatva, shvasa-prashvasa. Alasya is an antaraya." },
+  { t: "r", u: 4, q: "Samyama is the combined practice of:", o: ["Asana, pranayama, pratyahara", "Pratyahara, dharana, dhyana", "Dharana, dhyana, samadhi", "Yama, niyama, asana"], a: 2, e: "YS 3.4 trayam ekatra samyamah." },
+  { t: "r", u: 4, q: '"Ritambhara tatra prajna" refers to wisdom arising in:', o: ["Savitarka", "Nirvichara (with clarity)", "Asamprajnata", "Dharana"], a: 1, e: "YS 1.47-48: in the clarity of nirvichara, prajna is truth-bearing." },
+  { t: "r", u: 4, q: "The five chitta bhumis (kshipta to niruddha) are described by:", o: ["Patanjali in YS 1", "Vyasa in his Bhashya", "Swatmarama", "Vachaspati Mishra only"], a: 1, e: "Vyasa Bhashya on YS 1.1. Yoga proper is in ekagra and niruddha." },
+  { t: "r", u: 4, q: "A: Ishvara is a special Purusha. R: Ishvara is untouched by kleshas, karma, its fruits and residues.", o: ["Both true, R explains A", "Both true, R does not explain A", "A true, R false", "A false, R true"], a: 0, e: "YS 1.24 klesha-karma-vipaka-ashayair aparamrishtah purusha-vishesha ishvarah." },
+  // Unit 5
+  { t: "r", u: 5, q: "How many kumbhakas does Hatha Pradipika describe?", o: ["6", "8", "10", "12"], a: 1, e: "Suryabheda, ujjayi, sitkari, shitali, bhastrika, bhramari, murchha, plavini." },
+  { t: "r", u: 5, q: "Gheranda Samhita describes how many asanas?", o: ["15", "25", "32", "84"], a: 2, e: "32 of the 84 (Shiva taught 84 lakh). HP describes 15; GS has 25 mudras." },
+  { t: "r", u: 5, q: '"Ashtakarma" (eight cleansing acts) is found in:', o: ["Hatha Pradipika", "Hatha Ratnavali", "Gheranda Samhita", "Shiva Samhita"], a: 1, e: "Srinivasa's Hatha Ratnavali adds chakri and gajakarani to the six." },
+  { t: "r", u: 5, q: "Which is NOT one of the six destroyers of yoga in HP 1.15?", o: ["Atyahara", "Prajalpa", "Janasanga", "Utsaha"], a: 3, e: "Utsaha (enthusiasm) is among the six that bring success (1.16)." },
+  { t: "r", u: 5, q: "Shiva Samhita has how many patalas?", o: ["3", "4", "5", "7"], a: 2, e: "Five patalas." },
+  { t: "r", u: 5, q: "In Gheranda Samhita, nauli is called:", o: ["Lauliki", "Agnisara", "Vatasara", "Bhujangini"], a: 0, e: "GS names it lauliki yoga; HP calls it nauli. Agnisara and vatasara are forms of antar dhauti in GS." },
+  { t: "r", u: 5, q: "Chapters of Hatha Pradipika in order:", o: ["Asana, Kumbhaka, Mudra, Samadhi", "Shatkarma, Asana, Mudra, Samadhi", "Asana, Mudra, Kumbhaka, Nada", "Yama, Asana, Pranayama, Samadhi"], a: 0, e: "Upadeshas: 1 asana, 2 pranayama/kumbhaka (with shatkarma), 3 mudra, 4 samadhi (nada)." },
+  { t: "r", u: 5, q: "A: Mitahara is essential for the hatha yogi. R: HP defines it as eating sweet, unctuous food, leaving one-fourth of the stomach empty, as an offering to Shiva.", o: ["Both true, R explains A", "Both true, R does not explain A", "A true, R false", "A false, R true"], a: 0, e: "HP 1.58 susnigdha-madhura-ahara chaturtha-amsha-vivarjitah." },
+  // Unit 6
+  { t: "r", u: 6, q: "Insulin is secreted by which cells of the islets of Langerhans?", o: ["Alpha", "Beta", "Delta", "PP"], a: 1, e: "Alpha cells secrete glucagon." },
+  { t: "r", u: 6, q: "The functional unit of the kidney is:", o: ["Neuron", "Nephron", "Alveolus", "Sarcomere"], a: 1, e: "About a million nephrons per kidney." },
+  { t: "r", u: 6, q: "The top of Maslow's original hierarchy of needs is:", o: ["Esteem", "Belonging", "Self-actualisation", "Safety"], a: 2, e: "Physiological, safety, love/belonging, esteem, self-actualisation." },
+  { t: "r", u: 6, q: "Energy from 1 gram of fat is about:", o: ["4 kcal", "7 kcal", "9 kcal", "12 kcal"], a: 2, e: "Carbohydrate and protein about 4 kcal/g." },
+  { t: "r", u: 6, q: "Match Freud: A Id, B Ego, C Superego with I reality principle, II pleasure principle, III morality principle", o: ["A-II, B-I, C-III", "A-I, B-II, C-III", "A-III, B-I, C-II", "A-II, B-III, C-I"], a: 0, e: "Classic structural model." },
+  { t: "r", u: 6, q: "Which vitamin is essential for blood clotting?", o: ["A", "D", "E", "K"], a: 3, e: "Vitamin K activates clotting factors II, VII, IX, X." },
+  { t: "r", u: 6, q: "Cortisol is secreted by:", o: ["Adrenal medulla", "Adrenal cortex", "Thyroid", "Posterior pituitary"], a: 1, e: "Zona fasciculata. The medulla secretes adrenaline and noradrenaline." },
+  // Unit 7
+  { t: "r", u: 7, q: "WHO's 1948 definition of health includes physical, mental and:", o: ["Spiritual", "Social", "Emotional", "Economic"], a: 1, e: '"...complete physical, mental and social well-being and not merely the absence of disease or infirmity."' },
+  { t: "r", u: 7, q: "The UN declared 21 June International Day of Yoga by resolution in:", o: ["2013", "2014", "2015", "2016"], a: 1, e: "Resolution 69/131, 11 Dec 2014; first IDY on 21 June 2015." },
+  { t: "r", u: 7, q: "Breath and vital energy belong to which kosha?", o: ["Annamaya", "Pranamaya", "Manomaya", "Vijnanamaya"], a: 1, e: "Anna, prana, mano, vijnana, ananda." },
+  { t: "r", u: 7, q: "Yoga used to prevent disease in healthy people is which level of prevention?", o: ["Primary", "Secondary", "Tertiary", "Quaternary"], a: 0, e: "Secondary = early detection; tertiary = limiting disability and rehabilitation." },
+  { t: "r", u: 7, q: "Match doshas: A Vata, B Pitta, C Kapha with I fire and water, II air and space, III earth and water", o: ["A-II, B-I, C-III", "A-I, B-II, C-III", "A-III, B-I, C-II", "A-II, B-III, C-I"], a: 0, e: "Pancha mahabhuta basis of tridosha." },
+  { t: "r", u: 7, q: "Per Gita 14, the guna that binds through attachment to knowledge and happiness is:", o: ["Sattva", "Rajas", "Tamas", "None"], a: 0, e: "Gita 14.6. Rajas binds through action; tamas through heedlessness, sloth, sleep." },
+  // Unit 8
+  { t: "r", u: 8, q: "Which practice is generally avoided in uncontrolled hypertension?", o: ["Shavasana", "Nadi shodhana", "Kapalabhati", "Bhramari"], a: 2, e: "Forceful breathing and inversions raise BP; slow breathing and relaxation are advised." },
+  { t: "r", u: 8, q: "The Integrated Approach of Yoga Therapy (IAYT) was developed at:", o: ["Kaivalyadhama", "S-VYASA", "Bihar School of Yoga", "KYM"], a: 1, e: "Nagendra and Nagarathna, built on the panchakosha model." },
+  { t: "r", u: 8, q: "In acute lumbar disc prolapse, which group of postures is usually avoided?", o: ["Gentle back bends", "Forward bends", "Supine relaxation", "Makarasana"], a: 1, e: "Forward flexion raises intradiscal pressure; makarasana, bhujangasana-type extension are favoured." },
+  { t: "r", u: 8, q: "Inverted postures are contraindicated in:", o: ["Glaucoma", "Mild constipation", "Flat feet", "Stress"], a: 0, e: "They raise intraocular pressure." },
+  { t: "r", u: 8, q: "Vamana dhauti (kunjal) is used therapeutically mainly for:", o: ["Bronchial asthma", "Hypotension", "Glaucoma", "Peptic ulcer"], a: 0, e: "Clears mucus and is part of IAYT protocols for asthma; contraindicated in peptic ulcer, hypertension." },
+  { t: "r", u: 8, q: "Cyclic meditation combines:", o: ["Only mantra chanting", "Asanas alternating with relaxation", "Only pranayama", "Trataka and neti"], a: 1, e: "Developed at S-VYASA from the Mandukya Karika idea of alternating stimulation and calming." },
+  { t: "r", u: 8, q: "During pregnancy, which practice is generally avoided?", o: ["Kapalabhati", "Baddha konasana", "Nadi shodhana", "Shavasana (left side)"], a: 0, e: "Forceful abdominal contractions are avoided." },
+  // Unit 9
+  { t: "r", u: 9, q: "Bloom's taxonomy has which three domains?", o: ["Cognitive, affective, psychomotor", "Knowing, doing, being", "Recall, apply, create", "Physical, mental, spiritual"], a: 0, e: "Revised cognitive levels: remember, understand, apply, analyse, evaluate, create." },
+  { t: "r", u: 9, q: "Rejecting a true null hypothesis is a:", o: ["Type I error", "Type II error", "Sampling error", "Measurement error"], a: 0, e: "Its probability is alpha. Type II = accepting a false null (beta)." },
+  { t: "r", u: 9, q: "The gold standard design for testing a yoga intervention's efficacy is:", o: ["Case study", "Cross-sectional survey", "Randomised controlled trial", "Ex post facto"], a: 2, e: "Systematic reviews of RCTs sit above single RCTs in the evidence pyramid." },
+  { t: "r", u: 9, q: "The correlation coefficient r lies between:", o: ["0 and 1", "−1 and +1", "0 and 100", "−∞ and +∞"], a: 1, e: "Pearson's r." },
+  { t: "r", u: 9, q: "Herbart's formal steps of lesson planning begin with:", o: ["Presentation", "Preparation", "Generalisation", "Application"], a: 1, e: "Preparation, presentation, comparison/association, generalisation, application (recapitulation)." },
+  { t: "r", u: 9, q: "Which is a non-parametric test?", o: ["t-test", "ANOVA", "Chi-square", "Pearson r"], a: 2, e: "Also Mann-Whitney U, Wilcoxon, Kruskal-Wallis." },
+  // Unit 10
+  { t: "r", u: 10, q: "The first Surya Namaskar mantra is:", o: ["Om Ravaye namah", "Om Mitraya namah", "Om Suryaya namah", "Om Bhaskaraya namah"], a: 1, e: "Mitra, Ravi, Surya, Bhanu, Khaga, Pushan, Hiranyagarbha, Marichi, Aditya, Savitri, Arka, Bhaskara." },
+  { t: "r", u: 10, q: "The traditional advanced ratio of puraka : kumbhaka : rechaka in nadi shodhana is:", o: ["1:1:1", "1:2:2", "1:4:2", "2:1:4"], a: 2, e: "Beginners use 1:1 or 1:2 without retention." },
+  { t: "r", u: 10, q: "In Kapalabhati:", o: ["Inhalation is active, exhalation passive", "Exhalation is active, inhalation passive", "Both are slow and deep", "Breath is held after each exhalation"], a: 1, e: "Forceful abdominal exhalation, passive recoil inhalation." },
+  { t: "r", u: 10, q: "Ujjayi is performed with:", o: ["Tongue rolled out", "Partial closure of the glottis", "Right nostril only", "Humming sound"], a: 1, e: "Tongue rolled = shitali; humming = bhramari; right nostril = suryabhedana." },
+  { t: "r", u: 10, q: "Jalandhara bandha is mainly applied with:", o: ["Antar kumbhaka", "Kapalabhati", "Trataka", "Walking"], a: 0, e: "Chin lock during internal retention (HP 3.70-76)." },
+  { t: "r", u: 10, q: "Which mudra places the tongue into the cavity above the soft palate?", o: ["Shambhavi", "Khechari", "Viparita karani", "Yoni"], a: 1, e: "HP 3.32 onwards." },
+  { t: "r", u: 10, q: "Jala neti is done with:", o: ["Cold plain water", "Lukewarm saline water", "Milk", "Ghee"], a: 1, e: "About one teaspoon salt per half litre (isotonic), followed by drying (kapalabhati/bhastrika)." },
+  { t: "r", u: 10, q: "Arrange Patanjali's eight limbs: (A) Pratyahara (B) Asana (C) Dharana (D) Pranayama (E) Niyama", o: ["E, B, D, A, C", "B, E, D, A, C", "E, D, B, A, C", "E, B, A, D, C"], a: 0, e: "Yama, niyama, asana, pranayama, pratyahara, dharana, dhyana, samadhi (YS 2.29)." }
+];
+const KN = [
+  // Unit 1
+  { q: "ವೈಶೇಷಿಕ ದರ್ಶನದ ಸ್ಥಾಪಕರು ಯಾರು?", o: ["ಕಪಿಲ", "ಕಣಾದ", "ಜೈಮಿನಿ", "ಗೌತಮ"], e: "ಕಣಾದ (ಉಲೂಕ). ಕಪಿಲ: ಸಾಂಖ್ಯ; ಜೈಮಿನಿ: ಮೀಮಾಂಸಾ; ಗೌತಮ: ನ್ಯಾಯ." },
+  { q: "ಶಾಸ್ತ್ರೀಯ ಸಾಂಖ್ಯದಲ್ಲಿ ಎಷ್ಟು ತತ್ತ್ವಗಳಿವೆ?", o: ["16", "24", "25", "36"], e: "ಪುರುಷ + ಪ್ರಕೃತಿ + 23 ವಿಕಾರಗಳು = 25. 36 ತತ್ತ್ವಗಳು ಕಾಶ್ಮೀರ ಶೈವದಲ್ಲಿ." },
+  { q: "ಯಾಜ್ಞವಲ್ಕ್ಯ ಸ್ಮೃತಿಯ ಪ್ರಕಾರ ಯೋಗದ ಮೂಲ ವಕ್ತಾರ ಯಾರು?", o: ["ಪತಂಜಲಿ", "ಹಿರಣ್ಯಗರ್ಭ", "ಕಪಿಲ", "ವ್ಯಾಸ"], e: '"ಹಿರಣ್ಯಗರ್ಭೋ ಯೋಗಸ್ಯ ವಕ್ತಾ ನಾನ್ಯಃ ಪುರಾತನಃ."' },
+  { q: "ಜೈನ ತ್ರಿರತ್ನಗಳು ಯಾವುವು?", o: ["ಶೀಲ, ಸಮಾಧಿ, ಪ್ರಜ್ಞಾ", "ಸಮ್ಯಕ್ ದರ್ಶನ, ಜ್ಞಾನ, ಚಾರಿತ್ರ", "ಅಹಿಂಸಾ, ಸತ್ಯ, ಅಸ್ತೇಯ", "ಬುದ್ಧ, ಧಮ್ಮ, ಸಂಘ"], e: "ಸಮ್ಯಕ್ ದರ್ಶನ, ಜ್ಞಾನ, ಚಾರಿತ್ರ (ತತ್ತ್ವಾರ್ಥ ಸೂತ್ರ 1.1). ಶೀಲ-ಸಮಾಧಿ-ಪ್ರಜ್ಞಾ ಬೌದ್ಧ ತ್ರಿಶಿಕ್ಷೆ." },
+  { q: "ಲೋನಾವಳದ ಕೈವಲ್ಯಧಾಮವನ್ನು ಸ್ವಾಮಿ ಕುವಲಯಾನಂದರು ಯಾವ ವರ್ಷ ಸ್ಥಾಪಿಸಿದರು?", o: ["1918", "1920", "1924", "1936"], e: "1924. ಸಾಂತಾಕ್ರೂಜ್‌ನ ದಿ ಯೋಗ ಇನ್ಸ್ಟಿಟ್ಯೂಟ್ (ಶ್ರೀ ಯೋಗೇಂದ್ರ) 1918." },
+  { q: "ಹೊಂದಿಸಿ: A ಬಿಹಾರ ಯೋಗ ಶಾಲೆ, B ಡಿವೈನ್ ಲೈಫ್ ಸೊಸೈಟಿ, C ಕೃಷ್ಣಮಾಚಾರ್ಯ ಯೋಗ ಮಂದಿರಂ, D ಎಸ್-ವ್ಯಾಸ — I ಸ್ವಾಮಿ ಶಿವಾನಂದ, II ಸ್ವಾಮಿ ಸತ್ಯಾನಂದ, III ಟಿ.ಕೆ.ವಿ. ದೇಸಿಕಾಚಾರ್, IV ಎಚ್.ಆರ್. ನಾಗೇಂದ್ರ", o: ["A-II, B-I, C-III, D-IV", "A-I, B-II, C-III, D-IV", "A-II, B-I, C-IV, D-III", "A-III, B-I, C-II, D-IV"], e: "ಮುಂಗೇರ್ 1964 (ಸತ್ಯಾನಂದ); ಋಷಿಕೇಶ 1936 (ಶಿವಾನಂದ); ಚೆನ್ನೈ 1976 (ದೇಸಿಕಾಚಾರ್); ಬೆಂಗಳೂರು (ನಾಗೇಂದ್ರ)." },
+  { q: "ಬೌದ್ಧ ಅಷ್ಟಾಂಗಿಕ ಮಾರ್ಗದ ಮೊದಲ ಅಂಗ ಯಾವುದು?", o: ["ಸಮ್ಯಕ್ ವಾಕ್", "ಸಮ್ಯಕ್ ದೃಷ್ಟಿ", "ಸಮ್ಯಕ್ ಸಮಾಧಿ", "ಸಮ್ಯಕ್ ಕರ್ಮಾಂತ"], e: "ಸಮ್ಯಕ್ ದೃಷ್ಟಿ. ಸಮ್ಯಕ್ ಸಮಾಧಿ ಎಂಟನೆಯದು." },
+  // Unit 2
+  { q: '"ಯೋಗಃ ಕರ್ಮಸು ಕೌಶಲಮ್" ಗೀತೆಯ ಯಾವ ಅಧ್ಯಾಯದಲ್ಲಿದೆ?', o: ["2", "3", "4", "6"], e: 'ಗೀತೆ 2.50. "ಸಮತ್ವಂ ಯೋಗ ಉಚ್ಯತೇ" 2.48.' },
+  { q: "ಪಂಚಕೋಶ ಸಿದ್ಧಾಂತ ತೈತ್ತಿರೀಯ ಉಪನಿಷತ್ತಿನ ಯಾವ ಭಾಗದಲ್ಲಿದೆ?", o: ["ಶಿಕ್ಷಾ ವಲ್ಲೀ", "ಬ್ರಹ್ಮಾನಂದ ವಲ್ಲೀ", "ಭೃಗು ವಲ್ಲೀ ಮಾತ್ರ", "ನಾರಾಯಣ ವಲ್ಲೀ"], e: "ಬ್ರಹ್ಮಾನಂದ ವಲ್ಲೀ (ಭೃಗು ವಲ್ಲಿಯಲ್ಲಿ ಅನುಭವದ ಮೂಲಕವೂ ಬೋಧನೆ)." },
+  { q: "ಮಾಂಡೂಕ್ಯ ಉಪನಿಷತ್ತಿನಲ್ಲಿ ಎಷ್ಟು ಮಂತ್ರಗಳಿವೆ?", o: ["8", "12", "18", "24"], e: "12 — ಅತ್ಯಂತ ಚಿಕ್ಕ ಪ್ರಧಾನ ಉಪನಿಷತ್." },
+  { q: "ಕೇನ ಉಪನಿಷತ್ ಯಾವ ವೇದಕ್ಕೆ ಸೇರಿದೆ?", o: ["ಋಗ್ವೇದ", "ಕೃಷ್ಣ ಯಜುರ್ವೇದ", "ಸಾಮವೇದ", "ಅಥರ್ವವೇದ"], e: "ಸಾಮವೇದ. ಈಶ: ಶುಕ್ಲ ಯಜುಸ್; ಕಠ: ಕೃಷ್ಣ ಯಜುಸ್; ಮುಂಡಕ, ಮಾಂಡೂಕ್ಯ, ಪ್ರಶ್ನ: ಅಥರ್ವ." },
+  { q: "ಯೋಗ ವಾಸಿಷ್ಠದ ಏಳು ಜ್ಞಾನ ಭೂಮಿಕೆಗಳಲ್ಲಿ ಮೊದಲನೆಯದು:", o: ["ವಿಚಾರಣಾ", "ಶುಭೇಚ್ಛಾ", "ತನುಮಾನಸಾ", "ಸತ್ತ್ವಾಪತ್ತಿ"], e: "ಶುಭೇಚ್ಛಾ, ವಿಚಾರಣಾ, ತನುಮಾನಸಾ, ಸತ್ತ್ವಾಪತ್ತಿ, ಅಸಂಸಕ್ತಿ, ಪದಾರ್ಥಾಭಾವಿನೀ, ತುರ್ಯಗಾ." },
+  { q: "ಗೀತೆಯ 6ನೇ ಅಧ್ಯಾಯದ ಹೆಸರು:", o: ["ಕರ್ಮ ಯೋಗ", "ಜ್ಞಾನ-ಕರ್ಮ-ಸಂನ್ಯಾಸ ಯೋಗ", "ಆತ್ಮಸಂಯಮ (ಧ್ಯಾನ) ಯೋಗ", "ಭಕ್ತಿ ಯೋಗ"], e: "6.10-17 ಧ್ಯಾನದ ವಿಧಾನ: ಶುದ್ಧ ಸ್ಥಳ, ಸಮತೋಲನದ ಆಸನ, ಮಿತ ಆಹಾರ-ವಿಹಾರ." },
+  { q: "ಸ್ಥಿತಪ್ರಜ್ಞ ಲಕ್ಷಣ ಗೀತೆಯ ಎಲ್ಲಿದೆ?", o: ["2.54-72", "3.1-10", "12.13-20", "14.22-27"], e: "12.13-20 ಭಕ್ತ ಲಕ್ಷಣ; 14.22-27 ಗುಣಾತೀತ ಲಕ್ಷಣ." },
+  { q: "ಯೋಗ ವಾಸಿಷ್ಠ ಯಾರ ನಡುವಿನ ಸಂವಾದ?", o: ["ಕೃಷ್ಣ ಮತ್ತು ಅರ್ಜುನ", "ವಸಿಷ್ಠ ಮತ್ತು ರಾಮ", "ಯಮ ಮತ್ತು ನಚಿಕೇತ", "ಜನಕ ಮತ್ತು ಯಾಜ್ಞವಲ್ಕ್ಯ"], e: "ಆರು ಪ್ರಕರಣಗಳು: ವೈರಾಗ್ಯದಿಂದ ನಿರ್ವಾಣದವರೆಗೆ." },
+  // Unit 3
+  { q: 'ಯಾವ ಉಪನಿಷತ್ "ತರ್ಕ"ವನ್ನು ಯೋಗಾಂಗವಾಗಿ ಹೇಳುತ್ತದೆ?', o: ["ಧ್ಯಾನಬಿಂದು", "ಅಮೃತನಾದ", "ಯೋಗತತ್ತ್ವ", "ಶಾಂಡಿಲ್ಯ"], e: "ಅಮೃತನಾದ: ಪ್ರತ್ಯಾಹಾರ, ಧ್ಯಾನ, ಪ್ರಾಣಾಯಾಮ, ಧಾರಣಾ, ತರ್ಕ, ಸಮಾಧಿ." },
+  { q: "ಯೋಗತತ್ತ್ವ ಉಪನಿಷತ್ ನಾಲ್ಕು ಯೋಗಗಳನ್ನು ಹೇಳುತ್ತದೆ. ಇವುಗಳಲ್ಲಿ ಯಾವುದು ಸೇರಿಲ್ಲ?", o: ["ಮಂತ್ರ", "ಲಯ", "ಹಠ", "ಕರ್ಮ"], e: "ಮಂತ್ರ, ಲಯ, ಹಠ, ರಾಜ." },
+  { q: "ಶಾಂಡಿಲ್ಯ ಉಪನಿಷತ್ ಹೇಳುವುದು:", o: ["5 ಯಮ, 5 ನಿಯಮ", "10 ಯಮ, 10 ನಿಯಮ", "10 ಯಮ, 5 ನಿಯಮ", "8 ಯಮ, 8 ನಿಯಮ"], e: "ತಲಾ ಹತ್ತು; ವಸಿಷ್ಠ ಸಂಹಿತೆಯಲ್ಲೂ ಹಾಗೆಯೇ." },
+  { q: "ಹತ್ತು ವಿಧ ನಾದಗಳು (ಚಿಣಿಯಿಂದ ಮೇಘದವರೆಗೆ) ಎಲ್ಲಿ ವಿವರಿಸಲಾಗಿದೆ?", o: ["ಹಂಸ ಉಪನಿಷತ್", "ಈಶ ಉಪನಿಷತ್", "ಕೇನ ಉಪನಿಷತ್", "ಯೋಗಚೂಡಾಮಣಿ"], e: "ಹಂಸ ಉಪನಿಷತ್: ಚಿಣಿ, ಚಿಂಚಿಣಿ, ಘಂಟಾ, ಶಂಖ, ತಂತ್ರೀ, ತಾಳ, ವೇಣು, ಮೃದಂಗ, ಭೇರಿ, ಮೇಘ." },
+  { q: "ಯೋಗಚೂಡಾಮಣಿ ಉಪನಿಷತ್ತಿನ ಪ್ರಕಾರ ಯೋಗಕ್ಕೆ ಎಷ್ಟು ಅಂಗಗಳು?", o: ["ಆರು", "ಏಳು", "ಎಂಟು", "ಹದಿನೈದು"], e: "ಆಸನ, ಪ್ರಾಣರೋಧ, ಪ್ರತ್ಯಾಹಾರ, ಧಾರಣಾ, ಧ್ಯಾನ, ಸಮಾಧಿ. 15 ಅಂಗಗಳು ತೇಜೋಬಿಂದುವಿನಲ್ಲಿ." },
+  { q: "ಹೊಂದಿಸಿ: A ತೇಜೋಬಿಂದು, B ಅಮೃತನಾದ, C ಯೋಗತತ್ತ್ವ, D ನಾದಬಿಂದು — I ಹದಿನೈದು ಅಂಗದ ಯೋಗ, II ತರ್ಕ ಅಂಗ, III ನಾಲ್ಕು ಯೋಗಗಳು, IV ಓಂಕಾರದ ಹನ್ನೆರಡು ಮಾತ್ರೆ", o: ["A-I, B-II, C-III, D-IV", "A-II, B-I, C-III, D-IV", "A-I, B-III, C-II, D-IV", "A-IV, B-II, C-III, D-I"], e: "ನೇರ ಪಠ್ಯ ಸ್ಮರಣೆಯ ಪ್ರಶ್ನೆ; 2021ರ ಪ್ರಶ್ನೆಪತ್ರಿಕೆಯಲ್ಲೂ ಇದೇ ಮಾದರಿ." },
+  // Unit 4
+  { q: "ಸಮಾಧಿ ಪಾದದಲ್ಲಿ ಎಷ್ಟು ಸೂತ್ರಗಳಿವೆ?", o: ["34", "51", "55", "56"], e: "51; ಸಾಧನ 55; ವಿಭೂತಿ 55; ಕೈವಲ್ಯ 34 (ಒಟ್ಟು 195)." },
+  { q: "ಉಳಿದ ಕ್ಲೇಶಗಳಿಗೆ ಕ್ಷೇತ್ರವಾಗಿರುವ ಕ್ಲೇಶ ಯಾವುದು?", o: ["ಅಸ್ಮಿತಾ", "ರಾಗ", "ಅವಿದ್ಯಾ", "ಅಭಿನಿವೇಶ"], e: "ಯೋ.ಸೂ. 2.4 ಅವಿದ್ಯಾ ಕ್ಷೇತ್ರಮುತ್ತರೇಷಾಮ್." },
+  { q: "ಯೋ.ಸೂ. 2.1ರ ಕ್ರಿಯಾಯೋಗದ ಅಂಶಗಳು:", o: ["ಯಮ, ನಿಯಮ, ಆಸನ", "ತಪಸ್, ಸ್ವಾಧ್ಯಾಯ, ಈಶ್ವರಪ್ರಣಿಧಾನ", "ಶೌಚ, ಸಂತೋಷ, ತಪಸ್", "ಧಾರಣಾ, ಧ್ಯಾನ, ಸಮಾಧಿ"], e: "ಉದ್ದೇಶ: ಸಮಾಧಿ ಭಾವನೆ ಮತ್ತು ಕ್ಲೇಶ ತನೂಕರಣ (2.2)." },
+  { q: "ಯೋ.ಸೂ. 1.31ರ ಸಹಭುವಗಳಲ್ಲಿ ಯಾವುದು ಸೇರಿಲ್ಲ?", o: ["ದುಃಖ", "ದೌರ್ಮನಸ್ಯ", "ಅಂಗಮೇಜಯತ್ವ", "ಆಲಸ್ಯ"], e: "ಸಹಭುವಗಳು: ದುಃಖ, ದೌರ್ಮನಸ್ಯ, ಅಂಗಮೇಜಯತ್ವ, ಶ್ವಾಸ-ಪ್ರಶ್ವಾಸ. ಆಲಸ್ಯ ಅಂತರಾಯ." },
+  { q: "ಸಂಯಮ ಎಂದರೆ ಯಾವುವುಗಳ ಒಟ್ಟು ಅಭ್ಯಾಸ?", o: ["ಆಸನ, ಪ್ರಾಣಾಯಾಮ, ಪ್ರತ್ಯಾಹಾರ", "ಪ್ರತ್ಯಾಹಾರ, ಧಾರಣಾ, ಧ್ಯಾನ", "ಧಾರಣಾ, ಧ್ಯಾನ, ಸಮಾಧಿ", "ಯಮ, ನಿಯಮ, ಆಸನ"], e: "ಯೋ.ಸೂ. 3.4 ತ್ರಯಮೇಕತ್ರ ಸಂಯಮಃ." },
+  { q: '"ಋತಂಭರಾ ತತ್ರ ಪ್ರಜ್ಞಾ" — ಈ ಪ್ರಜ್ಞೆ ಎಲ್ಲಿ ಉಂಟಾಗುತ್ತದೆ?', o: ["ಸವಿತರ್ಕ", "ನಿರ್ವಿಚಾರ (ವೈಶಾರದ್ಯ)", "ಅಸಂಪ್ರಜ್ಞಾತ", "ಧಾರಣಾ"], e: "ಯೋ.ಸೂ. 1.47-48: ನಿರ್ವಿಚಾರ ವೈಶಾರದ್ಯದಲ್ಲಿ ಸತ್ಯವನ್ನು ಹೊತ್ತ ಪ್ರಜ್ಞೆ." },
+  { q: "ಐದು ಚಿತ್ತಭೂಮಿಗಳನ್ನು (ಕ್ಷಿಪ್ತದಿಂದ ನಿರುದ್ಧದವರೆಗೆ) ವಿವರಿಸಿದವರು:", o: ["ಪತಂಜಲಿ, ಯೋ.ಸೂ. 1ರಲ್ಲಿ", "ವ್ಯಾಸ, ಭಾಷ್ಯದಲ್ಲಿ", "ಸ್ವಾತ್ಮಾರಾಮ", "ವಾಚಸ್ಪತಿ ಮಿಶ್ರ ಮಾತ್ರ"], e: "ಯೋ.ಸೂ. 1.1ರ ವ್ಯಾಸ ಭಾಷ್ಯ. ಏಕಾಗ್ರ ಮತ್ತು ನಿರುದ್ಧ ಭೂಮಿಗಳಲ್ಲಿ ಯೋಗ." },
+  { q: "A: ಈಶ್ವರ ವಿಶೇಷ ಪುರುಷ. R: ಈಶ್ವರನನ್ನು ಕ್ಲೇಶ, ಕರ್ಮ, ವಿಪಾಕ, ಆಶಯಗಳು ಮುಟ್ಟುವುದಿಲ್ಲ.", o: ["ಎರಡೂ ಸರಿ, R ಎಂಬುದು A ಯ ವಿವರಣೆ", "ಎರಡೂ ಸರಿ, R ವಿವರಣೆಯಲ್ಲ", "A ಸರಿ, R ತಪ್ಪು", "A ತಪ್ಪು, R ಸರಿ"], e: "ಯೋ.ಸೂ. 1.24 ಕ್ಲೇಶಕರ್ಮವಿಪಾಕಾಶಯೈರಪರಾಮೃಷ್ಟಃ ಪುರುಷವಿಶೇಷ ಈಶ್ವರಃ." },
+  // Unit 5
+  { q: "ಹಠಪ್ರದೀಪಿಕೆ ಎಷ್ಟು ಕುಂಭಕಗಳನ್ನು ವಿವರಿಸುತ್ತದೆ?", o: ["6", "8", "10", "12"], e: "ಸೂರ್ಯಭೇದ, ಉಜ್ಜಾಯೀ, ಸೀತ್ಕಾರೀ, ಶೀತಲೀ, ಭಸ್ತ್ರಿಕಾ, ಭ್ರಾಮರೀ, ಮೂರ್ಛಾ, ಪ್ಲಾವಿನೀ." },
+  { q: "ಘೇರಂಡ ಸಂಹಿತೆಯಲ್ಲಿ ಎಷ್ಟು ಆಸನಗಳ ವಿವರಣೆ ಇದೆ?", o: ["15", "25", "32", "84"], e: "84ರಲ್ಲಿ 32. ಹ.ಪ್ರ.ದಲ್ಲಿ 15; ಘೇ.ಸಂ.ದಲ್ಲಿ 25 ಮುದ್ರೆಗಳು." },
+  { q: '"ಅಷ್ಟಕರ್ಮ" (ಎಂಟು ಶುದ್ಧಿಕ್ರಿಯೆಗಳು) ಯಾವ ಗ್ರಂಥದಲ್ಲಿದೆ?', o: ["ಹಠಪ್ರದೀಪಿಕಾ", "ಹಠರತ್ನಾವಳೀ", "ಘೇರಂಡ ಸಂಹಿತಾ", "ಶಿವ ಸಂಹಿತಾ"], e: "ಶ್ರೀನಿವಾಸರ ಹಠರತ್ನಾವಳಿ ಆರಕ್ಕೆ ಚಕ್ರೀ ಮತ್ತು ಗಜಕರಣಿ ಸೇರಿಸುತ್ತದೆ." },
+  { q: "ಹ.ಪ್ರ. 1.15ರ ಯೋಗ ನಾಶಕ ಆರು ಅಂಶಗಳಲ್ಲಿ ಯಾವುದು ಸೇರಿಲ್ಲ?", o: ["ಅತ್ಯಾಹಾರ", "ಪ್ರಜಲ್ಪ", "ಜನಸಂಗ", "ಉತ್ಸಾಹ"], e: "ಉತ್ಸಾಹ ಯಶಸ್ಸು ತರುವ ಆರರಲ್ಲಿ ಒಂದು (1.16)." },
+  { q: "ಶಿವ ಸಂಹಿತೆಯಲ್ಲಿ ಎಷ್ಟು ಪಟಲಗಳಿವೆ?", o: ["3", "4", "5", "7"], e: "ಐದು ಪಟಲಗಳು." },
+  { q: "ಘೇರಂಡ ಸಂಹಿತೆಯಲ್ಲಿ ನೌಲಿಯ ಹೆಸರು:", o: ["ಲೌಲಿಕೀ", "ಅಗ್ನಿಸಾರ", "ವಾತಸಾರ", "ಭುಜಂಗಿನೀ"], e: "ಘೇ.ಸಂ. ಇದನ್ನು ಲೌಲಿಕೀ ಎನ್ನುತ್ತದೆ; ಹ.ಪ್ರ. ನೌಲಿ ಎನ್ನುತ್ತದೆ. ಅಗ್ನಿಸಾರ, ವಾತಸಾರ ಅಂತರ್ಧೌತಿಯ ಪ್ರಕಾರಗಳು." },
+  { q: "ಹಠಪ್ರದೀಪಿಕೆಯ ಅಧ್ಯಾಯಗಳ ಕ್ರಮ:", o: ["ಆಸನ, ಕುಂಭಕ, ಮುದ್ರಾ, ಸಮಾಧಿ", "ಷಟ್ಕರ್ಮ, ಆಸನ, ಮುದ್ರಾ, ಸಮಾಧಿ", "ಆಸನ, ಮುದ್ರಾ, ಕುಂಭಕ, ನಾದ", "ಯಮ, ಆಸನ, ಪ್ರಾಣಾಯಾಮ, ಸಮಾಧಿ"], e: "1 ಆಸನ, 2 ಪ್ರಾಣಾಯಾಮ/ಕುಂಭಕ (ಷಟ್ಕರ್ಮ ಸಹಿತ), 3 ಮುದ್ರಾ, 4 ಸಮಾಧಿ (ನಾದ)." },
+  { q: "A: ಹಠಯೋಗಿಗೆ ಮಿತಾಹಾರ ಅಗತ್ಯ. R: ಹ.ಪ್ರ. ಪ್ರಕಾರ ಮಿತಾಹಾರ ಎಂದರೆ ಸ್ನಿಗ್ಧ, ಮಧುರ ಆಹಾರ, ಹೊಟ್ಟೆಯ ಕಾಲು ಭಾಗ ಖಾಲಿ ಬಿಟ್ಟು, ಶಿವಾರ್ಪಣವಾಗಿ ಸೇವಿಸುವುದು.", o: ["ಎರಡೂ ಸರಿ, R ಎಂಬುದು A ಯ ವಿವರಣೆ", "ಎರಡೂ ಸರಿ, R ವಿವರಣೆಯಲ್ಲ", "A ಸರಿ, R ತಪ್ಪು", "A ತಪ್ಪು, R ಸರಿ"], e: "ಹ.ಪ್ರ. 1.58 ಸುಸ್ನಿಗ್ಧಮಧುರಾಹಾರಶ್ಚತುರ್ಥಾಂಶವಿವರ್ಜಿತಃ." },
+  // Unit 6
+  { q: "ಇನ್ಸುಲಿನ್ ಲ್ಯಾಂಗರ್‌ಹಾನ್ಸ್ ದ್ವೀಪಗಳ ಯಾವ ಕೋಶಗಳಿಂದ ಸ್ರವಿಸುತ್ತದೆ?", o: ["ಆಲ್ಫಾ", "ಬೀಟಾ", "ಡೆಲ್ಟಾ", "ಪಿಪಿ"], e: "ಆಲ್ಫಾ ಕೋಶಗಳು ಗ್ಲುಕಗಾನ್ ಸ್ರವಿಸುತ್ತವೆ." },
+  { q: "ಮೂತ್ರಪಿಂಡದ ಕ್ರಿಯಾತ್ಮಕ ಘಟಕ:", o: ["ನ್ಯೂರಾನ್", "ನೆಫ್ರಾನ್", "ಆಲ್ವಿಯೋಲಸ್", "ಸಾರ್ಕೊಮಿಯರ್"], e: "ಪ್ರತಿ ಮೂತ್ರಪಿಂಡದಲ್ಲಿ ಸುಮಾರು ಹತ್ತು ಲಕ್ಷ ನೆಫ್ರಾನ್‌ಗಳು." },
+  { q: "ಮಾಸ್ಲೋ ಅವರ ಮೂಲ ಅಗತ್ಯ ಶ್ರೇಣಿಯ ತುದಿ:", o: ["ಗೌರವ", "ಸೇರ್ಪಡೆ", "ಸ್ವ-ಸಾಕ್ಷಾತ್ಕಾರ", "ಸುರಕ್ಷತೆ"], e: "ಶಾರೀರಿಕ, ಸುರಕ್ಷತೆ, ಪ್ರೀತಿ/ಸೇರ್ಪಡೆ, ಗೌರವ, ಸ್ವ-ಸಾಕ್ಷಾತ್ಕಾರ." },
+  { q: "1 ಗ್ರಾಂ ಕೊಬ್ಬಿನಿಂದ ದೊರೆಯುವ ಶಕ್ತಿ ಸುಮಾರು:", o: ["4 ಕಿ.ಕ್ಯಾ", "7 ಕಿ.ಕ್ಯಾ", "9 ಕಿ.ಕ್ಯಾ", "12 ಕಿ.ಕ್ಯಾ"], e: "ಕಾರ್ಬೋಹೈಡ್ರೇಟ್ ಮತ್ತು ಪ್ರೋಟೀನ್ ಸುಮಾರು 4 ಕಿ.ಕ್ಯಾ/ಗ್ರಾಂ." },
+  { q: "ಫ್ರಾಯ್ಡ್: A ಇಡ್, B ಈಗೋ, C ಸೂಪರ್‌ಈಗೋ — I ವಾಸ್ತವ ತತ್ವ, II ಸುಖ ತತ್ವ, III ನೈತಿಕ ತತ್ವ", o: ["A-II, B-I, C-III", "A-I, B-II, C-III", "A-III, B-I, C-II", "A-II, B-III, C-I"], e: "ಫ್ರಾಯ್ಡ್ ಅವರ ರಚನಾತ್ಮಕ ಮಾದರಿ." },
+  { q: "ರಕ್ತ ಹೆಪ್ಪುಗಟ್ಟಲು ಅಗತ್ಯವಾದ ಜೀವಸತ್ವ:", o: ["A", "D", "E", "K"], e: "ಜೀವಸತ್ವ K ಹೆಪ್ಪು ಅಂಶಗಳನ್ನು (II, VII, IX, X) ಸಕ್ರಿಯಗೊಳಿಸುತ್ತದೆ." },
+  { q: "ಕಾರ್ಟಿಸೋಲ್ ಸ್ರವಿಸುವುದು:", o: ["ಅಡ್ರಿನಲ್ ಮೆಡುಲ್ಲಾ", "ಅಡ್ರಿನಲ್ ಕಾರ್ಟೆಕ್ಸ್", "ಥೈರಾಯ್ಡ್", "ಹಿಂಭಾಗದ ಪಿಟ್ಯುಟರಿ"], e: "ಜೋನಾ ಫ್ಯಾಸಿಕ್ಯುಲೇಟಾ. ಮೆಡುಲ್ಲಾ ಅಡ್ರಿನಲಿನ್, ನಾರ್ಅಡ್ರಿನಲಿನ್ ಸ್ರವಿಸುತ್ತದೆ." },
+  // Unit 7
+  { q: "WHO ನ 1948ರ ಆರೋಗ್ಯ ವ್ಯಾಖ್ಯಾನದಲ್ಲಿ ಶಾರೀರಿಕ, ಮಾನಸಿಕ ಮತ್ತು ______ ಸ್ವಾಸ್ಥ್ಯ ಸೇರಿದೆ.", o: ["ಆಧ್ಯಾತ್ಮಿಕ", "ಸಾಮಾಜಿಕ", "ಭಾವನಾತ್ಮಕ", "ಆರ್ಥಿಕ"], e: '"...ಸಂಪೂರ್ಣ ಶಾರೀರಿಕ, ಮಾನಸಿಕ ಮತ್ತು ಸಾಮಾಜಿಕ ಸ್ವಾಸ್ಥ್ಯ; ಕೇವಲ ರೋಗದ ಅಭಾವವಲ್ಲ."' },
+  { q: "ಜೂನ್ 21 ಅನ್ನು ಅಂತರರಾಷ್ಟ್ರೀಯ ಯೋಗ ದಿನವಾಗಿ ವಿಶ್ವಸಂಸ್ಥೆ ಘೋಷಿಸಿದ್ದು:", o: ["2013", "2014", "2015", "2016"], e: "ನಿರ್ಣಯ 69/131, 11 ಡಿಸೆಂಬರ್ 2014; ಮೊದಲ ಯೋಗ ದಿನ 21 ಜೂನ್ 2015." },
+  { q: "ಉಸಿರು ಮತ್ತು ಪ್ರಾಣಶಕ್ತಿ ಯಾವ ಕೋಶಕ್ಕೆ ಸೇರಿದೆ?", o: ["ಅನ್ನಮಯ", "ಪ್ರಾಣಮಯ", "ಮನೋಮಯ", "ವಿಜ್ಞಾನಮಯ"], e: "ಅನ್ನ, ಪ್ರಾಣ, ಮನೋ, ವಿಜ್ಞಾನ, ಆನಂದ." },
+  { q: "ಆರೋಗ್ಯವಂತರಲ್ಲಿ ರೋಗ ತಡೆಯಲು ಯೋಗ ಬಳಸುವುದು ಯಾವ ಹಂತದ ತಡೆಗಟ್ಟುವಿಕೆ?", o: ["ಪ್ರಾಥಮಿಕ", "ದ್ವಿತೀಯ", "ತೃತೀಯ", "ಚತುರ್ಥ"], e: "ದ್ವಿತೀಯ = ಬೇಗ ಪತ್ತೆ; ತೃತೀಯ = ಅಂಗವೈಕಲ್ಯ ಮಿತಿ, ಪುನರ್ವಸತಿ." },
+  { q: "ದೋಷಗಳು: A ವಾತ, B ಪಿತ್ತ, C ಕಫ — I ಅಗ್ನಿ ಮತ್ತು ಜಲ, II ವಾಯು ಮತ್ತು ಆಕಾಶ, III ಪೃಥ್ವಿ ಮತ್ತು ಜಲ", o: ["A-II, B-I, C-III", "A-I, B-II, C-III", "A-III, B-I, C-II", "A-II, B-III, C-I"], e: "ತ್ರಿದೋಷಗಳ ಪಂಚಮಹಾಭೂತ ಆಧಾರ." },
+  { q: "ಗೀತೆ 14ರ ಪ್ರಕಾರ ಜ್ಞಾನ ಮತ್ತು ಸುಖದ ಆಸಕ್ತಿಯಿಂದ ಬಂಧಿಸುವ ಗುಣ:", o: ["ಸತ್ತ್ವ", "ರಜಸ್", "ತಮಸ್", "ಯಾವುದೂ ಅಲ್ಲ"], e: "ಗೀತೆ 14.6. ರಜಸ್ ಕರ್ಮಾಸಕ್ತಿಯಿಂದ; ತಮಸ್ ಪ್ರಮಾದ, ಆಲಸ್ಯ, ನಿದ್ರೆಯಿಂದ." },
+  // Unit 8
+  { q: "ನಿಯಂತ್ರಣವಿಲ್ಲದ ಅಧಿಕ ರಕ್ತದೊತ್ತಡದಲ್ಲಿ ಸಾಮಾನ್ಯವಾಗಿ ತಪ್ಪಿಸುವ ಅಭ್ಯಾಸ:", o: ["ಶವಾಸನ", "ನಾಡೀಶೋಧನ", "ಕಪಾಲಭಾತಿ", "ಭ್ರಾಮರೀ"], e: "ಬಲವಾದ ಉಸಿರಾಟ ಮತ್ತು ತಲೆಕೆಳಗಿನ ಆಸನಗಳು ಒತ್ತಡ ಏರಿಸುತ್ತವೆ; ನಿಧಾನ ಉಸಿರು, ವಿಶ್ರಾಂತಿ ಸೂಕ್ತ." },
+  { q: "ಸಮಗ್ರ ಯೋಗ ಚಿಕಿತ್ಸಾ ವಿಧಾನ (IAYT) ಅಭಿವೃದ್ಧಿಪಡಿಸಿದ ಸಂಸ್ಥೆ:", o: ["ಕೈವಲ್ಯಧಾಮ", "ಎಸ್-ವ್ಯಾಸ", "ಬಿಹಾರ ಯೋಗ ಶಾಲೆ", "ಕೆ.ವೈ.ಎಂ."], e: "ನಾಗೇಂದ್ರ ಮತ್ತು ನಾಗರತ್ನ; ಪಂಚಕೋಶ ಮಾದರಿ ಆಧಾರಿತ." },
+  { q: "ತೀವ್ರ ಕಟಿ ಡಿಸ್ಕ್ ಸರಿತದಲ್ಲಿ ಸಾಮಾನ್ಯವಾಗಿ ತಪ್ಪಿಸುವ ಆಸನಗಳು:", o: ["ಮೃದು ಹಿಂಬಾಗುವಿಕೆ", "ಮುಂಬಾಗುವ ಆಸನಗಳು", "ಅಂಗಾತ ವಿಶ್ರಾಂತಿ", "ಮಕರಾಸನ"], e: "ಮುಂಬಾಗುವಿಕೆ ಡಿಸ್ಕ್ ಒತ್ತಡ ಹೆಚ್ಚಿಸುತ್ತದೆ; ಮಕರಾಸನ, ಭುಜಂಗಾಸನ ರೀತಿಯವು ಸೂಕ್ತ." },
+  { q: "ತಲೆಕೆಳಗಿನ ಆಸನಗಳು ನಿಷಿದ್ಧವಾಗಿರುವುದು:", o: ["ಗ್ಲಾಕೋಮಾ", "ಸಣ್ಣ ಮಲಬದ್ಧತೆ", "ಚಪ್ಪಟೆ ಪಾದ", "ಒತ್ತಡ"], e: "ಅವು ಕಣ್ಣಿನ ಒಳ ಒತ್ತಡ ಏರಿಸುತ್ತವೆ." },
+  { q: "ವಮನ ಧೌತಿ (ಕುಂಜಲ್) ಮುಖ್ಯವಾಗಿ ಯಾವುದಕ್ಕೆ ಚಿಕಿತ್ಸೆಯಾಗಿ ಬಳಸುತ್ತಾರೆ?", o: ["ಶ್ವಾಸನಾಳದ ಆಸ್ತಮಾ", "ಕಡಿಮೆ ರಕ್ತದೊತ್ತಡ", "ಗ್ಲಾಕೋಮಾ", "ಪೆಪ್ಟಿಕ್ ಹುಣ್ಣು"], e: "ಕಫ ತೆಗೆಯುತ್ತದೆ; ಆಸ್ತಮಾ IAYT ಕ್ರಮದ ಭಾಗ; ಹುಣ್ಣು, ಅಧಿಕ ರಕ್ತದೊತ್ತಡದಲ್ಲಿ ನಿಷಿದ್ಧ." },
+  { q: "ಸೈಕ್ಲಿಕ್ ಮೆಡಿಟೇಶನ್‌ನಲ್ಲಿ ಇರುವುದು:", o: ["ಕೇವಲ ಮಂತ್ರ ಜಪ", "ಆಸನ ಮತ್ತು ವಿಶ್ರಾಂತಿ ಪರ್ಯಾಯವಾಗಿ", "ಕೇವಲ ಪ್ರಾಣಾಯಾಮ", "ತ್ರಾಟಕ ಮತ್ತು ನೇತಿ"], e: "ಎಸ್-ವ್ಯಾಸದಲ್ಲಿ ರೂಪಿಸಲಾಗಿದೆ; ಉತ್ತೇಜನ ಮತ್ತು ಶಾಂತಗೊಳಿಸುವಿಕೆ ಪರ್ಯಾಯ." },
+  { q: "ಗರ್ಭಾವಸ್ಥೆಯಲ್ಲಿ ಸಾಮಾನ್ಯವಾಗಿ ತಪ್ಪಿಸುವ ಅಭ್ಯಾಸ:", o: ["ಕಪಾಲಭಾತಿ", "ಬದ್ಧಕೋನಾಸನ", "ನಾಡೀಶೋಧನ", "ಶವಾಸನ (ಎಡ ಮಗ್ಗುಲು)"], e: "ಹೊಟ್ಟೆಯ ಬಲವಾದ ಸಂಕೋಚನ ತಪ್ಪಿಸಬೇಕು." },
+  // Unit 9
+  { q: "ಬ್ಲೂಮ್‌ನ ವರ್ಗೀಕರಣದ ಮೂರು ಕ್ಷೇತ್ರಗಳು:", o: ["ಜ್ಞಾನಾತ್ಮಕ, ಭಾವನಾತ್ಮಕ, ಮನೋಚಾಲಕ", "ತಿಳಿಯುವುದು, ಮಾಡುವುದು, ಇರುವುದು", "ನೆನಪು, ಅನ್ವಯ, ಸೃಷ್ಟಿ", "ಶಾರೀರಿಕ, ಮಾನಸಿಕ, ಆಧ್ಯಾತ್ಮಿಕ"], e: "ಪರಿಷ್ಕೃತ ಜ್ಞಾನಾತ್ಮಕ ಹಂತಗಳು: ನೆನಪು, ಗ್ರಹಿಕೆ, ಅನ್ವಯ, ವಿಶ್ಲೇಷಣೆ, ಮೌಲ್ಯಮಾಪನ, ಸೃಷ್ಟಿ." },
+  { q: "ಸರಿಯಾದ ಶೂನ್ಯ ಊಹೆಯನ್ನು ತಿರಸ್ಕರಿಸುವುದು:", o: ["ಪ್ರಕಾರ I ದೋಷ", "ಪ್ರಕಾರ II ದೋಷ", "ಮಾದರಿ ದೋಷ", "ಅಳತೆ ದೋಷ"], e: "ಸಂಭವನೀಯತೆ ಆಲ್ಫಾ. ಪ್ರಕಾರ II = ತಪ್ಪಾದ ಶೂನ್ಯ ಊಹೆ ಒಪ್ಪುವುದು (ಬೀಟಾ)." },
+  { q: "ಯೋಗ ಚಿಕಿತ್ಸೆಯ ಪರಿಣಾಮ ಪರೀಕ್ಷಿಸಲು ಅತ್ಯುತ್ತಮ ಸಂಶೋಧನಾ ವಿನ್ಯಾಸ:", o: ["ಪ್ರಕರಣ ಅಧ್ಯಯನ", "ಅಡ್ಡ-ವಿಭಾಗ ಸಮೀಕ್ಷೆ", "ಯಾದೃಚ್ಛಿಕ ನಿಯಂತ್ರಿತ ಪ್ರಯೋಗ", "ಎಕ್ಸ್ ಪೋಸ್ಟ್ ಫ್ಯಾಕ್ಟೊ"], e: "RCTಗಳ ವ್ಯವಸ್ಥಿತ ವಿಮರ್ಶೆ ಸಾಕ್ಷ್ಯ ಪಿರಮಿಡ್‌ನಲ್ಲಿ ಇನ್ನೂ ಮೇಲೆ." },
+  { q: "ಸಹಸಂಬಂಧ ಗುಣಾಂಕ r ಯಾವ ವ್ಯಾಪ್ತಿಯಲ್ಲಿರುತ್ತದೆ?", o: ["0 ಮತ್ತು 1", "−1 ಮತ್ತು +1", "0 ಮತ್ತು 100", "−∞ ಮತ್ತು +∞"], e: "ಪಿಯರ್ಸನ್ ಅವರ r." },
+  { q: "ಹರ್ಬಾರ್ಟ್ ಅವರ ಪಾಠ ಯೋಜನಾ ಸೋಪಾನಗಳು ಆರಂಭವಾಗುವುದು:", o: ["ಪ್ರಸ್ತುತಿ", "ಸಿದ್ಧತೆ", "ಸಾಮಾನ್ಯೀಕರಣ", "ಅನ್ವಯ"], e: "ಸಿದ್ಧತೆ, ಪ್ರಸ್ತುತಿ, ಹೋಲಿಕೆ, ಸಾಮಾನ್ಯೀಕರಣ, ಅನ್ವಯ." },
+  { q: "ಅಪ್ರಾಚಲ (non-parametric) ಪರೀಕ್ಷೆ ಯಾವುದು?", o: ["ಟಿ-ಪರೀಕ್ಷೆ", "ಅನೋವಾ", "ಕೈ-ವರ್ಗ", "ಪಿಯರ್ಸನ್ r"], e: "ಮ್ಯಾನ್-ವಿಟ್ನಿ U, ವಿಲ್ಕಾಕ್ಸನ್, ಕ್ರುಸ್ಕಲ್-ವಾಲಿಸ್ ಕೂಡ." },
+  // Unit 10
+  { q: "ಸೂರ್ಯನಮಸ್ಕಾರದ ಮೊದಲ ಮಂತ್ರ:", o: ["ಓಂ ರವಯೇ ನಮಃ", "ಓಂ ಮಿತ್ರಾಯ ನಮಃ", "ಓಂ ಸೂರ್ಯಾಯ ನಮಃ", "ಓಂ ಭಾಸ್ಕರಾಯ ನಮಃ"], e: "ಮಿತ್ರ, ರವಿ, ಸೂರ್ಯ, ಭಾನು, ಖಗ, ಪೂಷನ್, ಹಿರಣ್ಯಗರ್ಭ, ಮರೀಚಿ, ಆದಿತ್ಯ, ಸವಿತೃ, ಅರ್ಕ, ಭಾಸ್ಕರ." },
+  { q: "ನಾಡೀಶೋಧನದಲ್ಲಿ ಪೂರಕ : ಕುಂಭಕ : ರೇಚಕದ ಸಾಂಪ್ರದಾಯಿಕ ಉನ್ನತ ಅನುಪಾತ:", o: ["1:1:1", "1:2:2", "1:4:2", "2:1:4"], e: "ಆರಂಭಿಕರು ಕುಂಭಕವಿಲ್ಲದೆ 1:1 ಅಥವಾ 1:2." },
+  { q: "ಕಪಾಲಭಾತಿಯಲ್ಲಿ:", o: ["ಉಸಿರೆಳೆಯುವುದು ಸಕ್ರಿಯ, ಬಿಡುವುದು ನಿಷ್ಕ್ರಿಯ", "ಉಸಿರು ಬಿಡುವುದು ಸಕ್ರಿಯ, ಎಳೆಯುವುದು ನಿಷ್ಕ್ರಿಯ", "ಎರಡೂ ನಿಧಾನ ಮತ್ತು ಆಳ", "ಪ್ರತಿ ರೇಚಕದ ನಂತರ ಉಸಿರು ಹಿಡಿಯುವುದು"], e: "ಹೊಟ್ಟೆಯಿಂದ ಬಲವಾಗಿ ಹೊರಬಿಡುವುದು, ಸಹಜವಾಗಿ ಒಳಬರುವುದು." },
+  { q: "ಉಜ್ಜಾಯಿಯನ್ನು ಮಾಡುವುದು:", o: ["ನಾಲಿಗೆ ಮಡಿಸಿ", "ಗಂಟಲ ದ್ವಾರ ಭಾಗಶಃ ಮುಚ್ಚಿ", "ಬಲ ಮೂಗಿನಿಂದ ಮಾತ್ರ", "ಗುನುಗುವ ಶಬ್ದದೊಂದಿಗೆ"], e: "ನಾಲಿಗೆ ಮಡಿಸುವುದು = ಶೀತಲೀ; ಗುನುಗು = ಭ್ರಾಮರೀ; ಬಲ ಮೂಗು = ಸೂರ್ಯಭೇದನ." },
+  { q: "ಜಾಲಂಧರ ಬಂಧವನ್ನು ಮುಖ್ಯವಾಗಿ ಯಾವುದರೊಂದಿಗೆ ಬಳಸುತ್ತಾರೆ?", o: ["ಅಂತರ್ ಕುಂಭಕ", "ಕಪಾಲಭಾತಿ", "ತ್ರಾಟಕ", "ನಡಿಗೆ"], e: "ಒಳ ಕುಂಭಕದಲ್ಲಿ ಗಲ್ಲದ ಬಂಧ (ಹ.ಪ್ರ. 3.70-76)." },
+  { q: "ನಾಲಿಗೆಯನ್ನು ಮೃದು ತಾಲುವಿನ ಮೇಲಿನ ಕುಳಿಯೊಳಗೆ ಸೇರಿಸುವ ಮುದ್ರೆ:", o: ["ಶಾಂಭವೀ", "ಖೇಚರೀ", "ವಿಪರೀತಕರಣೀ", "ಯೋನಿ"], e: "ಹ.ಪ್ರ. 3.32ರಿಂದ." },
+  { q: "ಜಲನೇತಿಗೆ ಬಳಸುವುದು:", o: ["ತಣ್ಣನೆಯ ಸಾದಾ ನೀರು", "ಉಗುರುಬೆಚ್ಚನೆಯ ಉಪ್ಪುನೀರು", "ಹಾಲು", "ತುಪ್ಪ"], e: "ಅರ್ಧ ಲೀಟರಿಗೆ ಸುಮಾರು ಒಂದು ಚಮಚ ಉಪ್ಪು; ನಂತರ ಮೂಗು ಒಣಗಿಸುವುದು (ಕಪಾಲಭಾತಿ/ಭಸ್ತ್ರಿಕಾ)." },
+  { q: "ಪತಂಜಲಿಯ ಅಷ್ಟಾಂಗಗಳನ್ನು ಕ್ರಮಗೊಳಿಸಿ: (A) ಪ್ರತ್ಯಾಹಾರ (B) ಆಸನ (C) ಧಾರಣಾ (D) ಪ್ರಾಣಾಯಾಮ (E) ನಿಯಮ", o: ["E, B, D, A, C", "B, E, D, A, C", "E, D, B, A, C", "E, B, A, D, C"], e: "ಯಮ, ನಿಯಮ, ಆಸನ, ಪ್ರಾಣಾಯಾಮ, ಪ್ರತ್ಯಾಹಾರ, ಧಾರಣಾ, ಧ್ಯಾನ, ಸಮಾಧಿ (ಯೋ.ಸೂ. 2.29)." }
+];
+const GR = [{ "t": "Seven jnana bhumikas (Yoga Vasishtha)", "tk": "ಏಳು ಜ್ಞಾನ ಭೂಮಿಕೆಗಳು (ಯೋಗ ವಾಸಿಷ್ಠ)", "f": "Shubheccha, Vicharana, Tanumanasa, Sattvapatti, Asamsakti, Padarthabhavini, Turyaga.", "fk": "ಶುಭೇಚ್ಛಾ, ವಿಚಾರಣಾ, ತನುಮಾನಸಾ, ಸತ್ತ್ವಾಪತ್ತಿ, ಅಸಂಸಕ್ತಿ, ಪದಾರ್ಥಾಭಾವಿನೀ, ತುರ್ಯಗಾ.", "m": [["Jul 2018 (8 Jul 2018)", 5], ["Jun 2019 (26 Jun 2019, S1)", 86], ["Dec 2019 (6 Dec 2019, S1)", 61], ["Jun 2024 re-exam (4 Sep 2024)", 81], ["Dec 2024 cycle (7 Jan 2025, S2)", 58], ["Jun 2025 (27 Jun 2025, S2)", 119], ["Dec 2023 (8 Dec 2023, S2)", 128], ["Jun 2023 (21 Jun 2023)", 3], ["Jun 2024 re-exam (4 Sep 2024)", 95]], "np": 8 }, { "t": "Dhauti in Gheranda Samhita", "tk": "ಘೇರಂಡ ಸಂಹಿತೆಯಲ್ಲಿ ಧೌತಿ", "f": "Four dhautis: antar, danta, hrid, mulashodhana. Danta dhauti has five types (incl. kapalarandhra); teeth roots rubbed with khadira juice.", "fk": "ನಾಲ್ಕು ಧೌತಿಗಳು: ಅಂತರ್, ದಂತ, ಹೃದ್, ಮೂಲಶೋಧನ. ದಂತಧೌತಿ ಐದು ವಿಧ (ಕಪಾಲರಂಧ್ರ ಸಹಿತ); ಹಲ್ಲಿನ ಬುಡಕ್ಕೆ ಖದಿರ ರಸ.", "m": [["Jun 2019 (26 Jun 2019, S1)", 21], ["Dec 2024 cycle (7 Jan 2025, S2)", 87], ["Jul 2018 (8 Jul 2018)", 20], ["Dec 2018 (22 Dec 2018, S1)", 10], ["Dec 2022 cycle (21 Feb 2023, S2)", 85], ["Jun 2024 (18 Jun 2024, cancelled)", 64], ["Jun 2025 (27 Jun 2025, S2)", 71]], "np": 7 }, { "t": "Twelve matras of Omkara (Nadabindu Upanishad)", "tk": "ಓಂಕಾರದ ಹನ್ನೆರಡು ಮಾತ್ರೆಗಳು (ನಾದಬಿಂದು ಉಪನಿಷತ್)", "f": "Ghoshini, Vidyunmali, Patangini, Vayuvegini, Namadheya, Aindri, Vaishnavi, Shankari, Mahati, Dhriti, Nari, Brahmi.", "fk": "ಘೋಷಿಣೀ, ವಿದ್ಯುನ್ಮಾಲೀ, ಪತಂಗಿನೀ, ವಾಯುವೇಗಿನೀ, ನಾಮಧೇಯಾ, ಐಂದ್ರೀ, ವೈಷ್ಣವೀ, ಶಾಂಕರೀ, ಮಹತೀ, ಧೃತಿ, ನಾರೀ, ಬ್ರಾಹ್ಮೀ.", "m": [["Jun 2024 re-exam (4 Sep 2024)", 69], ["Jun 2025 (27 Jun 2025, S2)", 86], ["Jun 2024 (18 Jun 2024, cancelled)", 53], ["Dec 2024 cycle (7 Jan 2025, S2)", 127], ["Dec 2020 + Jun 2021 (22 Nov 2021, S1)", 48]], "np": 5 }, { "t": "Shatsampatti and sadhana chatushtaya (Vedanta)", "tk": "ಷಟ್ಸಂಪತ್ತಿ ಮತ್ತು ಸಾಧನ ಚತುಷ್ಟಯ (ವೇದಾಂತ)", "f": "Viveka, vairagya, shatsampatti (shama, dama, uparati, titiksha, shraddha, samadhana), mumukshutva. Belongs to Vedanta / jnana yoga.", "fk": "ವಿವೇಕ, ವೈರಾಗ್ಯ, ಷಟ್ಸಂಪತ್ತಿ (ಶಮ, ದಮ, ಉಪರತಿ, ತಿತಿಕ್ಷಾ, ಶ್ರದ್ಧಾ, ಸಮಾಧಾನ), ಮುಮುಕ್ಷುತ್ವ. ಇದು ವೇದಾಂತ / ಜ್ಞಾನಯೋಗಕ್ಕೆ ಸೇರಿದೆ.", "m": [["Dec 2018 (22 Dec 2018, S1)", 13], ["Jun 2024 re-exam (4 Sep 2024)", 62], ["Jun 2020 cycle (5 Nov 2020, S2)", 105], ["Dec 2022 cycle (21 Feb 2023, S2)", 28], ["Dec 2023 (8 Dec 2023, S2)", 54], ["Jun 2024 re-exam (4 Sep 2024)", 129]], "np": 5 }, { "t": "Three parinamas (Yoga Sutra 3.9-15)", "tk": "ಮೂರು ಪರಿಣಾಮಗಳು (ಯೋಗಸೂತ್ರ 3.9-15)", "f": "Nirodha, samadhi and ekagrata parinama; krama is the sequence of moments revealed at the end of change.", "fk": "ನಿರೋಧ, ಸಮಾಧಿ, ಏಕಾಗ್ರತಾ ಪರಿಣಾಮ; ಕ್ಷಣಗಳ ಅನುಕ್ರಮವೇ 'ಕ್ರಮ'.", "m": [["Jul 2018 (8 Jul 2018)", 12], ["Jun 2019 (26 Jun 2019, S1)", 10], ["Jun 2025 (27 Jun 2025, S2)", 87], ["Dec 2019 (6 Dec 2019, S1)", 71], ["Jun 2020 cycle (5 Nov 2020, S2)", 72]], "np": 5 }, { "t": "Antarayas and sahabhuvas (YS 1.30-31)", "tk": "ಅಂತರಾಯಗಳು ಮತ್ತು ಸಹಭುವಗಳು (ಯೋ.ಸೂ. 1.30-31)", "f": "Nine obstacles: vyadhi, styana, samshaya, pramada, alasya, avirati, bhrantidarshana, alabdhabhumikatva, anavasthitatva. Companions: duhkha, daurmanasya, angamejayatva, shvasa-prashvasa.", "fk": "ಒಂಬತ್ತು ಅಂತರಾಯಗಳು: ವ್ಯಾಧಿ, ಸ್ತ್ಯಾನ, ಸಂಶಯ, ಪ್ರಮಾದ, ಆಲಸ್ಯ, ಅವಿರತಿ, ಭ್ರಾಂತಿದರ್ಶನ, ಅಲಬ್ಧಭೂಮಿಕತ್ವ, ಅನವಸ್ಥಿತತ್ವ. ಸಹಭುವಗಳು: ದುಃಖ, ದೌರ್ಮನಸ್ಯ, ಅಂಗಮೇಜಯತ್ವ, ಶ್ವಾಸ-ಪ್ರಶ್ವಾಸ.", "m": [["Jul 2018 (8 Jul 2018)", 44], ["Jun 2019 (26 Jun 2019, S1)", 65], ["Dec 2018 (22 Dec 2018, S1)", 8], ["Jun 2024 re-exam (4 Sep 2024)", 68], ["Dec 2019 (6 Dec 2019, S1)", 130], ["Jun 2019 (26 Jun 2019, S1)", 49]], "np": 5 }, { "t": "Buddhist eightfold path", "tk": "ಬೌದ್ಧ ಅಷ್ಟಾಂಗಿಕ ಮಾರ್ಗ", "f": "Right view, intention, speech, action, livelihood, effort, mindfulness (7th), concentration. Grouped as prajna, shila, samadhi.", "fk": "ಸಮ್ಯಕ್ ದೃಷ್ಟಿ, ಸಂಕಲ್ಪ, ವಾಕ್, ಕರ್ಮಾಂತ, ಆಜೀವ, ವ್ಯಾಯಾಮ, ಸ್ಮೃತಿ (7ನೆಯದು), ಸಮಾಧಿ. ಪ್ರಜ್ಞಾ, ಶೀಲ, ಸಮಾಧಿ ಎಂದು ಮೂರು ಗುಂಪುಗಳು.", "m": [["Jun 2019 (26 Jun 2019, S1)", 78], ["Dec 2022 cycle (21 Feb 2023, S2)", 77], ["Dec 2024 cycle (7 Jan 2025, S2)", 91], ["Jun 2024 (18 Jun 2024, cancelled)", 54], ["Jun 2023 (21 Jun 2023)", 69]], "np": 5 }, { "t": "Teaching methods (Gharote, Teaching Methods for Yogic Practices)", "tk": "ಬೋಧನಾ ವಿಧಾನಗಳು (ಘರೋಟೆ ಪುಸ್ತಕ)", "f": "Six methods: lecture, demonstration, group discussion, directed practice, and others; directed practice suits assignments for extra practice.", "fk": "ಆರು ವಿಧಾನಗಳು: ಉಪನ್ಯಾಸ, ಪ್ರಾತ್ಯಕ್ಷಿಕೆ, ಗುಂಪು ಚರ್ಚೆ, ನಿರ್ದೇಶಿತ ಅಭ್ಯಾಸ ಇತ್ಯಾದಿ; ಹೆಚ್ಚುವರಿ ಅಭ್ಯಾಸದ ಕೆಲಸಕ್ಕೆ ನಿರ್ದೇಶಿತ ಅಭ್ಯಾಸ ವಿಧಾನ.", "m": [["Jun 2020 cycle (5 Nov 2020, S2)", 99], ["Dec 2021 + Jun 2022 (9 Jul 2022)", 125], ["Dec 2019 (6 Dec 2019, S1)", 94], ["Dec 2024 cycle (7 Jan 2025, S2)", 122], ["Dec 2021 + Jun 2022 (9 Jul 2022)", 85], ["Dec 2023 (8 Dec 2023, S2)", 82]], "np": 5 }, { "t": "Samadhi types and mudras (Gheranda Samhita 7)", "tk": "ಸಮಾಧಿ ಪ್ರಕಾರಗಳು ಮತ್ತು ಮುದ್ರೆಗಳು (ಘೇರಂಡ ಸಂಹಿತೆ 7)", "f": "Dhyana yoga: Shambhavi; Nada yoga: Bhramari; Rasananda: Khechari; Layasiddhi: Yoni mudra; also Bhakti yoga and Manomurchha (kumbhaka).", "fk": "ಧ್ಯಾನಯೋಗ: ಶಾಂಭವೀ; ನಾದಯೋಗ: ಭ್ರಾಮರೀ; ರಸಾನಂದ: ಖೇಚರೀ; ಲಯಸಿದ್ಧಿ: ಯೋನಿ ಮುದ್ರೆ; ಭಕ್ತಿಯೋಗ ಮತ್ತು ಮನೋಮೂರ್ಛಾ (ಕುಂಭಕ).", "m": [["Jul 2018 (8 Jul 2018)", 83], ["Dec 2019 (6 Dec 2019, S1)", 82], ["Jun 2024 re-exam (4 Sep 2024)", 58], ["Dec 2024 cycle (7 Jan 2025, S2)", 134], ["Jun 2024 (18 Jun 2024, cancelled)", 95]], "np": 5 }, { "t": "Sahita kumbhaka (Yoga Kundali Upanishad)", "tk": "ಸಹಿತ ಕುಂಭಕ (ಯೋಗ ಕುಂಡಲಿ ಉಪನಿಷತ್)", "f": "Four kinds: Suryabheda, Ujjayi, Shitali, Bhastrika.", "fk": "ನಾಲ್ಕು ವಿಧ: ಸೂರ್ಯಭೇದ, ಉಜ್ಜಾಯೀ, ಶೀತಲೀ, ಭಸ್ತ್ರಿಕಾ.", "m": [["Jun 2019 (26 Jun 2019, S1)", 1], ["Jun 2024 re-exam (4 Sep 2024)", 138], ["Jun 2025 (27 Jun 2025, S2)", 73], ["Dec 2020 + Jun 2021 (22 Nov 2021, S1)", 39]], "np": 4 }, { "t": "Maxims of teaching and lesson plans", "tk": "ಬೋಧನಾ ಸೂತ್ರಗಳು ಮತ್ತು ಪಾಠ ಯೋಜನೆ", "f": "'Simple to complex', 'known to unknown' are educational principles; a written lesson plan organises the teacher and keeps objectives in view.", "fk": "'ಸರಳದಿಂದ ಸಂಕೀರ್ಣಕ್ಕೆ', 'ಗೊತ್ತಿರುವುದರಿಂದ ಗೊತ್ತಿಲ್ಲದುದಕ್ಕೆ' ಶೈಕ್ಷಣಿಕ ತತ್ವಗಳು; ಲಿಖಿತ ಪಾಠ ಯೋಜನೆ ಶಿಕ್ಷಕರನ್ನು ವ್ಯವಸ್ಥಿತಗೊಳಿಸುತ್ತದೆ.", "m": [["Dec 2022 cycle (21 Feb 2023, S2)", 34], ["Dec 2020 + Jun 2021 (22 Nov 2021, S1)", 33], ["Dec 2021 + Jun 2022 (9 Jul 2022)", 113], ["Jun 2025 (27 Jun 2025, S2)", 54]], "np": 4 }, { "t": "Five kleshas", "tk": "ಐದು ಕ್ಲೇಶಗಳು", "f": "Avidya, asmita, raga, dvesha, abhinivesha (Sadhana Pada 2.3); avidya is the field of the rest; states: prasupta, tanu, vicchinna, udara.", "fk": "ಅವಿದ್ಯಾ, ಅಸ್ಮಿತಾ, ರಾಗ, ದ್ವೇಷ, ಅಭಿನಿವೇಶ (ಸಾಧನ ಪಾದ 2.3); ಅವಿದ್ಯೆ ಉಳಿದವುಗಳ ಕ್ಷೇತ್ರ; ಅವಸ್ಥೆಗಳು: ಪ್ರಸುಪ್ತ, ತನು, ವಿಚ್ಛಿನ್ನ, ಉದಾರ.", "m": [["Jun 2019 (26 Jun 2019, S1)", 99], ["Jun 2020 cycle (5 Nov 2020, S2)", 104], ["Dec 2018 (22 Dec 2018, S1)", 93], ["Jun 2019 (26 Jun 2019, S1)", 30], ["Jun 2019 (26 Jun 2019, S1)", 62], ["Jun 2024 re-exam (4 Sep 2024)", 73]], "np": 4 }, { "t": "Nadanusandhana stages (Hatha Pradipika 4)", "tk": "ನಾದಾನುಸಂಧಾನದ ಅವಸ್ಥೆಗಳು (ಹಠಪ್ರದೀಪಿಕಾ 4)", "f": "Arambha, ghata, parichaya, nishpatti. Early sounds are loud (ocean, cloud, drum); later subtle (bell, flute, veena).", "fk": "ಆರಂಭ, ಘಟ, ಪರಿಚಯ, ನಿಷ್ಪತ್ತಿ. ಮೊದಲು ಜೋರು ಧ್ವನಿ (ಸಮುದ್ರ, ಮೇಘ, ಭೇರಿ), ನಂತರ ಸೂಕ್ಷ್ಮ (ಘಂಟೆ, ಕೊಳಲು, ವೀಣೆ).", "m": [["Dec 2019 (6 Dec 2019, S1)", 98], ["Dec 2023 (8 Dec 2023, S2)", 66], ["Jul 2018 (8 Jul 2018)", 16], ["Dec 2018 (22 Dec 2018, S1)", 18]], "np": 4 }, { "t": "Six aids and six obstacles (HP 1.15-16)", "tk": "ಆರು ಸಹಾಯಕಗಳು, ಆರು ಬಾಧಕಗಳು (ಹ.ಪ್ರ. 1.15-16)", "f": "Success: utsaha, sahasa, dhairya, tattvajnana, nishchaya, janasanga-parityaga. Failure: atyahara, prayasa, prajalpa, niyamagraha, janasanga, laulya.", "fk": "ಯಶಸ್ಸು: ಉತ್ಸಾಹ, ಸಾಹಸ, ಧೈರ್ಯ, ತತ್ತ್ವಜ್ಞಾನ, ನಿಶ್ಚಯ, ಜನಸಂಗ ತ್ಯಾಗ. ವಿಫಲತೆ: ಅತ್ಯಾಹಾರ, ಪ್ರಯಾಸ, ಪ್ರಜಲ್ಪ, ನಿಯಮಾಗ್ರಹ, ಜನಸಂಗ, ಲೌಲ್ಯ.", "m": [["Dec 2019 (6 Dec 2019, S1)", 116], ["Jun 2025 (27 Jun 2025, S2)", 138], ["Jul 2018 (8 Jul 2018)", 46], ["Dec 2018 (22 Dec 2018, S1)", 42]], "np": 4 }, { "t": "Chakras in Yogaraja Upanishad", "tk": "ಯೋಗರಾಜ ಉಪನಿಷತ್ತಿನ ಚಕ್ರಗಳು", "f": "Nine chakras: brahma, svadhishthana, nabhi, hridaya, kantha, talu, bhru, brahmarandhra (nirvana), akasha. Kantha has Ida left, Pingala right, Sushumna middle.", "fk": "ಒಂಬತ್ತು ಚಕ್ರಗಳು: ಬ್ರಹ್ಮ, ಸ್ವಾಧಿಷ್ಠಾನ, ನಾಭಿ, ಹೃದಯ, ಕಂಠ, ತಾಲು, ಭ್ರೂ, ಬ್ರಹ್ಮರಂಧ್ರ, ಆಕಾಶ. ಕಂಠಚಕ್ರದಲ್ಲಿ ಎಡ ಇಡಾ, ಬಲ ಪಿಂಗಳಾ, ಮಧ್ಯ ಸುಷುಮ್ನಾ.", "m": [["Jun 2019 (26 Jun 2019, S1)", 40], ["Jun 2024 (18 Jun 2024, cancelled)", 57], ["Dec 2024 cycle (7 Jan 2025, S2)", 95], ["Dec 2018 (22 Dec 2018, S1)", 75]], "np": 4 }, { "t": "Vairagya: apara and para (YS 1.15-16)", "tk": "ವೈರಾಗ್ಯ: ಅಪರ ಮತ್ತು ಪರ (ಯೋ.ಸೂ. 1.15-16)", "f": "Vashikara (apara) vairagya: no thirst for seen or heard objects. Para vairagya: no thirst even for the gunas, from Purusha-khyati.", "fk": "ವಶೀಕಾರ (ಅಪರ) ವೈರಾಗ್ಯ: ದೃಷ್ಟ, ಆನುಶ್ರವಿಕ ವಿಷಯಗಳಲ್ಲಿ ತೃಷ್ಣೆಯಿಲ್ಲ. ಪರ ವೈರಾಗ್ಯ: ಪುರುಷಖ್ಯಾತಿಯಿಂದ ಗುಣಗಳಲ್ಲೂ ತೃಷ್ಣೆಯಿಲ್ಲ.", "m": [["Jul 2018 (8 Jul 2018)", 10], ["Dec 2019 (6 Dec 2019, S1)", 74], ["Jun 2025 (27 Jun 2025, S2)", 109], ["Jun 2020 cycle (5 Nov 2020, S2)", 67]], "np": 4 }, { "t": "Rasas and doshas", "tk": "ರಸಗಳು ಮತ್ತು ದೋಷಗಳು", "f": "Pitta is calmed by madhura, tikta, kashaya; kapha by katu, tikta, kashaya; vata by madhura, amla, lavana.", "fk": "ಪಿತ್ತ ಶಮನ: ಮಧುರ, ತಿಕ್ತ, ಕಷಾಯ; ಕಫ: ಕಟು, ತಿಕ್ತ, ಕಷಾಯ; ವಾತ: ಮಧುರ, ಆಮ್ಲ, ಲವಣ.", "m": [["Dec 2018 (22 Dec 2018, S1)", 56], ["Jun 2020 cycle (5 Nov 2020, S2)", 115], ["Dec 2019 (6 Dec 2019, S1)", 115], ["Dec 2020 + Jun 2021 (22 Nov 2021, S1)", 26]], "np": 4 }, { "t": "Vidya and avidya (Isha Upanishad)", "tk": "ವಿದ್ಯೆ ಮತ್ತು ಅವಿದ್ಯೆ (ಈಶಾವಾಸ್ಯ ಉಪನಿಷತ್)", "f": "Isha 11 and 14: by avidya one crosses death, by vidya one attains immortality; know sambhuti and asambhuti together.", "fk": "ಈಶ 11, 14: ಅವಿದ್ಯೆಯಿಂದ ಮೃತ್ಯುವನ್ನು ದಾಟಿ, ವಿದ್ಯೆಯಿಂದ ಅಮೃತತ್ವವನ್ನು ಪಡೆಯುತ್ತಾನೆ; ಸಂಭೂತಿ, ಅಸಂಭೂತಿ ಎರಡನ್ನೂ ಒಟ್ಟಿಗೆ ತಿಳಿಯಬೇಕು.", "m": [["Jul 2018 (8 Jul 2018)", 8], ["Jun 2025 (27 Jun 2025, S2)", 122], ["Jun 2024 re-exam (4 Sep 2024)", 64]], "np": 3 }, { "t": "Maslow's hierarchy of needs", "tk": "ಮಾಸ್ಲೋ ಅವರ ಅಗತ್ಯಗಳ ಶ್ರೇಣಿ", "f": "Physiological, safety, love and belonging, esteem, self-actualisation (base to top).", "fk": "ಶಾರೀರಿಕ, ಸುರಕ್ಷತೆ, ಪ್ರೀತಿ-ಸೇರ್ಪಡೆ, ಗೌರವ, ಸ್ವ-ಸಾಕ್ಷಾತ್ಕಾರ (ಕೆಳಗಿನಿಂದ ಮೇಲಕ್ಕೆ).", "m": [["Jun 2019 (26 Jun 2019, S1)", 87], ["Dec 2022 cycle (21 Feb 2023, S2)", 81], ["Jun 2024 re-exam (4 Sep 2024)", 88]], "np": 3 }, { "t": "Vertebral column", "tk": "ಬೆನ್ನುಮೂಳೆ ಕಶೇರುಗಳು", "f": "Cervical 7, thoracic 12, lumbar 5, sacral 5 (fused), coccygeal 4 (fused).", "fk": "ಗ್ರೈವ 7, ವಕ್ಷೀಯ 12, ಕಟಿ 5, ತ್ರಿಕ 5 (ಒಂದಾಗಿವೆ), ಅನುತ್ರಿಕ 4.", "m": [["Dec 2019 (6 Dec 2019, S1)", 88], ["Dec 2022 cycle (21 Feb 2023, S2)", 72], ["Jul 2018 (8 Jul 2018)", 76]], "np": 3 }, { "t": "Creation order in Taittiriya Upanishad", "tk": "ತೈತ್ತಿರೀಯ ಉಪನಿಷತ್ತಿನಲ್ಲಿ ಸೃಷ್ಟಿ ಕ್ರಮ", "f": "From Atman came akasha, then vayu, agni, apah (water), prithvi; then plants, food, man (Brahmananda Valli 1).", "fk": "ಆತ್ಮನಿಂದ ಆಕಾಶ, ಆಮೇಲೆ ವಾಯು, ಅಗ್ನಿ, ಜಲ, ಪೃಥ್ವಿ; ಆಮೇಲೆ ಓಷಧಿ, ಅನ್ನ, ಪುರುಷ.", "m": [["Jun 2019 (26 Jun 2019, S1)", 16], ["Dec 2022 cycle (21 Feb 2023, S2)", 56], ["Jun 2019 (26 Jun 2019, S1)", 88], ["Dec 2019 (6 Dec 2019, S1)", 122]], "np": 3 }, { "t": "Kaya sampat (YS 3.46)", "tk": "ಕಾಯ ಸಂಪತ್ (ಯೋ.ಸೂ. 3.46)", "f": "Rupa, lavanya, bala and vajra-samhananatva (adamantine firmness).", "fk": "ರೂಪ, ಲಾವಣ್ಯ, ಬಲ, ವಜ್ರಸಂಹನನತ್ವ.", "m": [["Dec 2023 (8 Dec 2023, S2)", 111], ["Jun 2025 (27 Jun 2025, S2)", 116], ["Dec 2022 cycle (21 Feb 2023, S2)", 47]], "np": 3 }, { "t": "Eight kumbhakas", "tk": "ಎಂಟು ಕುಂಭಕಗಳು", "f": "HP: suryabheda, ujjayi, sitkari, shitali, bhastrika, bhramari, murchha, plavini. GS: sahita, suryabheda, ujjayi, shitali, bhastrika, bhramari, murchha, kevali.", "fk": "ಹ.ಪ್ರ.: ಸೂರ್ಯಭೇದ, ಉಜ್ಜಾಯೀ, ಸೀತ್ಕಾರೀ, ಶೀತಲೀ, ಭಸ್ತ್ರಿಕಾ, ಭ್ರಾಮರೀ, ಮೂರ್ಛಾ, ಪ್ಲಾವಿನೀ. ಘೇ.ಸಂ.: ಸಹಿತ, ಸೂರ್ಯಭೇದ, ಉಜ್ಜಾಯೀ, ಶೀತಲೀ, ಭಸ್ತ್ರಿಕಾ, ಭ್ರಾಮರೀ, ಮೂರ್ಛಾ, ಕೇವಲೀ.", "m": [["Dec 2019 (6 Dec 2019, S1)", 106], ["Jun 2025 (27 Jun 2025, S2)", 112], ["Dec 2023 (8 Dec 2023, S2)", 68]], "np": 3 }, { "t": "Vikalpa = vastushunya (YS 1.9)", "tk": "ವಿಕಲ್ಪ = ವಸ್ತುಶೂನ್ಯ (ಯೋ.ಸೂ. 1.9)", "f": "Vikalpa is knowledge from words with no real object behind it.", "fk": "ವಸ್ತುವಿಲ್ಲದೆ ಶಬ್ದಜ್ಞಾನದಿಂದ ಉಂಟಾಗುವ ವೃತ್ತಿಯೇ ವಿಕಲ್ಪ.", "m": [["Dec 2019 (6 Dec 2019, S1)", 147], ["Jun 2023 (21 Jun 2023)", 23], ["Jun 2024 (18 Jun 2024, cancelled)", 81]], "np": 3 }, { "t": "Ten principal nadis", "tk": "ಹತ್ತು ಮುಖ್ಯ ನಾಡಿಗಳು", "f": "Ida, pingala, sushumna, gandhari, hastijihva, pusha, yashasvini, alambusha, kuhu, shankhini. Kurma is an upaprana, not a nadi.", "fk": "ಇಡಾ, ಪಿಂಗಳಾ, ಸುಷುಮ್ನಾ, ಗಾಂಧಾರೀ, ಹಸ್ತಿಜಿಹ್ವಾ, ಪೂಷಾ, ಯಶಸ್ವಿನೀ, ಅಲಂಬುಷಾ, ಕುಹೂ, ಶಂಖಿನೀ. ಕೂರ್ಮ ಉಪಪ್ರಾಣ, ನಾಡಿಯಲ್ಲ.", "m": [["Jul 2018 (8 Jul 2018)", 4], ["Dec 2022 cycle (21 Feb 2023, S2)", 11], ["Dec 2019 (6 Dec 2019, S1)", 79]], "np": 3 }, { "t": "Mahamudra benefits", "tk": "ಮಹಾಮುದ್ರೆಯ ಲಾಭಗಳು", "f": "Cures consumption, leprosy, constipation, gulma, indigestion (HP 3.17; Yogachudamani).", "fk": "ಕ್ಷಯ, ಕುಷ್ಠ, ಮಲಬದ್ಧತೆ, ಗುಲ್ಮ, ಅಜೀರ್ಣ ನಿವಾರಣೆ (ಹ.ಪ್ರ. 3.17; ಯೋಗಚೂಡಾಮಣಿ).", "m": [["Dec 2018 (22 Dec 2018, S1)", 57], ["Jun 2024 (18 Jun 2024, cancelled)", 65], ["Jun 2024 re-exam (4 Sep 2024)", 110]], "np": 3 }, { "t": "Body mass index", "tk": "ದೇಹ ದ್ರವ್ಯರಾಶಿ ಸೂಚ್ಯಂಕ (BMI)", "f": "BMI = weight (kg) / height² (m). Normal 18.5-24.9; overweight 25-29.9; obese 30 and above.", "fk": "BMI = ತೂಕ (ಕೆಜಿ) / ಎತ್ತರ² (ಮೀ). ಸಾಮಾನ್ಯ 18.5-24.9; ಅಧಿಕ ತೂಕ 25-29.9; ಸ್ಥೂಲಕಾಯ 30+.", "m": [["Dec 2022 cycle (21 Feb 2023, S2)", 29], ["Jun 2023 (21 Jun 2023)", 88], ["Dec 2020 + Jun 2021 (22 Nov 2021, S1)", 29]], "np": 3 }, { "t": "Mental illness and its components", "tk": "ಮಾನಸಿಕ ಅಸ್ವಾಸ್ಥ್ಯ", "f": "Asked as 'which belong to mental illness / poor mental health'.", "fk": "'ಮಾನಸಿಕ ಅಸ್ವಾಸ್ಥ್ಯಕ್ಕೆ ಸೇರುವುದು ಯಾವುದು' ಎಂಬ ರೂಪದಲ್ಲಿ ಕೇಳಲಾಗಿದೆ.", "m": [["Jun 2024 (18 Jun 2024, cancelled)", 68], ["Jun 2024 re-exam (4 Sep 2024)", 61], ["Dec 2019 (6 Dec 2019, S1)", 111]], "np": 3 }, { "t": "Axial and appendicular skeleton", "tk": "ಅಕ್ಷೀಯ ಮತ್ತು ಉಪಾಂಗ ಅಸ್ಥಿಪಂಜರ", "f": "Axial: skull, vertebrae, ribs, sternum, hyoid. Clavicle, scapula, limb bones are appendicular.", "fk": "ಅಕ್ಷೀಯ: ತಲೆಬುರುಡೆ, ಕಶೇರುಗಳು, ಪಕ್ಕೆಲುಬುಗಳು, ಎದೆಮೂಳೆ, ಹಯಾಯ್ಡ್. ಕಾಲರ್ ಮೂಳೆ, ಭುಜಫಲಕ, ಕೈಕಾಲು ಮೂಳೆಗಳು ಉಪಾಂಗ.", "m": [["Dec 2023 (8 Dec 2023, S2)", 103], ["Dec 2020 + Jun 2021 (22 Nov 2021, S1)", 56]], "np": 2 }, { "t": "Aitareya Upanishad", "tk": "ಐತರೇಯ ಉಪನಿಷತ್", "f": "Belongs to the Rigveda.", "fk": "ಋಗ್ವೇದಕ್ಕೆ ಸೇರಿದೆ.", "m": [["Dec 2019 (6 Dec 2019, S1)", 59], ["Dec 2023 (8 Dec 2023, S2)", 55]], "np": 2 }, { "t": "Atman in Kathopanishad", "tk": "ಕಠೋಪನಿಷತ್ತಿನಲ್ಲಿ ಆತ್ಮ", "f": "The Self is not attained by discourse, intellect or much hearing; it is attained by the one whom it chooses (Katha 1.2.23).", "fk": "ಆತ್ಮವು ಪ್ರವಚನ, ಮೇಧೆ, ಬಹು ಶ್ರವಣದಿಂದ ಸಿಗುವುದಿಲ್ಲ (ಕಠ 1.2.23).", "m": [["Dec 2023 (8 Dec 2023, S2)", 90], ["Jun 2025 (27 Jun 2025, S2)", 106]], "np": 2 }, { "t": "Drishya (the seen), YS 2.18", "tk": "ದೃಶ್ಯ, ಯೋ.ಸೂ. 2.18", "f": "Of the nature of prakasha, kriya, sthiti; made of elements and senses; its purpose is bhoga and apavarga.", "fk": "ಪ್ರಕಾಶ, ಕ್ರಿಯಾ, ಸ್ಥಿತಿ ಸ್ವಭಾವ; ಭೂತ-ಇಂದ್ರಿಯಾತ್ಮಕ; ಉದ್ದೇಶ ಭೋಗ ಮತ್ತು ಅಪವರ್ಗ.", "m": [["Dec 2019 (6 Dec 2019, S1)", 68], ["Dec 2023 (8 Dec 2023, S2)", 63]], "np": 2 }, { "t": "Three gates of hell (Gita 16.21)", "tk": "ನರಕದ ಮೂರು ದ್ವಾರಗಳು (ಗೀತೆ 16.21)", "f": "Kama, krodha and lobha.", "fk": "ಕಾಮ, ಕ್ರೋಧ, ಲೋಭ.", "m": [["Jun 2024 (18 Jun 2024, cancelled)", 137], ["Jun 2024 re-exam (4 Sep 2024)", 131]], "np": 2 }, { "t": "Prashna Upanishad questioners", "tk": "ಪ್ರಶ್ನೋಪನಿಷತ್ತಿನ ಪ್ರಶ್ನಕರ್ತರು", "f": "Six seekers ask Pippalada: Kabandhi, Bhargava (Vaidarbhi), Kausalya (Ashvalayana, 3rd question), Sauryayani (Gargya), Satyakama, Sukesha.", "fk": "ಆರು ಜನ ಪಿಪ್ಪಲಾದರನ್ನು ಕೇಳುತ್ತಾರೆ: ಕಬಂಧೀ, ಭಾರ್ಗವ, ಕೌಸಲ್ಯ ಆಶ್ವಲಾಯನ (3ನೇ ಪ್ರಶ್ನೆ), ಸೌರ್ಯಾಯಣೀ, ಸತ್ಯಕಾಮ, ಸುಕೇಶ.", "m": [["Jun 2024 (18 Jun 2024, cancelled)", 105], ["Jun 2025 (27 Jun 2025, S2)", 136]], "np": 2 }, { "t": "Laghu shankhaprakshalana asanas", "tk": "ಲಘು ಶಂಖಪ್ರಕ್ಷಾಲನದ ಆಸನಗಳು", "f": "Tadasana, tiryak tadasana, kati chakrasana, tiryak bhujangasana, udarakarshanasana (Satyananda).", "fk": "ತಾಡಾಸನ, ತಿರ್ಯಕ್ ತಾಡಾಸನ, ಕಟಿಚಕ್ರಾಸನ, ತಿರ್ಯಕ್ ಭುಜಂಗಾಸನ, ಉದರಾಕರ್ಷಣಾಸನ (ಸತ್ಯಾನಂದ).", "m": [["Dec 2018 (22 Dec 2018, S1)", 76], ["Dec 2019 (6 Dec 2019, S1)", 100]], "np": 2 }, { "t": "Dharmamegha samadhi (YS 4.29-30)", "tk": "ಧರ್ಮಮೇಘ ಸಮಾಧಿ (ಯೋ.ಸೂ. 4.29-30)", "f": "From it comes cessation of kleshas and karma.", "fk": "ಅದರಿಂದ ಕ್ಲೇಶ ಮತ್ತು ಕರ್ಮಗಳ ನಿವೃತ್ತಿ.", "m": [["Dec 2018 (22 Dec 2018, S1)", 7], ["Jun 2025 (27 Jun 2025, S2)", 93]], "np": 2 }, { "t": "Gheranda asanas absent from Hatha Pradipika", "tk": "ಹಠಪ್ರದೀಪಿಕೆಯಲ್ಲಿಲ್ಲದ ಘೇರಂಡ ಆಸನಗಳು", "f": "HP has 15 asanas; GS has 32. Compare lists: e.g. Garuda, Vrishabha, Shalabha, Makara, Ushtra, Bhujanga are GS only.", "fk": "ಹ.ಪ್ರ.ದಲ್ಲಿ 15, ಘೇ.ಸಂ.ದಲ್ಲಿ 32 ಆಸನಗಳು. ಗರುಡ, ವೃಷಭ, ಶಲಭ, ಮಕರ, ಉಷ್ಟ್ರ, ಭುಜಂಗ ಘೇ.ಸಂ.ದಲ್ಲಿ ಮಾತ್ರ.", "m": [["Dec 2022 cycle (21 Feb 2023, S2)", 65], ["Jun 2025 (27 Jun 2025, S2)", 79]], "np": 2 }, { "t": "First signs of progress (Shvetashvatara 2.13)", "tk": "ಯೋಗ ಪ್ರಗತಿಯ ಮೊದಲ ಲಕ್ಷಣಗಳು (ಶ್ವೇತಾಶ್ವತರ 2.13)", "f": "Lightness, health, freedom from craving, clear complexion, sweet voice, pleasant odour, little excretion.", "fk": "ಲಘುತ್ವ, ಆರೋಗ್ಯ, ಆಸೆಯಿಲ್ಲದಿರುವಿಕೆ, ಕಾಂತಿ, ಸ್ವರ ಮಾಧುರ್ಯ, ಸುಗಂಧ, ಅಲ್ಪ ಮಲಮೂತ್ರ.", "m": [["Dec 2019 (6 Dec 2019, S1)", 129], ["Dec 2022 cycle (21 Feb 2023, S2)", 44]], "np": 2 }, { "t": "Shitali: inhaling through the rolled tongue", "tk": "ಶೀತಲೀ: ಮಡಿಸಿದ ನಾಲಿಗೆಯ ಮೂಲಕ ಉಸಿರು", "f": "Shitali uses the rolled tongue; sitkari draws air through the teeth with a hissing sound.", "fk": "ಶೀತಲಿಯಲ್ಲಿ ನಾಲಿಗೆ ಮಡಿಸಿ ಉಸಿರೆಳೆಯುವುದು; ಸೀತ್ಕಾರಿಯಲ್ಲಿ ಹಲ್ಲುಗಳ ಮೂಲಕ 'ಸೀ' ಶಬ್ದ.", "m": [["Jun 2020 cycle (5 Nov 2020, S2)", 141], ["Jun 2023 (21 Jun 2023)", 48]], "np": 2 }, { "t": "Marma sthanas in Vasishtha Samhita", "tk": "ವಸಿಷ್ಠ ಸಂಹಿತೆಯಲ್ಲಿ ಮರ್ಮಸ್ಥಾನಗಳು", "f": "Eighteen marma points.", "fk": "ಹದಿನೆಂಟು ಮರ್ಮಸ್ಥಾನಗಳು.", "m": [["Dec 2022 cycle (21 Feb 2023, S2)", 17], ["Dec 2023 (8 Dec 2023, S2)", 67]], "np": 2 }, { "t": "Vastra dhauti cloth", "tk": "ವಸ್ತ್ರ ಧೌತಿ ಬಟ್ಟೆ", "f": "HP 2.24: four angulas wide, fifteen hastas long. (Hatha Ratnavali gives a different length.)", "fk": "ಹ.ಪ್ರ. 2.24: ನಾಲ್ಕು ಅಂಗುಲ ಅಗಲ, ಹದಿನೈದು ಹಸ್ತ ಉದ್ದ.", "m": [["Dec 2018 (22 Dec 2018, S1)", 17], ["Jun 2020 cycle (5 Nov 2020, S2)", 103]], "np": 2 }, { "t": "Udgitha as prana (Chhandogya)", "tk": "ಉದ್ಗೀಥ ಪ್ರಾಣ (ಛಾಂದೋಗ್ಯ)", "f": "Chhandogya 1.2: the chief prana is to be worshipped as the udgitha.", "fk": "ಛಾಂದೋಗ್ಯ 1.2: ಮುಖ್ಯ ಪ್ರಾಣವನ್ನು ಉದ್ಗೀಥವಾಗಿ ಉಪಾಸಿಸಬೇಕು.", "m": [["Dec 2023 (8 Dec 2023, S2)", 56], ["Dec 2024 cycle (7 Jan 2025, S2)", 55]], "np": 2 }, { "t": "States in Mandukya Upanishad", "tk": "ಮಾಂಡೂಕ್ಯ ಉಪನಿಷತ್ತಿನ ಅವಸ್ಥೆಗಳು", "f": "Vaishvanara (waking, A), Taijasa (dream, U), Prajna (deep sleep, M), Turiya (amatra).", "fk": "ವೈಶ್ವಾನರ (ಜಾಗ್ರತ್, ಅ), ತೈಜಸ (ಸ್ವಪ್ನ, ಉ), ಪ್ರಾಜ್ಞ (ಸುಷುಪ್ತಿ, ಮ), ತುರೀಯ (ಅಮಾತ್ರ).", "m": [["Jun 2020 cycle (5 Nov 2020, S2)", 56], ["Dec 2020 + Jun 2021 (22 Nov 2021, S1)", 84]], "np": 2 }, { "t": "Parts of the nephron", "tk": "ನೆಫ್ರಾನಿನ ಭಾಗಗಳು", "f": "Bowman's capsule (with glomerulus), proximal convoluted tubule, loop of Henle, distal convoluted tubule, collecting duct.", "fk": "ಬೌಮನ್ ಕೋಶ (ಗ್ಲೋಮೆರುಲಸ್), ಸಮೀಪ ಸುರುಳಿ ನಾಳ, ಹೆನ್ಲೆ ಕುಣಿಕೆ, ದೂರ ಸುರುಳಿ ನಾಳ, ಸಂಗ್ರಹ ನಾಳ.", "m": [["Dec 2019 (6 Dec 2019, S1)", 131], ["Jun 2024 (18 Jun 2024, cancelled)", 122]], "np": 2 }, { "t": "Stages of sleep", "tk": "ನಿದ್ರೆಯ ಹಂತಗಳು", "f": "Current classification: NREM has three stages (N1-N3); older texts give four.", "fk": "ಈಗಿನ ವರ್ಗೀಕರಣದಲ್ಲಿ NREM ಮೂರು ಹಂತ (N1-N3); ಹಳೆಯ ಪುಸ್ತಕಗಳಲ್ಲಿ ನಾಲ್ಕು.", "m": [["Jul 2018 (8 Jul 2018)", 22], ["Jun 2025 (27 Jun 2025, S2)", 132]], "np": 2 }, { "t": "Evolution in Samkhya", "tk": "ಸಾಂಖ್ಯದಲ್ಲಿ ಸೃಷ್ಟಿ ಕ್ರಮ", "f": "Prakriti, mahat (buddhi), ahankara, then manas, ten indriyas and five tanmatras, then five mahabhutas.", "fk": "ಪ್ರಕೃತಿ, ಮಹತ್ (ಬುದ್ಧಿ), ಅಹಂಕಾರ, ನಂತರ ಮನಸ್ಸು, ಹತ್ತು ಇಂದ್ರಿಯಗಳು, ಪಂಚ ತನ್ಮಾತ್ರಗಳು, ನಂತರ ಪಂಚ ಮಹಾಭೂತಗಳು.", "m": [["Jun 2023 (21 Jun 2023)", 61], ["Dec 2023 (8 Dec 2023, S2)", 127]], "np": 2 }, { "t": "Impediments in Yoga Kundali Upanishad", "tk": "ಯೋಗ ಕುಂಡಲಿ ಉಪನಿಷತ್ತಿನ ವಿಘ್ನಗಳು", "f": "Its list of obstacles to sadhana is asked as both sequence and matching.", "fk": "ಸಾಧನೆಯ ವಿಘ್ನಗಳ ಪಟ್ಟಿಯನ್ನು ಕ್ರಮ ಮತ್ತು ಹೊಂದಾಣಿಕೆ ಎರಡೂ ರೀತಿಯಲ್ಲಿ ಕೇಳಲಾಗಿದೆ.", "m": [["Dec 2022 cycle (21 Feb 2023, S2)", 79], ["Jun 2023 (21 Jun 2023)", 65]], "np": 2 }, { "t": "B vitamins and deficiency", "tk": "ಬಿ ಜೀವಸತ್ವಗಳು ಮತ್ತು ಕೊರತೆ ರೋಗಗಳು", "f": "B1 beriberi, B2 angular stomatitis, B3 pellagra, B12 megaloblastic anaemia.", "fk": "B1 ಬೆರಿಬೆರಿ, B2 ಕೋನೀಯ ಸ್ಟೊಮಟೈಟಿಸ್, B3 ಪೆಲ್ಲಾಗ್ರಾ, B12 ಮೆಗಾಲೊಬ್ಲಾಸ್ಟಿಕ್ ರಕ್ತಹೀನತೆ.", "m": [["Jul 2018 (8 Jul 2018)", 85], ["Jun 2020 cycle (5 Nov 2020, S2)", 85]], "np": 2 }, { "t": "Sukshma vyayama (Dhirendra Brahmachari)", "tk": "ಸೂಕ್ಷ್ಮ ವ್ಯಾಯಾಮ (ಧೀರೇಂದ್ರ ಬ್ರಹ್ಮಚಾರಿ)", "f": "Gaze up with neck lifted: buddhi-dhriti shakti vikasaka; chin to notch: medha shakti vikasaka.", "fk": "ಕುತ್ತಿಗೆ ಎತ್ತಿ ಮೇಲೆ ನೋಟ: ಬುದ್ಧಿ-ಧೃತಿ ಶಕ್ತಿ ವಿಕಾಸಕ; ಗಲ್ಲವನ್ನು ಕಂಠಕೂಪಕ್ಕೆ: ಮೇಧಾ ಶಕ್ತಿ ವಿಕಾಸಕ.", "m": [["Dec 2022 cycle (21 Feb 2023, S2)", 38], ["Jun 2023 (21 Jun 2023)", 76]], "np": 2 }, { "t": "Knowledge of past births (YS 3.18)", "tk": "ಪೂರ್ವಜನ್ಮ ಜ್ಞಾನ (ಯೋ.ಸೂ. 3.18)", "f": "Samyama on samskaras, by direct perception of them.", "fk": "ಸಂಸ್ಕಾರಗಳ ಮೇಲೆ ಸಂಯಮದಿಂದ ಅವುಗಳ ಸಾಕ್ಷಾತ್ಕಾರ.", "m": [["Jul 2018 (8 Jul 2018)", 13], ["Jun 2024 re-exam (4 Sep 2024)", 93]], "np": 2 }, { "t": "Mastery of udana (YS 3.39)", "tk": "ಉದಾನ ಜಯ (ಯೋ.ಸೂ. 3.39)", "f": "No contact with water, mud, thorns; utkranti (rising) at death.", "fk": "ನೀರು, ಕೆಸರು, ಮುಳ್ಳುಗಳ ಸಂಗವಿಲ್ಲ; ಉತ್ಕ್ರಾಂತಿ.", "m": [["Dec 2018 (22 Dec 2018, S1)", 9], ["Jun 2019 (26 Jun 2019, S1)", 60]], "np": 2 }, { "t": "Yogi's diet order (HP 1.62)", "tk": "ಯೋಗಿಯ ಆಹಾರ ಕ್ರಮ (ಹ.ಪ್ರ. 1.62)", "f": "Wheat, rice, barley, shashtika rice, then milk, ghee, sugar, butter, honey, dry ginger, patola, five greens, mudga, pure water.", "fk": "ಗೋಧಿ, ಅಕ್ಕಿ, ಜವೆಗೋಧಿ, ಷಷ್ಟಿಕ ಅಕ್ಕಿ, ನಂತರ ಹಾಲು, ತುಪ್ಪ, ಸಕ್ಕರೆ, ಬೆಣ್ಣೆ, ಜೇನು, ಶುಂಠಿ, ಪಟೋಲ, ಐದು ಸೊಪ್ಪು, ಹೆಸರು, ಶುದ್ಧ ನೀರು.", "m": [["Dec 2021 + Jun 2022 (9 Jul 2022)", 127], ["Jun 2023 (21 Jun 2023)", 33]], "np": 2 }, { "t": "Bandhas and body parts", "tk": "ಬಂಧಗಳು ಮತ್ತು ದೇಹಭಾಗಗಳು", "f": "Jalandhara: throat; uddiyana: abdomen; mula: perineum/anus; jihva: tongue and palate.", "fk": "ಜಾಲಂಧರ: ಕಂಠ; ಉಡ್ಡೀಯಾನ: ಹೊಟ್ಟೆ; ಮೂಲ: ಗುದ/ಮೂಲಾಧಾರ; ಜಿಹ್ವಾ: ನಾಲಿಗೆ ಮತ್ತು ತಾಲು.", "m": [["Jun 2023 (21 Jun 2023)", 2], ["Dec 2020 + Jun 2021 (22 Nov 2021, S1)", 75]], "np": 2 }, { "t": "Ujjayi benefits (HP 2.51-53)", "tk": "ಉಜ್ಜಾಯಿಯ ಲಾಭಗಳು (ಹ.ಪ್ರ. 2.51-53)", "f": "Removes phlegm in the throat, increases digestive fire, cures nadi, jalodara and dhatu disorders.", "fk": "ಕಂಠದ ಕಫ ನಿವಾರಣೆ, ಜಠರಾಗ್ನಿ ವೃದ್ಧಿ, ನಾಡಿ, ಜಲೋದರ, ಧಾತು ರೋಗ ನಿವಾರಣೆ.", "m": [["Dec 2023 (8 Dec 2023, S2)", 101], ["Jun 2024 re-exam (4 Sep 2024)", 96]], "np": 2 }, { "t": "Dendrites", "tk": "ಡೆಂಡ್ರೈಟ್‌ಗಳು", "f": "Short processes that carry impulses towards the cell body.", "fk": "ಆವೇಗಗಳನ್ನು ಕೋಶಕಾಯದ ಕಡೆಗೆ ಒಯ್ಯುವ ಸಣ್ಣ ಶಾಖೆಗಳು.", "m": [["Dec 2018 (22 Dec 2018, S1)", 24], ["Jun 2024 re-exam (4 Sep 2024)", 104]], "np": 2 }];
+</script>
+<script>
+{
+  let setup2 = function() {
+    Q.forEach((x) => {
+      if (x.t === "p") {
+        x.key = x.s + "#" + x.n;
+        BY[x.key] = x;
+      }
+    });
+    Q.sort((a, b) => (a.t === b.t ? 0 : a.t === "p" ? -1 : 1) || si(a.s) - si(b.s) || (a.n || 0) - (b.n || 0));
+    Q.forEach((x, i) => x.id = i);
+    st.order = Q.map((x) => x.id);
+    const ss = [...new Set(Q.filter((x) => x.s).map((x) => x.s))];
+    ss.sort((a, b) => si(a) - si(b));
+    SS = ss;
+    $("fS").textContent = ss.length;
+    $("fP").textContent = Q.filter((x) => x.t === "p").length;
+    $("fR").textContent = Q.filter((x) => x.t === "r").length;
+    $("fG").textContent = GR.length;
+    GR.forEach((g) => {
+      g.qs = g.m.map(([s, n]) => BY[s + "#" + n]).filter(Boolean);
+      g.u = g.qs.length ? g.qs[0].u : 0;
+    });
+    labels2();
+  }, loadKN2 = function() {
+    if (KNP) return;
+    fetch("pyq_kn.json").then((r) => r.json()).then((d) => {
+      KNP = d.q;
+      KNC = d.papers.length;
+      labels2();
+      render2();
+    }).catch(() => {
+    });
+  }, labels2 = function() {
+    document.documentElement.lang = L === "kn" ? "kn" : "en";
+    document.querySelectorAll("[data-i]").forEach((e) => {
+      const v = t(e.dataset.i);
+      if (typeof v === "string") e.textContent = v;
+    });
+    document.querySelectorAll(".lang button").forEach((b) => b.setAttribute("aria-pressed", b.dataset.lang === L));
+    $("q").placeholder = t("ph");
+    const cur = st.s;
+    $("sess").innerHTML = `<option value="">${esc(t("allS"))}</option>` + SS.map((s) => `<option${s === cur ? " selected" : ""}>${esc(s)}</option>`).join("");
+    $("units").innerHTML = `<button data-u="0" aria-pressed="${st.u === 0}">${esc(t("allU"))}</button>` + t("UN").slice(1).map((n, i) => `<button data-u="${i + 1}" aria-pressed="${st.u === i + 1}">${i + 1}. ${esc(n)}</button>`).join("");
+    const vn = $("vnote");
+    vn.hidden = L !== "kn";
+    vn.textContent = t("knNote") + (KNP || !navigator.onLine ? "" : " Loading past papers…");
+  }, score2 = function() {
+    const v = Object.values(res), c = v.filter((x) => x === 1).length, n = v.length;
+    $("dScore").textContent = n ? Math.round(c * 100 / n) + "%" : "0";
+    $("dSub").textContent = n ? t("sc")(c, n) : t("sc0");
+    const k = Math.round(c / Q.length * N);
+    beads.forEach((b, i) => b.setAttribute("fill", i < k ? "#fff" : i < Math.round(n / Q.length * N) ? "#a3162b" : "rgba(255,255,255,.35)"));
+    const mastEl = $("mast");
+    if (mastEl) {
+      const byU = {};
+      Q.forEach((x) => {
+        if (res[x.key] !== void 0 && x.u) {
+          byU[x.u] = byU[x.u] || [0, 0];
+          byU[x.u][1]++;
+          if (res[x.key] === 1) byU[x.u][0]++;
+        }
+      });
+      const keys = Object.keys(byU).sort((a, b) => +a - +b);
+      if (keys.length) {
+        mastEl.hidden = false;
+        mastEl.innerHTML = keys.map((u) => {
+          const [ok2, tot2] = byU[u], pct = Math.round(ok2 * 100 / tot2);
+          return `<span class="${pct >= 70 ? "good" : pct < 50 ? "weak" : ""}">U${u}: ${ok2}/${tot2} (${pct}%)</span>`;
+        }).join("");
+      } else mastEl.hidden = true;
+    }
+  }, vis2 = function() {
+    const q = st.q.toLowerCase();
+    return st.order.map((i) => Q[i]).filter((x) => {
+      if (!(st.t === "all" || x.t === st.t)) return false;
+      if (st.u && x.u !== st.u) return false;
+      if (st.s && x.s !== st.s) return false;
+      if (st.st === "todo" && res[x.key] !== void 0) return false;
+      if (st.st === "wrong" && res[x.key] !== 0) return false;
+      if (st.st === "saved" && !flags[x.key]) return false;
+      return !q || hay(x).includes(q);
+    });
+  }, gvis2 = function() {
+    const q = st.q.toLowerCase();
+    return GR.filter((g) => (!st.u || g.u === st.u) && (!st.s || g.qs.some((x) => x.s === st.s)) && (!q || (g.t + " " + g.tk + " " + g.f + " " + g.fk + " " + g.qs.map(hay).join(" ")).toLowerCase().includes(q)));
+  }, body2 = function(x0) {
+    const y = V(x0), x = y;
+    let b = "";
+    if (x.p) b += `<details class="ps"><summary>${esc(t("pass"))}</summary>${md(x.p)}</details>`;
+    b += `<p class="q">${esc(y.q)}</p>`;
+    if (x.ar) b += `<div class="ar"><p><b>A:</b> ${esc(x.ar[0])}</p><p><b>R:</b> ${esc(x.ar[1])}</p></div>`;
+    if (x.it) b += `<ol class="it" type="${x.st === "roman" ? "i" : x.st === "numbers" ? "1" : "A"}">${x.it.map((s) => `<li>${esc(s)}</li>`).join("")}</ol>`;
+    if (x.l) b += `<div class="lt">${[0, 1, 2, 3, 4].filter((i) => x.l[0][i] !== void 0 || x.l[1][i] !== void 0).map((i) => `<div>${x.l[0][i] !== void 0 ? LT[i] + ". " + esc(x.l[0][i]) : ""}</div><div>${x.l[1][i] !== void 0 ? RM[i].toUpperCase() + ". " + esc(x.l[1][i]) : ""}</div>`).join("")}</div>`;
+    if (x.pr) b += `<p class="note">${esc(x.pr)}</p>`;
+    return b;
+  }, ansHTML2 = function(x) {
+    const y = V(x);
+    return `${y.e.startsWith("**") ? "" : x.a >= 0 ? `<b>${esc(t("ans"))}: (${x.a + 1}) ${esc(y.o[x.a])}.</b> ` : ""}${md(y.e)}`;
+  }, card2 = function(x) {
+    const y = V(x), done = res[x.key] !== void 0, show = st.ans || st.quiz && done;
+    const tag = x.t === "p" ? `<span class="pyq">PYQ · ${esc(x.s)} · Q${x.n}</span>` : `<span class="pred">${esc(t("predT"))}</span>`;
+    const fl = (x.t === "p" && x.k ? `<span class="k${x.k}">${esc(t("K")[x.k])}</span>` : "") + (x.v ? `<span class="fl">${esc(t("chk"))}</span>` : "");
+    let o = "";
+    if (y.o.length) {
+      o = '<div class="opts">' + y.o.map((s, j) => {
+        let c = "";
+        if (show) {
+          if (j === x.a) c = "ok";
+          else if (x.pick === j) c = "no";
+        }
+        return `<button class="${c}" data-q="${x.id}" data-o="${j}" ${st.quiz && !done ? "" : 'tabindex="-1"'}><i>${j + 1}</i><span>${esc(s)}</span></button>`;
+      }).join("") + "</div>";
+    }
+    let a = "";
+    if (show) {
+      a = `<div class="ans">${ansHTML2(x)}</div>`;
+    } else if (st.quiz && x.a < 0) {
+      a = x.rev ? `<div class="ans">${md(y.e)}</div><div class="self"><button data-m="${x.id}" data-v="1">${esc(t("got"))}</button><button data-m="${x.id}" data-v="0">${esc(t("miss"))}</button></div>` : `<div class="self"><button data-rev="${x.id}">${esc(t("rev"))}</button></div>`;
+    }
+    const isBm = !!flags[x.key];
+    return `<article class="card"><button class="spk" data-say="${x.id}" aria-label="${esc(t("spk"))}" title="${esc(t("spk"))}">${SPK}</button><button class="bmbtn" data-bm="${esc(x.key)}" aria-pressed="${isBm}" title="Save question for revision">${isBm ? "★" : "☆"}</button><div class="meta">${tag}<span>${esc(t("unit"))} ${x.u}: ${esc(t("UN")[x.u])}</span>${fl}</div>${body2(x)}${o}${a}</article>`;
+  }, gcard2 = function(g, gi) {
+    const tt = g.t, f = L === "kn" ? g.fk : g.f;
+    const np = new Set(g.qs.map((x) => x.s)).size;
+    return `<article class="card grp"><button class="spk" data-gsay="${gi}" aria-label="${esc(t("spk"))}" title="${esc(t("spk"))}">${SPK}</button><div class="meta"><span class="pyq">${esc(t("asked")(np))}</span>${g.u ? `<span>${esc(t("unit"))} ${g.u}: ${esc(t("UN")[g.u])}</span>` : ""}</div><h3>${esc(tt)}</h3><div class="fact"><b>${esc(t("keyf"))}:</b> ${esc(f)}</div>${g.qs.map((x) => `<div class="gq"><p class="gsrc">${esc(x.s)} · Q${x.n} · ${esc(t("K")[x.k] || "")}</p>${body2(x)}<div class="ga">${x.a >= 0 ? `${esc(t("ans"))}: (${x.a + 1}) ${esc(V(x).o[x.a])}` : md(V(x).e)}</div></div>`).join("")}</article>`;
+  }, render2 = function() {
+    if (st.t === "g") {
+      const v2 = gvis2();
+      $("list").innerHTML = v2.length ? v2.map((g) => gcard2(g, GR.indexOf(g))).join("") : `<p class="empty">${esc(t("none"))}</p>`;
+      $("cnt").textContent = t("gshown")(v2.length);
+      score2();
+      return;
+    }
+    const v = vis2();
+    $("list").innerHTML = v.length ? v.slice(0, PAGE).map(card2).join("") + (v.length > PAGE ? `<button class="more" id="more">${esc(t("more")(Math.min(40, v.length - PAGE), v.length - PAGE))}</button>` : "") : `<p class="empty">${esc(t("none"))}</p>`;
+    $("cnt").textContent = t("shown")(v.length);
+    score2();
+  }, say2 = function(text, btn) {
+    if (!("speechSynthesis" in window)) {
+      $("vnote").hidden = false;
+      $("vnote").textContent = "Read-aloud is not supported in this browser.";
+      return;
+    }
+    const was = speakingBtn === btn;
+    speechSynthesis.cancel();
+    if (speakingBtn) speakingBtn.setAttribute("aria-pressed", "false");
+    speakingBtn = null;
+    if (was) return;
+    const lg = langOf(text);
+    const u = window.stredUtter(text, lg, lg === "en-IN" ? 0.91 : 0.86);
+    if (!u.voice && lg === "kn-IN" && VO.length) {
+      $("vnote").hidden = false;
+      $("vnote").textContent = t("novoice");
+    }
+    u.onend = u.onerror = () => {
+      btn.setAttribute("aria-pressed", "false");
+      if (speakingBtn === btn) speakingBtn = null;
+    };
+    btn.setAttribute("aria-pressed", "true");
+    speakingBtn = btn;
+    speechSynthesis.speak(u);
+  }, qtext2 = function(x0, withAns) {
+    const y = V(x0), x = y;
+    let s = y.q + ". ";
+    if (x.ar) s += "A: " + x.ar[0] + ". R: " + x.ar[1] + ". ";
+    if (x.it) s += x.it.map((v, i) => LT[i] + ", " + v).join(". ") + ". ";
+    if (x.l) s += x.l[0].map((v, i) => LT[i] + ", " + v).join(". ") + ". " + x.l[1].map((v, i) => RM[i] + ", " + v).join(". ") + ". ";
+    s += y.o.map((v, i) => `${i + 1}. ${v}`).join(". ") + ".";
+    if (withAns && x.a >= 0) s += " " + t("ans") + ": " + (x.a + 1) + ". " + y.o[x.a] + ".";
+    return s;
+  };
+  var setup = setup2, loadKN = loadKN2, labels = labels2, score = score2, vis = vis2, gvis = gvis2, body = body2, ansHTML = ansHTML2, card = card2, gcard = gcard2, render = render2, say = say2, qtext = qtext2;
+  const T = {
+    en: {
+      h1: "UGC NET Yoga: previous-year and predicted questions",
+      p1: "Paper 2, subject code 100. Real questions from 14 papers, July 2018 to June 2025, a list of topics asked again and again, and predicted questions for all ten units. Every question has an answer and a short reason.",
+      p2: "Each previous-year answer shows where it comes from: NTA key, cross-checked, or worked out from the texts when no key was available. Several papers are in Hindi, as printed.",
+      fS: "papers",
+      fP: "previous-year",
+      fG: "repeated topics",
+      fR: "predicted",
+      all: "All",
+      pyq: "Previous year",
+      rep: "Repeated",
+      pred: "Predicted",
+      show: "Show answers",
+      quiz: "Quiz mode",
+      shuf: "Shuffle",
+      reset: "Reset score",
+      allS: "All sessions",
+      allU: "All units",
+      ph: "Search a word, e.g. Nadabindu",
+      unit: "Unit",
+      pass: "Read the passage",
+      ans: "Answer",
+      rev: "Reveal answer",
+      got: "I got it",
+      miss: "I missed it",
+      shown: (n) => `${n} question${n === 1 ? "" : "s"} shown`,
+      gshown: (n) => `${n} repeated topic${n === 1 ? "" : "s"} shown`,
+      more: (a, b) => `Show ${a} more (${b} left)`,
+      none: "Nothing matches. Clear the search or pick another unit.",
+      sc0: "quiz score: start quiz mode",
+      sc: (c, t2) => `${c} right of ${t2} tried`,
+      K: { k: "NTA key", c: "cross-checked", u: "worked out" },
+      predT: "Predicted",
+      chk: "check key",
+      asked: (n) => `Asked in ${n} papers`,
+      keyf: "Remember",
+      load: "Loading previous-year papers…",
+      lerr: "Could not load the 2018–2025 papers. Showing the rest.",
+      knNote: "",
+      spk: "Read aloud",
+      novoice: "",
+      UN: ["", "Fundamentals", "Upanishads, Gita, Yoga Vasishtha", "Yoga Upanishads", "Patanjala Yoga Sutra", "Hatha texts", "Allied sciences", "Yoga and health", "Therapeutic yoga", "Applications", "Practical"]
+    },
+    kn: {
+      h1: "ಯುಜಿಸಿ ನೆಟ್ ಯೋಗ: ಹಿಂದಿನ ವರ್ಷಗಳ ಮತ್ತು ಸಂಭಾವ್ಯ ಪ್ರಶ್ನೆಗಳು",
+      p1: "ಪತ್ರಿಕೆ 2, ವಿಷಯ ಸಂಕೇತ 100. ಜುಲೈ 2018ರಿಂದ ಜೂನ್ 2025ರವರೆಗಿನ 14 ಪ್ರಶ್ನೆಪತ್ರಿಕೆಗಳ ನೈಜ ಪ್ರಶ್ನೆಗಳು, ಮತ್ತೆ ಮತ್ತೆ ಕೇಳಲಾದ ವಿಷಯಗಳ ಪಟ್ಟಿ, ಮತ್ತು ಹತ್ತೂ ಘಟಕಗಳ ಸಂಭಾವ್ಯ ಪ್ರಶ್ನೆಗಳು. ಪ್ರತಿ ಪ್ರಶ್ನೆಗೆ ಉತ್ತರ ಮತ್ತು ಚಿಕ್ಕ ವಿವರಣೆ ಇದೆ.",
+      p2: "ಹಿಂದಿನ ವರ್ಷಗಳ ಉತ್ತರದ ಮೂಲ ತೋರಿಸಲಾಗಿದೆ: NTA ಕೀ, ಪರಿಶೀಲಿತ, ಅಥವಾ ಕೀ ಸಿಗದಿದ್ದಾಗ ಗ್ರಂಥಗಳಿಂದ ಕಂಡುಹಿಡಿದದ್ದು. ಕೆಲವು ಪತ್ರಿಕೆಗಳು ಮುದ್ರಿತ ಹಿಂದಿ ರೂಪದಲ್ಲಿವೆ.",
+      fS: "ಪತ್ರಿಕೆಗಳು",
+      fP: "ಹಿಂದಿನ ಪ್ರಶ್ನೆಗಳು",
+      fG: "ಪುನರಾವರ್ತಿತ ವಿಷಯಗಳು",
+      fR: "ಸಂಭಾವ್ಯ",
+      all: "ಎಲ್ಲಾ",
+      pyq: "ಹಿಂದಿನ ವರ್ಷ",
+      rep: "ಪುನರಾವರ್ತಿತ",
+      pred: "ಸಂಭಾವ್ಯ",
+      show: "ಉತ್ತರ ತೋರಿಸಿ",
+      quiz: "ರಸಪ್ರಶ್ನೆ ಮೋಡ್",
+      shuf: "ಕಲಸಿ",
+      reset: "ಅಂಕ ಮರುಹೊಂದಿಸಿ",
+      allS: "ಎಲ್ಲಾ ಪರೀಕ್ಷೆಗಳು",
+      allU: "ಎಲ್ಲಾ ಘಟಕಗಳು",
+      ph: "ಪದ ಹುಡುಕಿ, ಉದಾ. Nadabindu",
+      unit: "ಘಟಕ",
+      pass: "ಗದ್ಯಭಾಗ ಓದಿ",
+      ans: "ಉತ್ತರ",
+      rev: "ಉತ್ತರ ತೋರಿಸಿ",
+      got: "ಸರಿ ಆಯಿತು",
+      miss: "ತಪ್ಪಾಯಿತು",
+      shown: (n) => `${n} ಪ್ರಶ್ನೆಗಳು`,
+      gshown: (n) => `${n} ಪುನರಾವರ್ತಿತ ವಿಷಯಗಳು`,
+      more: (a, b) => `ಇನ್ನೂ ${a} ತೋರಿಸಿ (${b} ಉಳಿದಿವೆ)`,
+      none: "ಯಾವುದೂ ಹೊಂದುತ್ತಿಲ್ಲ. ಹುಡುಕಾಟ ತೆರವುಗೊಳಿಸಿ ಅಥವಾ ಬೇರೆ ಘಟಕ ಆರಿಸಿ.",
+      sc0: "ಅಂಕ: ರಸಪ್ರಶ್ನೆ ಮೋಡ್ ಆರಂಭಿಸಿ",
+      sc: (c, t2) => `${t2} ರಲ್ಲಿ ${c} ಸರಿ`,
+      K: { k: "NTA ಕೀ", c: "ಪರಿಶೀಲಿತ", u: "ಗ್ರಂಥಾಧಾರಿತ" },
+      predT: "ಸಂಭಾವ್ಯ",
+      chk: "ಕೀ ಪರಿಶೀಲಿಸಿ",
+      asked: (n) => `${n} ಪತ್ರಿಕೆಗಳಲ್ಲಿ ಕೇಳಲಾಗಿದೆ`,
+      keyf: "ನೆನಪಿಡಿ",
+      load: "ಹಿಂದಿನ ಪತ್ರಿಕೆಗಳು ಲೋಡ್ ಆಗುತ್ತಿವೆ…",
+      lerr: "2018–2025ರ ಪತ್ರಿಕೆಗಳು ಲೋಡ್ ಆಗಲಿಲ್ಲ.",
+      knNote: "ಕನ್ನಡದಲ್ಲಿ: ಪುಟದ ನಿಯಂತ್ರಣಗಳು, ಎಲ್ಲಾ ಸಂಭಾವ್ಯ ಪ್ರಶ್ನೆಗಳು, ಮತ್ತು ಪುನರಾವರ್ತಿತ ವಿಷಯಗಳ ಸಾರಾಂಶ. ಹಿಂದಿನ ವರ್ಷಗಳ ಪ್ರಶ್ನೆಗಳು ಮೂಲ ಭಾಷೆಯಲ್ಲೇ (ಇಂಗ್ಲಿಷ್/ಹಿಂದಿ) ಇವೆ.",
+      spk: "ಓದಿ ಹೇಳು",
+      novoice: "ಈ ಸಾಧನದಲ್ಲಿ ಕನ್ನಡ ಧ್ವನಿ ಇಲ್ಲ. ಫೋನ್ ಸೆಟ್ಟಿಂಗ್ಸ್ > ಭಾಷೆ > ಪಠ್ಯದಿಂದ ಧ್ವನಿ (Text-to-speech) ಯಲ್ಲಿ ಕನ್ನಡ ಸೇರಿಸಿ.",
+      UN: ["", "ಮೂಲಭೂತಗಳು", "ಉಪನಿಷತ್, ಗೀತೆ, ಯೋಗ ವಾಸಿಷ್ಠ", "ಯೋಗ ಉಪನಿಷತ್ತುಗಳು", "ಪಾತಂಜಲ ಯೋಗಸೂತ್ರ", "ಹಠ ಗ್ರಂಥಗಳು", "ಸಂಬಂಧಿತ ವಿಜ್ಞಾನ", "ಯೋಗ ಮತ್ತು ಆರೋಗ್ಯ", "ಚಿಕಿತ್ಸಾ ಯೋಗ", "ಅನ್ವಯಗಳು", "ಪ್ರಾಯೋಗಿಕ"]
+    }
+  };
+  T.en.knNote = "Kannada mode: all questions, options, answers, explanations and topic summaries are in Kannada; headings and labels stay in English.";
+  T.en.novoice = "This device has no Kannada voice. Add Kannada under Settings > Language > Text-to-speech.";
+  const ORD = ["Jul 2018", "Dec 2018", "Jun 2019", "Dec 2019", "Jun 2020", "Dec 2020", "Dec 2021", "Dec 2022", "Jun 2023", "Dec 2023", "Jun 2024 (", "Jun 2024 re", "Dec 2024", "Jun 2025"];
+  const si = (s) => {
+    const i = ORD.findIndex((p) => s && s.startsWith(p));
+    return i < 0 ? 99 : i;
+  };
+  let PAGE = 40;
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+  let L = "en";
+  try {
+    L = localStorage.getItem("ynetlang") === "kn" ? "kn" : "en";
+  } catch (e) {
+  }
+  const t = (k) => T.en[k];
+  let st = { t: "all", u: 0, s: "", st: "all", q: "", ans: false, quiz: false, order: [] };
+  let res = {}, flags = {};
+  try {
+    res = JSON.parse(localStorage.getItem("ynetq2") || "{}");
+    flags = JSON.parse(localStorage.getItem("ynetFlags") || "{}");
+  } catch (e) {
+  }
+  const save = () => {
+    try {
+      localStorage.setItem("ynetq2", JSON.stringify(res));
+      localStorage.setItem("ynetFlags", JSON.stringify(flags));
+      const aid = localStorage.getItem("stredActiveUser");
+      if (aid) {
+        const us = JSON.parse(localStorage.getItem("stredUsers") || "[]");
+        const ix = us.findIndex((x) => x.id === aid);
+        if (ix >= 0) {
+          us[ix].records = us[ix].records || {};
+          us[ix].records.ynetq2 = res;
+          us[ix].records.ynetFlags = flags;
+          localStorage.setItem("stredUsers", JSON.stringify(us));
+        }
+      }
+    } catch (e) {
+    }
+  };
+  const $ = (id) => document.getElementById(id);
+  {
+    let ri = 0;
+    Q.forEach((x) => {
+      if (x.t === "r") {
+        x.kn = KN[ri];
+        x.key = "r" + ri;
+        ri++;
+      }
+    });
+  }
+  const BY = {};
+  let SS = [], KNP = null, KNC = 0;
+  const md = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/\*(.+?)\*/g, "<i>$1</i>").replace(/\n/g, "<br>");
+  const RM = ["i", "ii", "iii", "iv", "v", "vi"], LT = "ABCDEF";
+  const SPK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>';
+  const N = 108, R = 128;
+  let m = '<circle cx="150" cy="150" r="' + R + '" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="1.5"/>';
+  for (let i = 0; i < N; i++) {
+    const a = -Math.PI / 2 + i * 2 * Math.PI / N;
+    m += `<circle class="bead" cx="${(150 + R * Math.cos(a)).toFixed(1)}" cy="${(150 + R * Math.sin(a)).toFixed(1)}" r="4.6" fill="rgba(255,255,255,.35)"/>`;
+  }
+  m += '<circle cx="150" cy="16" r="9" fill="#fff"/>';
+  $("mala").innerHTML = m;
+  const beads = [...$("mala").querySelectorAll(".bead")];
+  const V = (x) => {
+    if (L !== "kn") return x;
+    const k = x.kn || KNP && x.key && KNP[x.key];
+    return k ? Object.assign({}, x, k) : x;
+  };
+  const hay = (x) => {
+    const y = V(x);
+    return (y.q + " " + y.o.join(" ") + " " + y.e + " " + x.q + " " + x.e + " " + (x.it || []).join(" ") + " " + (x.l ? x.l.flat().join(" ") : "") + " " + (x.ar || []).join(" ")).toLowerCase();
+  };
+  let VO = [];
+  const lv = () => {
+    try {
+      VO = speechSynthesis.getVoices();
+    } catch (e) {
+    }
+  };
+  if ("speechSynthesis" in window) {
+    lv();
+    speechSynthesis.onvoiceschanged = lv;
+  }
+  const langOf = (s) => /[ಀ-೿]/.test(s) ? "kn-IN" : /[ऀ-ॿ]/.test(s) ? "hi-IN" : "en-IN";
+  let speakingBtn = null;
+  document.querySelector(".lang").onclick = (e) => {
+    const b = e.target.closest("button");
+    if (!b) return;
+    L = b.dataset.lang;
+    if (L === "kn") loadKN2();
+    try {
+      localStorage.setItem("ynetlang", L);
+    } catch (e2) {
+    }
+    labels2();
+    render2();
+  };
+  document.querySelector(".seg").onclick = (e) => {
+    const b = e.target.closest("button");
+    if (!b) return;
+    st.t = b.dataset.t;
+    PAGE = 40;
+    document.querySelectorAll(".seg button").forEach((x) => x.setAttribute("aria-pressed", x === b));
+    render2();
+  };
+  $("units").onclick = (e) => {
+    const b = e.target.closest("button");
+    if (!b) return;
+    st.u = +b.dataset.u;
+    PAGE = 40;
+    $("units").querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x === b));
+    render2();
+  };
+  $("sess").onchange = (e) => {
+    st.s = e.target.value;
+    PAGE = 40;
+    render2();
+  };
+  $("q").oninput = (e) => {
+    st.q = e.target.value.trim();
+    PAGE = 40;
+    render2();
+  };
+  $("bAns").onclick = (e) => {
+    st.ans = !st.ans;
+    if (st.ans) {
+      st.quiz = false;
+      $("bQuiz").setAttribute("aria-pressed", false);
+    }
+    e.currentTarget.setAttribute("aria-pressed", st.ans);
+    render2();
+  };
+  $("bQuiz").onclick = (e) => {
+    st.quiz = !st.quiz;
+    if (st.quiz) {
+      st.ans = false;
+      $("bAns").setAttribute("aria-pressed", false);
+      if (st.t === "g") {
+        st.t = "all";
+        document.querySelectorAll(".seg button").forEach((x) => x.setAttribute("aria-pressed", x.dataset.t === "all"));
+      }
+    }
+    e.currentTarget.setAttribute("aria-pressed", st.quiz);
+    render2();
+  };
+  $("bShuf").onclick = () => {
+    const o = st.order;
+    for (let i = o.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [o[i], o[j]] = [o[j], o[i]];
+    }
+    render2();
+  };
+  $("bReset").onclick = () => {
+    res = {};
+    Q.forEach((x) => {
+      delete x.pick;
+      delete x.rev;
+    });
+    save();
+    render2();
+  };
+  $("fStatus").onchange = (e) => {
+    st.st = e.target.value;
+    PAGE = 40;
+    render2();
+  };
+  {
+    let tmr = 0, rem = 1800;
+    const updT = () => {
+      const m = Math.floor(rem / 60), s2 = rem % 60;
+      $("bTimer").textContent = tmr ? `⏱ ${m}:${String(s2).padStart(2, "0")}` : "⏱ 30m Sprint";
+      $("bTimer").classList.toggle("on", !!tmr);
+      $("bTimer").setAttribute("aria-pressed", String(!!tmr));
+    };
+    $("bTimer").onclick = () => {
+      if (tmr) {
+        clearInterval(tmr);
+        tmr = 0;
+        rem = 1800;
+        updT();
+        return;
+      }
+      if (!st.quiz) $("bQuiz").click();
+      rem = 1800;
+      updT();
+      tmr = setInterval(() => {
+        rem--;
+        if (rem <= 0) {
+          clearInterval(tmr);
+          tmr = 0;
+          $("bTimer").textContent = "⏱ Time up!";
+          $("bTimer").classList.remove("on");
+          $("bTimer").setAttribute("aria-pressed", "false");
+          return;
+        }
+        updT();
+      }, 1e3);
+    };
+  }
+  $("list").onclick = (e) => {
+    const b = e.target.closest("button");
+    if (!b) return;
+    if (b.dataset.bm !== void 0) {
+      const k = b.dataset.bm;
+      if (flags[k]) delete flags[k]; else flags[k] = 1;
+      save();
+      render2();
+      return;
+    }
+    if (b.dataset.say !== void 0) {
+      const x = Q[+b.dataset.say];
+      say2(qtext2(x, st.ans || res[x.key] !== void 0), b);
+      return;
+    }
+    if (b.dataset.gsay !== void 0) {
+      const g = GR[+b.dataset.gsay];
+      say2(L === "kn" ? g.fk : g.t + ". " + g.f, b);
+      return;
+    }
+    if (b.id === "more") {
+      PAGE += 40;
+      render2();
+      return;
+    }
+    if (!st.quiz) return;
+    if (b.dataset.o !== void 0) {
+      const x = Q[+b.dataset.q];
+      if (res[x.key] !== void 0) return;
+      x.pick = +b.dataset.o;
+      res[x.key] = x.pick === x.a ? 1 : 0;
+      save();
+      render2();
+      return;
+    }
+    if (b.dataset.rev !== void 0) {
+      Q[+b.dataset.rev].rev = 1;
+      render2();
+      return;
+    }
+    if (b.dataset.m !== void 0) {
+      res[Q[+b.dataset.m].key] = +b.dataset.v;
+      save();
+      render2();
+    }
+  };
+  setup2();
+  render2();
+  if (L === "kn") loadKN2();
+  $("cnt").textContent = t("load");
+  fetch("pyq.json").then((r) => r.json()).then((d) => {
+    d.forEach((x) => Q.push(x));
+    setup2();
+    render2();
+  }).catch(() => {
+    $("cnt").textContent = t("lerr");
+  });
+}
+</script>
+<script>try{if(window.top!==window.self){document.getElementById("stredBack").style.display="none";}var aid=localStorage.getItem("stredActiveUser");if(aid){var us=JSON.parse(localStorage.getItem("stredUsers")||"[]"),u=us.find(function(x){return x.id===aid;});if(u){var b=document.getElementById("stuBadge");if(b){b.textContent="Namaste, "+u.name.trim().split(/\s+/)[0];b.style.display="inline-block";}}}}catch(e){}</script>
+<script src="../auth-gate.js"></script>
+<script src="../elevenlabs-speech.js"></script>
+</body></html>

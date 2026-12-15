@@ -1,0 +1,2442 @@
+{
+  "note": "Asana photographs from the collection of Dr. Punitkumar B. Nayak & STRED YOGA studio archive. Text written by STRED YOGA, to be reviewed by our teachers.",
+  "cats": [
+    "Standing",
+    "Balancing",
+    "Forward bends",
+    "Backbends",
+    "Twists",
+    "Seated",
+    "Meditative",
+    "Prāṇāyāma",
+    "Core",
+    "Supine",
+    "Inversions",
+    "Arm balances",
+    "Bandha & Kriyā"
+  ],
+  "asanas": [
+    {
+      "id": "pranamasana",
+      "sk": "Praṇāmāsana",
+      "dev": "प्रणामासन",
+      "en": "Prayer pose",
+      "cat": "Standing",
+      "lvl": "Beginner",
+      "mean": "praṇāma = salutation, bowing with respect",
+      "intro": "The first and last position of Sūrya Namaskāra. A standing pose of gratitude that gathers the mind before practice.",
+      "steps": [
+        "Stand with the feet together, big toes and heels touching, weight spread evenly on both feet.",
+        "Lengthen the spine, relax the shoulders and let the arms hang by the sides.",
+        "Bring the palms together in front of the chest, thumbs lightly touching the breastbone.",
+        "Soften the face, close the eyes or look gently ahead, and breathe slowly."
+      ],
+      "hold": "5 to 10 breaths, or as long as it takes to feel settled.",
+      "breath": "Slow, even breathing through the nose.",
+      "out": "Release the hands to the sides and stand in Tāḍāsana.",
+      "ben": [
+        "Centres the attention and calms the mind before practice",
+        "Builds an upright, balanced standing posture",
+        "Develops a feeling of humility and gratitude (bhāvanā)"
+      ],
+      "care": [
+        "Separate the feet a little if balance is unsteady"
+      ],
+      "easy": "Stand with the feet hip-width apart.",
+      "drishti": "Nāsāgra (tip of the nose) or eyes closed",
+      "ref": ""
+    },
+    {
+      "id": "urdhva-hastasana",
+      "sk": "Ūrdhva Hastāsana (Tāḍāsana)",
+      "dev": "ऊर्ध्व हस्तासन",
+      "en": "Upward-hands pose",
+      "cat": "Standing",
+      "lvl": "Beginner",
+      "mean": "ūrdhva = upward, hasta = hand",
+      "intro": "The palm-tree stretch of the morning. Taught at S-VYASA as Tāḍāsana with the arms raised, the whole body lengthens from heels to fingertips.",
+      "steps": [
+        "Stand in Tāḍāsana with the feet together.",
+        "Breathing in, raise both arms over the head and join the palms.",
+        "Stretch up through the fingers, lengthening the sides of the waist.",
+        "If comfortable, lift the gaze towards the joined hands without dropping the head back too far."
+      ],
+      "hold": "5 breaths, 2 or 3 rounds.",
+      "breath": "Breathe in while raising the arms, breathe normally while holding.",
+      "out": "Breathing out, lower the arms by the sides.",
+      "ben": [
+        "Stretches the whole spine and the side body",
+        "Improves posture and lung expansion",
+        "Wakes up the body in the morning"
+      ],
+      "care": [
+        "Keep the gaze level with neck problems",
+        "Avoid locking the elbows if the shoulders are stiff"
+      ],
+      "easy": "Keep the arms shoulder-width apart instead of joining the palms.",
+      "drishti": "Aṅguṣṭhamadhya (between the thumbs)",
+      "ref": ""
+    },
+    {
+      "id": "hasta-uttanasana",
+      "sk": "Hasta Uttānāsana",
+      "dev": "हस्त उत्तानासन",
+      "en": "Raised-arms backbend",
+      "cat": "Standing",
+      "lvl": "Beginner",
+      "mean": "hasta = hand, uttāna = stretched, extended",
+      "intro": "Step two and eleven of Sūrya Namaskāra. The arms reach up and back in a gentle standing backbend that opens the chest and the front of the body.",
+      "steps": [
+        "Stand with the feet together and the arms by the sides.",
+        "Breathing in, raise the arms over the head, biceps near the ears.",
+        "Press the hips slightly forward and bend back from the upper back, keeping the legs straight.",
+        "Keep the neck long and in line with the arms."
+      ],
+      "hold": "2 to 3 breaths in the flow, up to 5 breaths when practised alone.",
+      "breath": "Breathe in while bending back.",
+      "out": "Breathing out, come back to upright and lower the arms.",
+      "ben": [
+        "Opens the chest and shoulders",
+        "Stretches the abdomen and hip flexors",
+        "Improves breathing capacity"
+      ],
+      "care": [
+        "Avoid with vertigo, recent spine injury or uncontrolled high blood pressure",
+        "Bend only as far as the lower back is comfortable"
+      ],
+      "easy": "Place the hands on the lower back and lift the chest only.",
+      "drishti": "Aṅguṣṭhamadhya (thumbs)",
+      "ref": ""
+    },
+    {
+      "id": "trikonasana",
+      "sk": "Trikoṇāsana",
+      "dev": "त्रिकोणासन",
+      "en": "Triangle pose",
+      "cat": "Standing",
+      "lvl": "Beginner",
+      "mean": "tri = three, koṇa = angle",
+      "intro": "The body makes triangles everywhere: between the legs, the arms and the side. A classic stretch for the side body and hips.",
+      "steps": [
+        "Stand with the feet about one leg-length apart.",
+        "Turn the right foot out 90° and the left foot slightly in.",
+        "Raise the arms to shoulder level, palms down.",
+        "Breathing out, reach right and bend sideways from the hip, placing the right hand on the shin, ankle or floor.",
+        "Stretch the left arm up in line with the right arm, chest open, and look at the upper hand."
+      ],
+      "hold": "5 to 10 breaths each side.",
+      "breath": "Breathe out going down, breathe normally while holding.",
+      "out": "Breathing in, come up with the arms level; repeat to the left.",
+      "ben": [
+        "Stretches the hamstrings, hips, groins and side waist",
+        "Strengthens the legs and tones the waist",
+        "Improves balance and opens the chest"
+      ],
+      "care": [
+        "Look down or ahead if the neck is stiff",
+        "Avoid with low blood pressure, diarrhoea or acute back pain"
+      ],
+      "easy": "Rest the lower hand on a block or high on the shin.",
+      "drishti": "Hastāgra (upper hand)",
+      "ref": ""
+    },
+    {
+      "id": "parshvakonasana",
+      "sk": "Utthita Pārśvakoṇāsana",
+      "dev": "उत्थित पार्श्वकोणासन",
+      "en": "Extended side-angle pose",
+      "cat": "Standing",
+      "lvl": "Intermediate",
+      "mean": "utthita = extended, pārśva = side, koṇa = angle",
+      "intro": "A strong lunge with a long diagonal line from the back heel to the top fingers. Builds stamina in the legs and space in the ribs.",
+      "steps": [
+        "Stand with the feet wide, right foot turned out, left foot slightly in.",
+        "Bend the right knee until it is over the ankle, thigh close to parallel to the floor.",
+        "Lower the right hand to the floor beside the right foot, or rest the forearm on the thigh.",
+        "Stretch the left arm over the ear so the body makes one line from heel to fingers.",
+        "Turn the chest up and look past the top arm."
+      ],
+      "hold": "5 to 8 breaths each side.",
+      "breath": "Breathe steadily; breathe out to deepen.",
+      "out": "Breathing in, straighten the knee and come up; change sides.",
+      "ben": [
+        "Strengthens thighs, knees and ankles",
+        "Stretches the groins, spine and side ribs",
+        "Builds stamina and concentration"
+      ],
+      "care": [
+        "Keep the front knee over the ankle, not past the toes",
+        "Avoid with knee injury or high blood pressure (keep the arm low)"
+      ],
+      "easy": "Rest the forearm on the front thigh.",
+      "drishti": "Upward, past the top arm",
+      "ref": ""
+    },
+    {
+      "id": "virabhadrasana-2",
+      "sk": "Vīrabhadrāsana II",
+      "dev": "वीरभद्रासन",
+      "en": "Warrior II",
+      "cat": "Standing",
+      "lvl": "Beginner",
+      "mean": "Vīrabhadra = the fierce warrior created by Śiva",
+      "intro": "A pose of strength and steady attention. The arms reach in opposite directions while the hips stay open and grounded.",
+      "steps": [
+        "Stand with the feet wide apart, right foot out 90°, left foot slightly in.",
+        "Raise the arms to shoulder level, palms down.",
+        "Breathing out, bend the right knee over the right ankle.",
+        "Keep the trunk upright over the hips, shoulders relaxed.",
+        "Turn the head and look over the right fingers."
+      ],
+      "hold": "5 to 10 breaths each side.",
+      "breath": "Even breathing; keep the face soft.",
+      "out": "Breathing in, straighten the right leg, turn the feet in and repeat on the left.",
+      "ben": [
+        "Strengthens the legs, ankles and back",
+        "Opens hips and chest; improves stamina",
+        "Builds focus and confidence"
+      ],
+      "care": [
+        "Keep the knee in line with the second toe",
+        "Shorten the stance with knee or hip pain",
+        "Rest the hands on the hips with shoulder pain or heart disease"
+      ],
+      "easy": "Shorter stance, less bend in the knee.",
+      "drishti": "Hastāgra (front fingers)",
+      "ref": ""
+    },
+    {
+      "id": "natarajasana",
+      "sk": "Naṭarājāsana",
+      "dev": "नटराजासन",
+      "en": "Lord of the dance pose",
+      "cat": "Balancing",
+      "lvl": "Advanced",
+      "mean": "naṭa = dancer, rāja = king; a name of Śiva",
+      "intro": "A graceful standing balance and backbend that honours Śiva as the cosmic dancer. It asks for strength, openness and a quiet mind together.",
+      "steps": [
+        "Stand on the left leg and bend the right knee, holding the right foot or ankle from the inside with the right hand.",
+        "Raise the left arm forward and up for balance.",
+        "Breathing out, tilt the trunk forward while kicking the right foot back and up into the hand.",
+        "Lift the chest and keep the standing leg firm.",
+        "Stay steady, then change sides."
+      ],
+      "hold": "3 to 6 breaths each side.",
+      "breath": "Smooth breathing; do not hold the breath.",
+      "out": "Lower the leg slowly, return to standing and change sides.",
+      "ben": [
+        "Improves balance and concentration",
+        "Opens shoulders, chest and hip flexors",
+        "Strengthens the legs and ankles"
+      ],
+      "care": [
+        "Practise near a wall at first",
+        "Avoid with low blood pressure, ankle or lower-back injury"
+      ],
+      "easy": "Hold a wall with the front hand and kick back gently.",
+      "drishti": "Hastāgra (front hand) or a fixed point ahead",
+      "ref": ""
+    },
+    {
+      "id": "garudasana",
+      "sk": "Garuḍāsana",
+      "dev": "गरुडासन",
+      "en": "Eagle pose",
+      "cat": "Balancing",
+      "lvl": "Intermediate",
+      "mean": "Garuḍa = the eagle, vehicle of Viṣṇu",
+      "intro": "Arms and legs wrap around each other while the body balances on one leg, drawing the attention to a single point.",
+      "steps": [
+        "Stand on the left leg with the knee slightly bent.",
+        "Cross the right thigh over the left and hook the right foot behind the left calf if possible.",
+        "Cross the left arm over the right at the elbows, bend the arms and join the palms.",
+        "Lift the elbows to shoulder height and sit a little lower.",
+        "Fix the gaze on one point and breathe."
+      ],
+      "hold": "5 to 8 breaths each side.",
+      "breath": "Slow, steady breathing.",
+      "out": "Unwind the arms and legs and change sides.",
+      "ben": [
+        "Improves balance and concentration",
+        "Strengthens ankles and calves",
+        "Stretches shoulders and upper back"
+      ],
+      "care": [
+        "Avoid with knee injury",
+        "Keep the toes of the crossing leg on the floor if balance is difficult"
+      ],
+      "easy": "Cross the thighs only, toes of the top foot on the floor.",
+      "drishti": "One fixed point ahead",
+      "ref": ""
+    },
+    {
+      "id": "hasta-padangusthasana",
+      "sk": "Utthita Hasta Pādāṅguṣṭhāsana",
+      "dev": "उत्थित हस्त पादाङ्गुष्ठासन",
+      "en": "Standing hand-to-big-toe pose",
+      "cat": "Balancing",
+      "lvl": "Intermediate",
+      "mean": "utthita = extended, hasta = hand, pādāṅguṣṭha = big toe",
+      "intro": "A standing balance in which one leg is lifted forward and held at the big toe. The photo shows the first stage, knee still bent; the full pose straightens the leg. It trains balance and hamstring length together.",
+      "steps": [
+        "Stand in Tāḍāsana and shift the weight onto the left foot.",
+        "Bend the right knee and catch the right big toe with the first two fingers of the right hand.",
+        "Place the left hand on the waist.",
+        "Breathing out, straighten the right leg forward and up, keeping the trunk upright.",
+        "Hold steady, keeping both hips level."
+      ],
+      "hold": "5 breaths each side.",
+      "breath": "Breathe steadily; breathe out while straightening the leg.",
+      "out": "Bend the knee, release the foot and stand on both feet; change sides.",
+      "ben": [
+        "Strengthens the standing leg and ankle",
+        "Stretches the hamstrings",
+        "Develops poise and concentration"
+      ],
+      "care": [
+        "Use a strap around the foot if the leg will not straighten",
+        "Avoid with acute lower-back or hamstring injury"
+      ],
+      "easy": "Hold the bent knee instead of the toe.",
+      "drishti": "A fixed point ahead or the toes",
+      "ref": ""
+    },
+    {
+      "id": "ardha-baddha-padmottanasana",
+      "sk": "Ardha Baddha Padmottānāsana",
+      "dev": "अर्ध बद्ध पद्मोत्तानासन",
+      "en": "Half-bound lotus forward bend",
+      "cat": "Balancing",
+      "lvl": "Advanced",
+      "mean": "ardha = half, baddha = bound, padma = lotus, uttāna = intense stretch",
+      "intro": "One leg in half lotus, bound from behind, while the body folds forward on the other leg. A deep pose for the hips, balance and digestion.",
+      "steps": [
+        "Stand on the left leg and place the right foot high on the left thigh in half lotus.",
+        "Reach the right arm behind the back and catch the right big toe.",
+        "Breathing out, fold forward and place the left hand beside the left foot.",
+        "Bring the head towards the standing knee, keeping the standing leg straight."
+      ],
+      "hold": "3 to 5 breaths each side.",
+      "breath": "Breathe out while folding.",
+      "out": "Breathing in, come up slowly, release the bind and the leg; change sides.",
+      "ben": [
+        "Opens the hips and knees for lotus",
+        "Massages the abdominal organs",
+        "Improves balance and focus"
+      ],
+      "care": [
+        "Never force the foot into half lotus; protect the knee",
+        "Avoid with knee, ankle or lower-back injury"
+      ],
+      "easy": "Keep the half-lotus foot held with the hand and stay upright.",
+      "drishti": "Nāsāgra (nose)",
+      "ref": ""
+    },
+    {
+      "id": "padahastasana",
+      "sk": "Pādahastāsana",
+      "dev": "पादहस्तासन",
+      "en": "Hand-to-foot pose",
+      "cat": "Forward bends",
+      "lvl": "Beginner",
+      "mean": "pāda = foot, hasta = hand",
+      "intro": "The standing forward bend of the IAYT and Sūrya Namaskāra series. Hands go beside the feet and the head moves towards the knees.",
+      "steps": [
+        "Stand with the feet together and raise the arms overhead while breathing in.",
+        "Breathing out, bend forward from the hips, keeping the back long.",
+        "Place the palms on the floor beside the feet, fingers in line with the toes.",
+        "Bring the forehead towards the knees and keep the legs straight."
+      ],
+      "hold": "5 to 10 breaths.",
+      "breath": "Breathe out while folding, then breathe slowly.",
+      "out": "Breathing in, raise the arms and trunk together to standing; lower the arms breathing out.",
+      "ben": [
+        "Stretches the hamstrings, calves and the whole back",
+        "Increases blood flow to the head; refreshing",
+        "Massages the abdominal organs and helps digestion"
+      ],
+      "care": [
+        "Avoid with slipped disc, sciatica, glaucoma, high blood pressure or heart disease",
+        "Bend the knees if the lower back rounds strongly"
+      ],
+      "easy": "Hold the shins or ankles with knees slightly bent.",
+      "drishti": "Nāsāgra (nose)",
+      "ref": ""
+    },
+    {
+      "id": "prasarita-padottanasana",
+      "sk": "Prasārita Pādottānāsana",
+      "dev": "प्रसारित पादोत्तानासन",
+      "en": "Wide-legged forward bend",
+      "cat": "Forward bends",
+      "lvl": "Beginner",
+      "mean": "prasārita = spread out, pāda = foot, uttāna = intense stretch",
+      "intro": "A wide-stance forward bend that lets the spine hang and calms the mind like a gentle inversion.",
+      "steps": [
+        "Stand with the feet 4 to 5 feet apart, outer edges parallel.",
+        "Hands on the waist, lift the chest while breathing in.",
+        "Breathing out, fold forward from the hips and place the palms on the floor between the feet.",
+        "Walk the hands back and let the crown of the head move towards the floor.",
+        "Keep the legs firm and the weight slightly forward on the feet."
+      ],
+      "hold": "5 to 10 breaths.",
+      "breath": "Breathe out into the fold, breathe slowly while holding.",
+      "out": "Hands on the waist, breathe in and lift the trunk with a long back; walk the feet together.",
+      "ben": [
+        "Stretches hamstrings and inner thighs",
+        "Rests the heart and calms the brain",
+        "Relieves mild back tiredness"
+      ],
+      "care": [
+        "Come up slowly with low blood pressure",
+        "Avoid with lower-back injury or glaucoma"
+      ],
+      "easy": "Keep the hands on blocks and the back flat.",
+      "drishti": "Nāsāgra (nose)",
+      "ref": ""
+    },
+    {
+      "id": "yoga-mudra",
+      "sk": "Yoga Mudrā",
+      "dev": "योग मुद्रा",
+      "en": "Psychic union pose",
+      "cat": "Forward bends",
+      "lvl": "Intermediate",
+      "mean": "yoga = union, mudrā = seal, gesture",
+      "intro": "A seated forward fold with the hands bound behind the back. It turns the attention inwards and gently massages the abdomen.",
+      "steps": [
+        "Sit in Padmāsana or Vajrāsana.",
+        "Take the hands behind the back and hold one wrist with the other hand.",
+        "Breathing out, bend forward slowly from the hips.",
+        "Rest the forehead on the floor or as low as comfortable, keeping the buttocks down.",
+        "Relax the back and breathe into the abdomen."
+      ],
+      "hold": "5 to 10 breaths; up to 1 minute.",
+      "breath": "Breathe out going down; breathe slowly while holding.",
+      "out": "Breathing in, lift the trunk slowly and release the hands.",
+      "ben": [
+        "Massages the abdominal organs; helps constipation",
+        "Stretches the back and calms the mind",
+        "Prepares for meditation"
+      ],
+      "care": [
+        "Avoid with high blood pressure, heart disease, hernia or acute back pain",
+        "Avoid in pregnancy"
+      ],
+      "easy": "Do it in Vajrāsana and rest the forehead on a cushion.",
+      "drishti": "Eyes closed",
+      "ref": ""
+    },
+    {
+      "id": "paschimottanasana",
+      "sk": "Paścimottānāsana",
+      "dev": "पश्चिमोत्तानासन",
+      "en": "Seated forward bend",
+      "cat": "Forward bends",
+      "lvl": "Beginner",
+      "mean": "paścima = west (the back of the body), uttāna = intense stretch",
+      "intro": "Praised in the Haṭha Pradīpikā as the best of the āsanas, it stretches the entire back of the body and turns the breath towards the spine.",
+      "steps": [
+        "Sit with the legs stretched forward, feet together.",
+        "Breathing in, raise the arms and lengthen the spine.",
+        "Breathing out, bend forward from the hips and hold the big toes, ankles or shins.",
+        "Bring the abdomen towards the thighs and the forehead towards the knees, keeping the knees straight.",
+        "Relax the shoulders and breathe."
+      ],
+      "hold": "5 to 10 breaths; up to 1 to 3 minutes with practice.",
+      "breath": "Breathe out while folding; slow breathing while holding.",
+      "out": "Breathing in, lift the arms and trunk; breathe out and lower the hands.",
+      "ben": [
+        "Stretches the spine, hamstrings and calves",
+        "Massages the abdomen; helps digestion and diabetes management",
+        "Calms the mind and helps relieve stress"
+      ],
+      "care": [
+        "Avoid with slipped disc, sciatica or recent abdominal surgery",
+        "Bend the knees rather than round the lower back"
+      ],
+      "easy": "Use a strap around the feet or sit on a folded blanket.",
+      "drishti": "Pādāgra (toes)",
+      "ref": "hyp 1.30"
+    },
+    {
+      "id": "janu-shirshasana",
+      "sk": "Jānu Śīrṣāsana",
+      "dev": "जानु शीर्षासन",
+      "en": "Head-to-knee pose",
+      "cat": "Forward bends",
+      "lvl": "Beginner",
+      "mean": "jānu = knee, śīrṣa = head",
+      "intro": "A one-leg seated forward bend; easier than Paścimottānāsana and a good preparation for it.",
+      "steps": [
+        "Sit with the legs forward. Bend the right knee and place the right sole against the inner left thigh.",
+        "Breathing in, raise the arms and lengthen the spine.",
+        "Breathing out, fold forward over the left leg and hold the left foot or shin.",
+        "Bring the forehead towards the left knee, keeping the left leg straight."
+      ],
+      "hold": "5 to 10 breaths each side.",
+      "breath": "Breathe out while folding.",
+      "out": "Breathing in, come up; stretch out the bent leg and change sides.",
+      "ben": [
+        "Stretches the hamstrings, groin and spine",
+        "Massages the liver, spleen and kidneys",
+        "Calms the nervous system"
+      ],
+      "care": [
+        "Avoid with knee injury in the bent leg or acute back pain"
+      ],
+      "easy": "Use a strap around the foot and keep the back long.",
+      "drishti": "Pādāgra (toes)",
+      "ref": ""
+    },
+    {
+      "id": "marichyasana",
+      "sk": "Marīcyāsana",
+      "dev": "मरीच्यासन",
+      "en": "Sage Marīci pose",
+      "cat": "Forward bends",
+      "lvl": "Intermediate",
+      "mean": "Marīci = a sage, son of Brahmā",
+      "intro": "A seated forward bend with one knee bent and the arm wrapped around it to bind behind the back.",
+      "steps": [
+        "Sit with the legs forward. Bend the right knee and place the right foot close to the right buttock.",
+        "Reach the right arm forward and wrap it around the right shin; take the left arm behind and clasp the hands.",
+        "Breathing out, fold forward over the straight left leg.",
+        "Keep the bent knee pointing up and the straight leg firm."
+      ],
+      "hold": "5 breaths each side.",
+      "breath": "Breathe out while folding.",
+      "out": "Come up, release the hands and change sides.",
+      "ben": [
+        "Massages the abdominal organs",
+        "Stretches the shoulders and spine",
+        "Improves digestion"
+      ],
+      "care": [
+        "Avoid with back or shoulder injury",
+        "Do not force the bind"
+      ],
+      "easy": "Hold the bent knee with both hands and fold gently.",
+      "drishti": "Pādāgra (toes)",
+      "ref": ""
+    },
+    {
+      "id": "upavishta-konasana",
+      "sk": "Upaviṣṭha Koṇāsana",
+      "dev": "उपविष्ट कोणासन",
+      "en": "Wide-angle seated forward bend",
+      "cat": "Forward bends",
+      "lvl": "Advanced",
+      "mean": "upaviṣṭha = seated, koṇa = angle",
+      "intro": "The legs spread wide and the chest moves down to the floor between them. It stretches the inner legs and calms the mind.",
+      "steps": [
+        "Sit with the legs spread as wide as comfortable, kneecaps pointing up.",
+        "Hold the big toes with the first two fingers, or keep the hands on the floor.",
+        "Breathing in, lengthen the spine.",
+        "Breathing out, bend forward and bring the chest and chin towards the floor."
+      ],
+      "hold": "5 to 10 breaths.",
+      "breath": "Breathe out while folding.",
+      "out": "Breathing in, come up slowly and bring the legs together.",
+      "ben": [
+        "Stretches the hamstrings and inner thighs",
+        "Strengthens the spine",
+        "Improves blood flow in the pelvis"
+      ],
+      "care": [
+        "Do not force the legs wider than the hamstrings allow",
+        "Avoid with lower-back or groin injury"
+      ],
+      "easy": "Sit on a blanket and walk the hands forward only a little.",
+      "drishti": "Nāsāgra or upwards",
+      "ref": ""
+    },
+    {
+      "id": "krounchasana",
+      "sk": "Krauñcāsana",
+      "dev": "क्रौञ्चासन",
+      "en": "Heron pose",
+      "cat": "Forward bends",
+      "lvl": "Advanced",
+      "mean": "krauñca = heron",
+      "intro": "One leg is folded back as in Vīrāsana and the other is lifted straight and drawn to the face, like the long neck of a heron.",
+      "steps": [
+        "Sit with the left leg folded back beside the left hip.",
+        "Bend the right knee and hold the right foot with both hands.",
+        "Breathing in, lift and straighten the right leg in front of you.",
+        "Breathing out, draw the leg and the face towards each other, keeping the back long."
+      ],
+      "hold": "5 breaths each side.",
+      "breath": "Breathe out while drawing the leg closer.",
+      "out": "Lower the leg and change sides.",
+      "ben": [
+        "Deep stretch for the hamstrings",
+        "Stretches the knees and ankles of the folded leg",
+        "Massages the abdomen"
+      ],
+      "care": [
+        "Avoid with knee or hamstring injury"
+      ],
+      "easy": "Keep the lifted knee slightly bent or use a strap.",
+      "drishti": "Pādāgra (toes)",
+      "ref": ""
+    },
+    {
+      "id": "ushtrasana",
+      "sk": "Uṣṭrāsana",
+      "dev": "उष्ट्रासन",
+      "en": "Camel pose",
+      "cat": "Backbends",
+      "lvl": "Intermediate",
+      "mean": "uṣṭra = camel",
+      "intro": "A kneeling backbend that opens the whole front of the body. One of the key poses of the IAYT backbend group.",
+      "steps": [
+        "Kneel with the knees and feet hip-width apart, thighs vertical.",
+        "Place the hands on the hips and lift the chest while breathing in.",
+        "Breathing out, bend back and place the hands one at a time on the heels.",
+        "Push the hips forward over the knees and let the head go back gently."
+      ],
+      "hold": "5 to 10 breaths.",
+      "breath": "Breathe slowly; do not hold the breath.",
+      "out": "Bring the hands back to the hips one at a time and come up with the chest leading; rest in Śaśāṅkāsana.",
+      "ben": [
+        "Opens the chest, abdomen and hip flexors",
+        "Strengthens the back and improves posture",
+        "Increases lung capacity"
+      ],
+      "care": [
+        "Avoid with high or low blood pressure, migraine, recent neck or back injury",
+        "Keep the head neutral if the neck is sensitive"
+      ],
+      "easy": "Tuck the toes under to raise the heels, or keep the hands on the lower back.",
+      "drishti": "Nāsāgra or towards the eyebrow centre",
+      "ref": ""
+    },
+    {
+      "id": "bhekasana",
+      "sk": "Bhekāsana",
+      "dev": "भेकासन",
+      "en": "Frog pose",
+      "cat": "Backbends",
+      "lvl": "Advanced",
+      "mean": "bheka = frog",
+      "intro": "Lying on the abdomen, the knees are bent and the hands press the feet down beside the hips. A strong stretch for the thighs and knees.",
+      "steps": [
+        "Lie on the abdomen. Bend both knees and bring the heels near the hips.",
+        "Reach back and hold the feet, turning the hands so the fingers point forward.",
+        "Breathing in, lift the chest and head.",
+        "Press the feet down beside the hips with the palms."
+      ],
+      "hold": "3 to 5 breaths.",
+      "breath": "Steady breathing.",
+      "out": "Release the feet, stretch the legs and rest in Makarāsana.",
+      "ben": [
+        "Stretches the thighs, knees and ankles",
+        "Strengthens the back",
+        "Opens the chest and shoulders"
+      ],
+      "care": [
+        "Avoid with knee injury or acute back pain"
+      ],
+      "easy": "Do one leg at a time (Ardha Bhekāsana).",
+      "drishti": "Ahead",
+      "ref": ""
+    },
+    {
+      "id": "bhujangasana",
+      "sk": "Bhujaṅgāsana",
+      "dev": "भुजङ्गासन",
+      "en": "Cobra pose",
+      "cat": "Backbends",
+      "lvl": "Beginner",
+      "mean": "bhujaṅga = serpent, cobra",
+      "intro": "Like a cobra raising its hood, the head and chest lift while the lower body stays on the floor. Central to back care in IAYT.",
+      "steps": [
+        "Lie on the abdomen, forehead down, legs together.",
+        "Place the palms under the shoulders, elbows close to the body.",
+        "Breathing in, lift the head and chest slowly, using the back muscles more than the arms.",
+        "Keep the navel near the floor and the shoulders away from the ears."
+      ],
+      "hold": "10 to 30 seconds, 2 or 3 rounds.",
+      "breath": "Breathe in while lifting, normal breathing while holding.",
+      "out": "Breathing out, lower the chest and forehead and rest in Makarāsana.",
+      "ben": [
+        "Strengthens the back muscles; helps back pain",
+        "Opens the chest and improves breathing",
+        "Tones the abdominal organs"
+      ],
+      "care": [
+        "Avoid in pregnancy, with hernia, peptic ulcer or recent abdominal surgery",
+        "Stay low with back pain"
+      ],
+      "easy": "Sphinx variation: rest on the forearms.",
+      "drishti": "Bhrūmadhya (eyebrow centre) or ahead",
+      "ref": "gheranda 2.42"
+    },
+    {
+      "id": "dhanurasana",
+      "sk": "Dhanurāsana",
+      "dev": "धनुरासन",
+      "en": "Bow pose",
+      "cat": "Backbends",
+      "lvl": "Intermediate",
+      "mean": "dhanus = bow",
+      "intro": "The body becomes a drawn bow: the legs and arms are the string, the trunk is the bow.",
+      "steps": [
+        "Lie on the abdomen. Bend the knees and hold the ankles from outside.",
+        "Breathing in, lift the chest and thighs off the floor by pushing the feet into the hands.",
+        "Keep the knees no wider than the hips and the arms straight.",
+        "Balance on the abdomen and look ahead."
+      ],
+      "hold": "10 to 20 seconds, 2 or 3 rounds.",
+      "breath": "Breathe normally; do not hold the breath.",
+      "out": "Breathing out, lower the chest and knees, release the feet and rest in Makarāsana.",
+      "ben": [
+        "Strengthens the whole back",
+        "Massages the abdomen; helps digestion and diabetes",
+        "Opens the chest and shoulders"
+      ],
+      "care": [
+        "Avoid with hernia, peptic ulcer, high blood pressure, back injury or in pregnancy"
+      ],
+      "easy": "Ardha Dhanurāsana, one leg at a time.",
+      "drishti": "Ahead or bhrūmadhya",
+      "ref": "gheranda 2.18"
+    },
+    {
+      "id": "setu-bandhasana",
+      "sk": "Setu Bandhāsana",
+      "dev": "सेतु बन्धासन",
+      "en": "Bridge pose",
+      "cat": "Backbends",
+      "lvl": "Beginner",
+      "mean": "setu = bridge, bandha = lock, building",
+      "intro": "From the back, the hips lift and the body forms a bridge between the shoulders and the feet. Here the hands hold the ankles.",
+      "steps": [
+        "Lie on the back with the knees bent and the feet hip-width apart close to the hips.",
+        "Hold the ankles with the hands, or keep the arms by the sides.",
+        "Breathing in, lift the hips and the back off the floor.",
+        "Press through the feet and shoulders; keep the knees parallel."
+      ],
+      "hold": "10 to 30 seconds.",
+      "breath": "Breathe normally while holding.",
+      "out": "Breathing out, lower the back vertebra by vertebra and release the hands.",
+      "ben": [
+        "Opens the chest and hip fronts",
+        "Strengthens the back, buttocks and legs",
+        "Supports thyroid health and relieves fatigue"
+      ],
+      "care": [
+        "Keep the head still; avoid with neck injury",
+        "Avoid in late pregnancy"
+      ],
+      "easy": "Keep the arms on the floor and lift only halfway.",
+      "drishti": "Towards the chest or nose",
+      "ref": ""
+    },
+    {
+      "id": "marichyasana-c",
+      "sk": "Marīcyāsana (twist)",
+      "dev": "मरीच्यासन",
+      "en": "Bound seated twist",
+      "cat": "Twists",
+      "lvl": "Intermediate",
+      "mean": "Marīci = a sage; this is the twisting variation",
+      "intro": "A seated twist in which the arm hooks around the bent knee and binds behind the back. It wrings out the spine and abdomen.",
+      "steps": [
+        "Sit with the legs forward and bend the right knee, foot flat near the right buttock.",
+        "Breathing in, lengthen the spine.",
+        "Breathing out, turn to the right and hook the left upper arm outside the right knee.",
+        "Take the arms around and clasp the hands behind the back.",
+        "Turn the head to look over the right shoulder."
+      ],
+      "hold": "5 breaths each side.",
+      "breath": "Breathe in to lengthen, breathe out to turn a little more.",
+      "out": "Release the hands and untwist slowly; change sides.",
+      "ben": [
+        "Improves the rotation of the spine",
+        "Massages the liver, kidneys and intestines",
+        "Relieves stiffness in the back and shoulders"
+      ],
+      "care": [
+        "Avoid in pregnancy and with disc injury or recent abdominal surgery"
+      ],
+      "easy": "Hug the knee with the opposite arm instead of binding.",
+      "drishti": "Over the shoulder",
+      "ref": ""
+    },
+    {
+      "id": "bharadvajasana",
+      "sk": "Bharadvājāsana",
+      "dev": "भरद्वाजासन",
+      "en": "Sage Bharadvāja twist",
+      "cat": "Twists",
+      "lvl": "Intermediate",
+      "mean": "Bharadvāja = a Vedic sage",
+      "intro": "A seated twist with one leg in half lotus and the hand reaching around the back to hold the foot.",
+      "steps": [
+        "Sit with the right foot in half lotus on the left thigh and the left leg folded back beside the left hip.",
+        "Breathing in, lengthen the spine.",
+        "Breathing out, turn to the right; take the right arm behind and hold the right foot.",
+        "Place the left hand under the right knee and turn the head to look over the right shoulder."
+      ],
+      "hold": "5 breaths each side.",
+      "breath": "Lengthen with the in-breath, twist with the out-breath.",
+      "out": "Release the hold, untwist and change sides.",
+      "ben": [
+        "Keeps the spine supple",
+        "Relieves back and neck stiffness",
+        "Massages the abdominal organs"
+      ],
+      "care": [
+        "Avoid with knee injury (do not force half lotus) or disc problems"
+      ],
+      "easy": "Sit cross-legged and twist with one hand on the opposite knee.",
+      "drishti": "Over the shoulder",
+      "ref": ""
+    },
+    {
+      "id": "pasasana",
+      "sk": "Pāśāsana",
+      "dev": "पाशासन",
+      "en": "Noose pose",
+      "cat": "Twists",
+      "lvl": "Advanced",
+      "mean": "pāśa = noose, rope",
+      "intro": "A squatting twist in which the arms wrap around the legs and bind like a noose.",
+      "steps": [
+        "Squat with the feet and knees together, heels down.",
+        "Turn to the right and take the left arm outside the right thigh.",
+        "Wrap the left arm around both legs and take the right arm behind the back.",
+        "Clasp the hands behind the back and turn the head to look over the right shoulder."
+      ],
+      "hold": "3 to 5 breaths each side.",
+      "breath": "Breathe out to turn.",
+      "out": "Release the bind, untwist and change sides.",
+      "ben": [
+        "Strong twist for the spine and abdomen",
+        "Stretches ankles and shoulders",
+        "Improves digestion"
+      ],
+      "care": [
+        "Avoid with knee, ankle or back injury"
+      ],
+      "easy": "Twist in the squat without binding, heels on a rolled mat.",
+      "drishti": "Over the shoulder",
+      "ref": ""
+    },
+    {
+      "id": "gomukhasana",
+      "sk": "Gomukhāsana",
+      "dev": "गोमुखासन",
+      "en": "Cow-face pose",
+      "cat": "Seated",
+      "lvl": "Beginner",
+      "mean": "go = cow, mukha = face",
+      "intro": "The stacked knees and the elbows look like the face of a cow. It opens the shoulders and hips at the same time.",
+      "steps": [
+        "Sit and bend the left leg so the left heel is beside the right hip.",
+        "Cross the right leg over so the right knee rests on the left knee and the heel is beside the left hip.",
+        "Raise the right arm, bend the elbow and drop the hand down the back.",
+        "Take the left arm behind from below and clasp the fingers of both hands.",
+        "Keep the spine upright and the head back against the top arm."
+      ],
+      "hold": "5 to 10 breaths each side.",
+      "breath": "Steady breathing; breathe deeply into the chest.",
+      "out": "Release the hands and legs; change sides.",
+      "ben": [
+        "Opens the shoulders and chest; helps breathing",
+        "Stretches the hips, thighs and ankles",
+        "Relieves stiffness in the neck and shoulders"
+      ],
+      "care": [
+        "Avoid with shoulder or knee injury",
+        "Do not force the hands to meet"
+      ],
+      "easy": "Hold a cloth between the hands.",
+      "drishti": "Ahead or eyes closed",
+      "ref": "hyp 1.22"
+    },
+    {
+      "id": "baddha-konasana",
+      "sk": "Baddha Koṇāsana (Bhadrāsana)",
+      "dev": "बद्ध कोणासन (भद्रासन)",
+      "en": "Bound angle or butterfly pose",
+      "cat": "Seated",
+      "lvl": "Beginner",
+      "mean": "baddha = bound, koṇa = angle; bhadra = auspicious, gracious",
+      "intro": "The soles together and the knees falling out like wings. Called Bhadrāsana in the Haṭha texts, it is a favourite for the hips and the pelvic organs.",
+      "steps": [
+        "Sit with the legs forward, then bend the knees and join the soles of the feet.",
+        "Draw the heels close to the body and hold the feet with both hands.",
+        "Sit tall and let the knees drop towards the floor.",
+        "You may gently move the knees up and down like butterfly wings, then hold still."
+      ],
+      "hold": "30 seconds to 2 minutes.",
+      "breath": "Natural breathing.",
+      "out": "Stretch the legs out and shake them gently.",
+      "ben": [
+        "Opens the hips and inner thighs",
+        "Supports pelvic health and menstrual comfort",
+        "Good preparation for meditative seats"
+      ],
+      "care": [
+        "Sit on a cushion if the back rounds",
+        "Avoid with groin or knee injury"
+      ],
+      "easy": "Sit against a wall with the feet further away.",
+      "drishti": "Nāsāgra (nose)",
+      "ref": "hyp 1.55"
+    },
+    {
+      "id": "akarna-dhanurasana",
+      "sk": "Ākarṇa Dhanurāsana",
+      "dev": "आकर्ण धनुरासन",
+      "en": "Archer pose",
+      "cat": "Seated",
+      "lvl": "Advanced",
+      "mean": "ā-karṇa = up to the ear, dhanus = bow",
+      "intro": "Like an archer drawing a bow to the ear, one foot is pulled up towards the ear while the other hand holds the extended foot.",
+      "steps": [
+        "Sit with the legs forward and hold the right big toe with the left hand.",
+        "Hold the left big toe with the right hand.",
+        "Breathing in, bend the left knee and pull the left foot up towards the left ear.",
+        "Keep the right leg straight on the floor and the spine upright."
+      ],
+      "hold": "3 to 5 breaths each side.",
+      "breath": "Breathe in while drawing the bow.",
+      "out": "Lower the foot slowly and change sides.",
+      "ben": [
+        "Opens the hips and shoulders",
+        "Strengthens the arms",
+        "Improves coordination and concentration"
+      ],
+      "care": [
+        "Avoid with hip, knee or shoulder injury",
+        "Do not jerk the foot towards the ear"
+      ],
+      "easy": "Lift the foot only to chest level.",
+      "drishti": "Pādāgra (toes of the straight leg)",
+      "ref": "hyp 1.27"
+    },
+    {
+      "id": "simhasana",
+      "sk": "Siṁhāsana",
+      "dev": "सिंहासन",
+      "en": "Lion pose",
+      "cat": "Seated",
+      "lvl": "Beginner",
+      "mean": "siṁha = lion",
+      "intro": "A playful but powerful pose. With the tongue out, the eyes up and a roaring breath, it releases tension from the face, throat and chest.",
+      "steps": [
+        "Kneel in Vajrāsana with the knees apart and place the palms on the floor between the knees, fingers pointing back.",
+        "Lean forward, straighten the arms and lift the chest.",
+        "Breathe in through the nose.",
+        "Breathing out, open the mouth wide, stretch the tongue out and down, look up at the eyebrow centre and make a long \"haaa\" sound."
+      ],
+      "hold": "3 to 5 rounds.",
+      "breath": "Breathe in through the nose, roar out through the mouth.",
+      "out": "Close the mouth, sit back on the heels and relax the face.",
+      "ben": [
+        "Relieves tension in the face, jaw and throat",
+        "Good for the voice and for sore throat",
+        "Builds confidence; children love it"
+      ],
+      "care": [
+        "Pad the knees if needed"
+      ],
+      "easy": "Do it sitting on a chair, hands on the knees.",
+      "drishti": "Bhrūmadhya (eyebrow centre)",
+      "ref": "hyp 1.52"
+    },
+    {
+      "id": "eka-pada-shirshasana",
+      "sk": "Eka Pāda Śīrṣāsana",
+      "dev": "एकपाद शीर्षासन",
+      "en": "Foot-behind-the-head pose",
+      "cat": "Seated",
+      "lvl": "Advanced",
+      "mean": "eka = one, pāda = foot, śīrṣa = head",
+      "intro": "An advanced hip opener in which one leg is placed behind the head while the palms join in front of the chest. Only after long preparation.",
+      "steps": [
+        "Sit with the legs forward. Hold the right leg with both hands and cradle it, rocking it gently.",
+        "Lift the right foot and work it, little by little, behind the head and neck.",
+        "Keep the left leg straight on the floor and the head pressing back against the leg.",
+        "Join the palms in front of the chest."
+      ],
+      "hold": "3 to 5 breaths each side.",
+      "breath": "Slow, calm breathing.",
+      "out": "Release the leg very slowly with the hands and change sides.",
+      "ben": [
+        "Deep opening of the hips and hamstrings",
+        "Strengthens the neck and back",
+        "Builds patience and steadiness"
+      ],
+      "care": [
+        "Only with a teacher, after years of hip work",
+        "Avoid with neck, back, hip or knee injury"
+      ],
+      "easy": "Cradle the leg (Hindolāsana) in front of the chest.",
+      "drishti": "Nāsāgra (nose)",
+      "ref": ""
+    },
+    {
+      "id": "parighasana",
+      "sk": "Parighāsana",
+      "dev": "परिघासन",
+      "en": "Gate pose",
+      "cat": "Seated",
+      "lvl": "Beginner",
+      "mean": "parigha = the beam that bars a gate",
+      "intro": "A kneeling side stretch that opens the ribs and lungs. The body becomes a bar across the gate.",
+      "steps": [
+        "Kneel on the right knee and stretch the left leg out to the side, foot on the floor.",
+        "Raise the arms to shoulder level.",
+        "Breathing out, bend to the left and let the left hand slide down the left leg.",
+        "Take the right arm over the ear and join the palms if possible."
+      ],
+      "hold": "5 breaths each side.",
+      "breath": "Breathe into the open side of the ribs.",
+      "out": "Breathing in, come up and change sides.",
+      "ben": [
+        "Stretches the side body and the intercostal muscles",
+        "Improves breathing",
+        "Tones the waist and abdominal organs"
+      ],
+      "care": [
+        "Pad the knee; avoid with knee injury"
+      ],
+      "easy": "Keep the top hand on the waist.",
+      "drishti": "Upwards or ahead",
+      "ref": ""
+    },
+    {
+      "id": "padmasana",
+      "sk": "Padmāsana",
+      "dev": "पद्मासन",
+      "en": "Lotus pose",
+      "cat": "Meditative",
+      "lvl": "Intermediate",
+      "mean": "padma = lotus",
+      "intro": "The best-known seat for meditation and prāṇāyāma. The crossed legs lock the base so the spine can rise without effort, like a lotus above the water.",
+      "steps": [
+        "Sit with the legs stretched forward.",
+        "Bend the right knee and place the right foot on the left thigh, heel near the navel.",
+        "Bend the left knee and place the left foot on the right thigh.",
+        "Keep both knees on the floor, spine upright, head and neck in line.",
+        "Rest the hands on the knees in Jñāna or Cin mudrā and close the eyes."
+      ],
+      "hold": "1 to 10 minutes; build slowly.",
+      "breath": "Natural, slow breathing; attention on the breath.",
+      "out": "Release the legs one at a time, stretch them out and shake them loosely.",
+      "ben": [
+        "Keeps the spine erect for meditation and prāṇāyāma",
+        "Calms the mind and steadies attention",
+        "Opens hips, knees and ankles"
+      ],
+      "care": [
+        "Never force the knees; pain in the knee means come out",
+        "Avoid with knee or ankle injury, sciatica or varicose veins"
+      ],
+      "easy": "Ardha Padmāsana (one foot on the thigh) or Sukhāsana.",
+      "drishti": "Nāsāgra (nose) or eyes closed",
+      "ref": "hyp 1.46"
+    },
+    {
+      "id": "dhyana",
+      "sk": "Dhyāna in Padmāsana",
+      "dev": "ध्यान",
+      "en": "Meditation seat with Cin mudrā",
+      "cat": "Meditative",
+      "lvl": "Beginner",
+      "mean": "dhyāna = meditation, unbroken flow of attention",
+      "intro": "Sitting still in a cross-legged seat with the hands in Cin mudrā, the body settles and the attention turns inwards. This is the posture for Om chanting, Cyclic Meditation and silent sitting.",
+      "steps": [
+        "Sit in Padmāsana, Ardha Padmāsana or Sukhāsana on a folded blanket.",
+        "Join the tip of the index finger and thumb (Cin mudrā); rest the hands on the knees, palms up.",
+        "Lengthen the spine, relax the shoulders and soften the face.",
+        "Close the eyes and watch the breath, or chant Om silently."
+      ],
+      "hold": "5 to 20 minutes.",
+      "breath": "Let the breath become slow and quiet by itself.",
+      "out": "Rub the palms, place them over the eyes, open the eyes slowly and release the legs.",
+      "ben": [
+        "Reduces stress and anxiety",
+        "Improves attention and emotional balance",
+        "Prepares body and mind for deeper practice"
+      ],
+      "care": [
+        "Use a cushion or a chair if the knees or back hurt"
+      ],
+      "easy": "Sit on a chair with the feet flat and the spine upright.",
+      "drishti": "Eyes closed, attention at the eyebrow centre",
+      "ref": ""
+    },
+    {
+      "id": "baddha-padmasana",
+      "sk": "Baddha Padmāsana",
+      "dev": "बद्ध पद्मासन",
+      "en": "Bound lotus pose",
+      "cat": "Meditative",
+      "lvl": "Advanced",
+      "mean": "baddha = bound, padma = lotus",
+      "intro": "Lotus with the arms crossed behind the back to hold the big toes. The bind opens the chest and draws the shoulders back.",
+      "steps": [
+        "Sit in Padmāsana with the feet high on the thighs.",
+        "Breathing out, take the right arm behind the back and catch the right big toe.",
+        "Take the left arm behind and catch the left big toe.",
+        "Lift the chest, draw the shoulders back and keep the head straight."
+      ],
+      "hold": "5 to 10 breaths.",
+      "breath": "Smooth breathing through the nose.",
+      "out": "Release the arms one at a time, then the legs.",
+      "ben": [
+        "Opens the chest and shoulders",
+        "Corrects rounded shoulders",
+        "Deepens the hip opening of lotus"
+      ],
+      "care": [
+        "Only for those who sit comfortably in Padmāsana",
+        "Avoid with knee or shoulder injury"
+      ],
+      "easy": "Padmāsana with the hands holding the elbows behind the back.",
+      "drishti": "Nāsāgra (nose)",
+      "ref": "hyp 1.46"
+    },
+    {
+      "id": "vajrasana",
+      "sk": "Vajrāsana",
+      "dev": "वज्रासन",
+      "en": "Thunderbolt pose",
+      "cat": "Meditative",
+      "lvl": "Beginner",
+      "mean": "vajra = thunderbolt, diamond, firm",
+      "intro": "The kneeling seat. It is the one pose that can be done right after meals, and it is the starting position for many seated practices.",
+      "steps": [
+        "Kneel with the knees together and the tops of the feet on the floor.",
+        "Separate the heels slightly and sit between them, big toes touching.",
+        "Rest the palms on the thighs and keep the spine upright.",
+        "Relax the shoulders and close the eyes."
+      ],
+      "hold": "1 to 10 minutes; up to 10 minutes after meals.",
+      "breath": "Natural breathing.",
+      "out": "Lean forward, come onto the knees and stretch the legs out one by one.",
+      "ben": [
+        "Aids digestion; can be done after food",
+        "Steady seat for prāṇāyāma and meditation",
+        "Strengthens the pelvic floor and stretches the ankles and knees"
+      ],
+      "care": [
+        "Place a cushion under the buttocks with knee or ankle stiffness",
+        "Avoid with acute knee injury"
+      ],
+      "easy": "Sit on a folded blanket placed between the heels.",
+      "drishti": "Eyes closed or nose",
+      "ref": "gheranda 2.12"
+    },
+    {
+      "id": "nadi-shuddhi",
+      "sk": "Nāḍī Śuddhi Prāṇāyāma",
+      "dev": "नाडी शुद्धि प्राणायाम",
+      "en": "Alternate-nostril breathing",
+      "cat": "Prāṇāyāma",
+      "lvl": "Beginner",
+      "mean": "nāḍī = energy channel, śuddhi = purification",
+      "intro": "The balancing breath of yoga, done in a steady seat with Nāsikā mudrā. Breathing through one nostril at a time calms and balances the nervous system.",
+      "steps": [
+        "Sit in Padmāsana or any steady seat, spine upright.",
+        "Raise the right hand in Nāsikā mudrā: index and middle fingers folded, thumb for the right nostril, ring finger for the left.",
+        "Close the right nostril and breathe in slowly through the left.",
+        "Close the left, open the right and breathe out through the right.",
+        "Breathe in through the right, close it, and breathe out through the left. That is one round."
+      ],
+      "hold": "9 rounds to start; build to 5 to 10 minutes.",
+      "breath": "In and out of equal length (for example 4 counts in, 4 counts out); later out twice as long as in.",
+      "out": "Lower the hand, breathe naturally for a minute and notice the effect.",
+      "ben": [
+        "Balances the left and right nostril breath and the nervous system",
+        "Reduces anxiety and helps sleep",
+        "Prepares the mind for meditation"
+      ],
+      "care": [
+        "Never strain or hold the breath as a beginner",
+        "Practise on an empty stomach"
+      ],
+      "easy": "Use slow equal breaths without counting.",
+      "drishti": "Eyes closed",
+      "ref": "hyp 2.7"
+    },
+    {
+      "id": "naukasana",
+      "sk": "Naukāsana (Nāvāsana)",
+      "dev": "नौकासन",
+      "en": "Boat pose",
+      "cat": "Core",
+      "lvl": "Beginner",
+      "mean": "naukā / nāva = boat",
+      "intro": "Balanced on the sitting bones with the legs and arms raised, the body takes the shape of a boat. A key pose for the abdominal muscles.",
+      "steps": [
+        "Sit with the knees bent and feet on the floor.",
+        "Lean back slightly and lift the feet; balance on the sitting bones.",
+        "Straighten the legs so the toes are at eye level.",
+        "Stretch the arms forward, parallel to the floor, palms facing each other.",
+        "Keep the chest lifted and the spine long."
+      ],
+      "hold": "10 to 30 seconds, 2 or 3 rounds.",
+      "breath": "Normal breathing; do not hold the breath.",
+      "out": "Breathing out, lower the legs and rest.",
+      "ben": [
+        "Strengthens the abdomen, hip flexors and back",
+        "Improves digestion",
+        "Builds balance and willpower"
+      ],
+      "care": [
+        "Avoid with lower-back injury, hernia, recent abdominal surgery and in pregnancy",
+        "Bend the knees if the back rounds"
+      ],
+      "easy": "Keep the knees bent, shins parallel to the floor.",
+      "drishti": "Pādāgra (toes)",
+      "ref": ""
+    },
+    {
+      "id": "ubhaya-padangusthasana",
+      "sk": "Ubhaya Pādāṅguṣṭhāsana",
+      "dev": "उभय पादाङ्गुष्ठासन",
+      "en": "Both big-toes balance",
+      "cat": "Core",
+      "lvl": "Intermediate",
+      "mean": "ubhaya = both, pādāṅguṣṭha = big toe",
+      "intro": "A balance on the sitting bones with both legs lifted and the big toes held. It joins core strength with a deep hamstring stretch.",
+      "steps": [
+        "Sit with the knees bent and hold both big toes with the first two fingers.",
+        "Lean back and balance on the sitting bones.",
+        "Straighten both legs up, holding the toes.",
+        "Lift the chest and draw the face towards the knees."
+      ],
+      "hold": "5 breaths.",
+      "breath": "Steady breathing.",
+      "out": "Bend the knees, release the toes and lower the feet.",
+      "ben": [
+        "Strengthens the abdomen and back",
+        "Stretches the hamstrings",
+        "Improves balance and concentration"
+      ],
+      "care": [
+        "Avoid with lower-back injury, hernia or in pregnancy"
+      ],
+      "easy": "Hold behind the knees with the legs bent.",
+      "drishti": "Pādāgra (toes)",
+      "ref": ""
+    },
+    {
+      "id": "ardha-pavanamuktasana",
+      "sk": "Ardha Pavanamuktāsana",
+      "dev": "अर्ध पवनमुक्तासन",
+      "en": "Half wind-relieving pose",
+      "cat": "Supine",
+      "lvl": "Beginner",
+      "mean": "ardha = half, pavana = wind, mukta = released",
+      "intro": "Lying on the back, one knee is hugged to the chest. A gentle pose for the lower back and digestion.",
+      "steps": [
+        "Lie on the back with the legs straight.",
+        "Bend the right knee and clasp the hands around the shin.",
+        "Breathing out, draw the knee towards the chest.",
+        "If comfortable, lift the head and bring the nose towards the knee."
+      ],
+      "hold": "5 to 10 breaths each side.",
+      "breath": "Breathe out while drawing in.",
+      "out": "Lower the head, release the leg and change sides.",
+      "ben": [
+        "Releases gas and helps constipation",
+        "Relaxes the lower back",
+        "Stretches the hips and buttocks"
+      ],
+      "care": [
+        "Keep the head down with neck problems",
+        "Avoid after abdominal surgery or in late pregnancy"
+      ],
+      "easy": "Keep the head on the floor.",
+      "drishti": "Knee or eyes closed",
+      "ref": ""
+    },
+    {
+      "id": "pavanamuktasana",
+      "sk": "Pavanamuktāsana",
+      "dev": "पवनमुक्तासन",
+      "en": "Wind-relieving pose",
+      "cat": "Supine",
+      "lvl": "Beginner",
+      "mean": "pavana = wind, mukta = released",
+      "intro": "Both knees are hugged to the chest and the head lifts towards the knees. A favourite pose for digestion and the lower back.",
+      "steps": [
+        "Lie on the back. Bend both knees and clasp the hands around the shins.",
+        "Breathing out, draw the thighs to the abdomen.",
+        "Lift the head and bring the nose or chin towards the knees.",
+        "Hold, then lower the head while breathing in."
+      ],
+      "hold": "5 to 10 breaths; you can rock gently side to side.",
+      "breath": "Breathe out while compressing.",
+      "out": "Lower the head, release the legs and straighten them.",
+      "ben": [
+        "Relieves gas, bloating and constipation",
+        "Massages the lower back",
+        "Strengthens the abdomen"
+      ],
+      "care": [
+        "Avoid with hernia, slipped disc, neck problems or in pregnancy"
+      ],
+      "easy": "Keep the head down.",
+      "drishti": "Knees",
+      "ref": ""
+    },
+    {
+      "id": "yoganidrasana",
+      "sk": "Yoganidrāsana",
+      "dev": "योगनिद्रासन",
+      "en": "Yogic sleep pose",
+      "cat": "Supine",
+      "lvl": "Advanced",
+      "mean": "yoga-nidrā = yogic sleep",
+      "intro": "An advanced pose in which both feet are crossed behind the head while lying on the back; the arms bind around the legs. It turns the body into a sealed ball.",
+      "steps": [
+        "Lie on the back and bring the knees to the chest.",
+        "Hold one foot and take it behind the head, then the other foot, crossing the ankles behind the head.",
+        "Take the arms around the thighs and clasp the hands behind the back.",
+        "Rest the head on the crossed feet and breathe quietly."
+      ],
+      "hold": "3 to 10 breaths.",
+      "breath": "Slow, quiet breathing.",
+      "out": "Release the hands, then the feet one at a time, and rest in Śavāsana.",
+      "ben": [
+        "Deep opening of the hips and back",
+        "Massages the abdominal organs",
+        "Leads to deep inner quiet"
+      ],
+      "care": [
+        "Only under the guidance of an experienced teacher",
+        "Avoid with neck, spine, hip or knee injury"
+      ],
+      "easy": "Pavanamuktāsana or Happy-baby (holding the feet).",
+      "drishti": "Eyes closed",
+      "ref": ""
+    },
+    {
+      "id": "anantasana",
+      "sk": "Anantāsana",
+      "dev": "अनन्तासन",
+      "en": "Side-reclining leg raise (Viṣṇu’s couch)",
+      "cat": "Supine",
+      "lvl": "Intermediate",
+      "mean": "Ananta = the endless serpent on which Viṣṇu rests",
+      "intro": "Lying on one side, head resting on the hand, the top leg is raised and held at the big toe, like Viṣṇu resting on the serpent Ananta.",
+      "steps": [
+        "Lie on the left side in one straight line, head resting on the left hand.",
+        "Bend the right knee and catch the right big toe with the right hand.",
+        "Breathing in, straighten the right leg up towards the ceiling.",
+        "Balance on the side without rolling forward or back."
+      ],
+      "hold": "5 breaths each side.",
+      "breath": "Steady breathing.",
+      "out": "Bend the knee, lower the leg and change sides.",
+      "ben": [
+        "Stretches the hamstrings and inner thighs",
+        "Tones the side waist",
+        "Improves balance"
+      ],
+      "care": [
+        "Avoid with hip injury or sciatica"
+      ],
+      "easy": "Use a strap around the raised foot.",
+      "drishti": "Raised toes",
+      "ref": ""
+    },
+    {
+      "id": "adho-mukha-svanasana",
+      "sk": "Adho Mukha Śvānāsana (Parvatāsana)",
+      "dev": "अधोमुख श्वानासन (पर्वतासन)",
+      "en": "Downward-facing dog or mountain pose",
+      "cat": "Inversions",
+      "lvl": "Beginner",
+      "mean": "adho mukha = face down, śvāna = dog; parvata = mountain",
+      "intro": "The fifth and eighth position of Sūrya Namaskāra. An inverted V that lengthens the spine and strengthens the arms.",
+      "steps": [
+        "Come onto the hands and knees, hands shoulder-width apart, knees under the hips.",
+        "Tuck the toes and, breathing out, lift the hips up and back.",
+        "Straighten the legs as far as possible and press the heels towards the floor.",
+        "Press the floor away with the hands, head between the arms, neck relaxed."
+      ],
+      "hold": "5 to 10 breaths.",
+      "breath": "Steady breathing.",
+      "out": "Bend the knees and come down to the hands and knees, or rest in Śaśāṅkāsana.",
+      "ben": [
+        "Stretches hamstrings, calves and spine",
+        "Strengthens arms and shoulders",
+        "Refreshes the brain; relieves fatigue"
+      ],
+      "care": [
+        "Avoid with uncontrolled high blood pressure, glaucoma, late pregnancy or wrist injury"
+      ],
+      "easy": "Keep the knees bent and the heels high.",
+      "drishti": "Nābhi (navel) or between the feet",
+      "ref": ""
+    },
+    {
+      "id": "sarvangasana",
+      "sk": "Sarvāṅgāsana",
+      "dev": "सर्वाङ्गासन",
+      "en": "Shoulder stand",
+      "cat": "Inversions",
+      "lvl": "Intermediate",
+      "mean": "sarva = all, aṅga = limb: the pose that benefits the whole body",
+      "intro": "Often called the queen of āsanas. The body is raised straight up on the shoulders, chin pressing into the chest.",
+      "steps": [
+        "Lie on the back with the arms by the sides.",
+        "Breathing in, raise the legs to 90°, then lift the hips and back, supporting the back with the hands.",
+        "Bring the body up as straight as possible, chin pressed against the chest.",
+        "Keep the legs together and the toes pointed; relax the face."
+      ],
+      "hold": "30 seconds to 3 minutes; build slowly.",
+      "breath": "Slow abdominal breathing.",
+      "out": "Lower the back slowly with the hands, then the legs; rest and follow with Matsyāsana.",
+      "ben": [
+        "Improves circulation to the brain and thyroid region",
+        "Rests the legs; helps varicose veins",
+        "Calms the nerves"
+      ],
+      "care": [
+        "Avoid with high blood pressure, heart disease, glaucoma, neck problems, during menstruation and in pregnancy",
+        "Use a folded blanket under the shoulders"
+      ],
+      "easy": "Viparīta Karaṇī: legs up, hips supported, body at an angle.",
+      "drishti": "Toes or nāsāgra",
+      "ref": "hyp 3.78"
+    },
+    {
+      "id": "urdhva-padmasana",
+      "sk": "Ūrdhva Padmāsana in Sarvāṅgāsana",
+      "dev": "ऊर्ध्व पद्मासन",
+      "en": "Upward lotus in shoulder stand",
+      "cat": "Inversions",
+      "lvl": "Advanced",
+      "mean": "ūrdhva = upward, padma = lotus",
+      "intro": "From shoulder stand the legs are folded into lotus and balanced on the hands. An advanced combination of inversion and hip opening.",
+      "steps": [
+        "Come into Sarvāṅgāsana.",
+        "Fold the right foot onto the left thigh and then the left foot onto the right thigh (lotus).",
+        "Bring the knees forward and support them with the hands, arms straight.",
+        "Balance on the shoulders and back of the head."
+      ],
+      "hold": "5 to 10 breaths.",
+      "breath": "Slow breathing.",
+      "out": "Return the hands to the back, release the lotus and lower slowly.",
+      "ben": [
+        "Combines the benefits of inversion and lotus",
+        "Strengthens the neck and back",
+        "Builds balance and concentration"
+      ],
+      "care": [
+        "Only for those comfortable in both Sarvāṅgāsana and Padmāsana",
+        "Avoid with neck, knee or blood pressure problems"
+      ],
+      "easy": "Sarvāṅgāsana with the legs crossed simply.",
+      "drishti": "Nose",
+      "ref": ""
+    },
+    {
+      "id": "pindasana",
+      "sk": "Piṇḍāsana in Sarvāṅgāsana",
+      "dev": "पिण्डासन",
+      "en": "Embryo in shoulder stand",
+      "cat": "Inversions",
+      "lvl": "Advanced",
+      "mean": "piṇḍa = embryo, ball",
+      "intro": "From shoulder stand the knees fold down towards the head and the arms wrap around them, the body becoming small like an embryo.",
+      "steps": [
+        "Come into Sarvāṅgāsana or Halāsana.",
+        "Bend the knees and bring them down beside the ears or towards the forehead.",
+        "Wrap the arms around the thighs and hold.",
+        "Breathe slowly in the folded position."
+      ],
+      "hold": "5 to 10 breaths.",
+      "breath": "Slow breathing into the back.",
+      "out": "Release the arms, support the back and roll down slowly.",
+      "ben": [
+        "Stretches the whole back and neck",
+        "Massages the abdominal organs",
+        "Calms the mind"
+      ],
+      "care": [
+        "Avoid with neck injury, high blood pressure, glaucoma or in pregnancy"
+      ],
+      "easy": "Pavanamuktāsana lying on the back.",
+      "drishti": "Eyes closed",
+      "ref": ""
+    },
+    {
+      "id": "shirshasana",
+      "sk": "Śīrṣāsana",
+      "dev": "शीर्षासन",
+      "en": "Headstand",
+      "cat": "Inversions",
+      "lvl": "Advanced",
+      "mean": "śīrṣa = head",
+      "intro": "The king of āsanas. The body is balanced upside down on the forearms and the crown of the head, legs straight up.",
+      "steps": [
+        "Kneel and interlace the fingers; place the forearms on the floor, elbows shoulder-width apart.",
+        "Place the crown of the head on the floor, back of the head against the clasped hands.",
+        "Lift the knees and walk the feet towards the face.",
+        "Lift the feet off the floor with bent knees, find balance, then straighten the legs up.",
+        "Keep most of the weight on the forearms, not the neck."
+      ],
+      "hold": "10 seconds to start; slowly up to 3 to 5 minutes.",
+      "breath": "Slow, normal breathing.",
+      "out": "Bend the knees, lower the feet slowly and rest in Śaśāṅkāsana for a minute.",
+      "ben": [
+        "Increases blood flow to the brain",
+        "Strengthens shoulders, arms and core",
+        "Builds balance, focus and confidence"
+      ],
+      "care": [
+        "Learn with a teacher and a wall",
+        "Avoid with high blood pressure, heart disease, glaucoma, neck problems, during menstruation and in pregnancy"
+      ],
+      "easy": "Half headstand with the feet on the floor, or Śaśāṅkāsana.",
+      "drishti": "Nāsāgra (nose)",
+      "ref": ""
+    },
+    {
+      "id": "chaturanga-dandasana",
+      "sk": "Caturaṅga Daṇḍāsana",
+      "dev": "चतुरङ्ग दण्डासन",
+      "en": "Four-limbed staff pose",
+      "cat": "Arm balances",
+      "lvl": "Intermediate",
+      "mean": "catur = four, aṅga = limb, daṇḍa = staff",
+      "intro": "A low plank. The body is held straight like a staff on the hands and toes, close to the floor.",
+      "steps": [
+        "From plank, with the hands under the shoulders, breathe out.",
+        "Bend the elbows straight back, close to the ribs, and lower the body until the upper arms are parallel to the floor.",
+        "Keep the body in one straight line from head to heels.",
+        "Look slightly ahead."
+      ],
+      "hold": "2 to 5 breaths.",
+      "breath": "Breathe out while lowering.",
+      "out": "Lower to the floor, or press into Bhujaṅgāsana or Adho Mukha Śvānāsana.",
+      "ben": [
+        "Strengthens arms, wrists, shoulders and core",
+        "Builds endurance for flowing practice",
+        "Improves posture"
+      ],
+      "care": [
+        "Avoid with wrist or shoulder injury",
+        "Lower the knees to the floor if the hips sag"
+      ],
+      "easy": "Knees down (half caturaṅga).",
+      "drishti": "Nāsāgra (nose)",
+      "ref": ""
+    },
+    {
+      "id": "mayurasana",
+      "sk": "Mayūrāsana",
+      "dev": "मयूरासन",
+      "en": "Peacock pose",
+      "cat": "Arm balances",
+      "lvl": "Advanced",
+      "mean": "mayūra = peacock",
+      "intro": "A classical Haṭha pose: the body is balanced horizontally on the hands with the elbows pressing into the abdomen. The texts say it digests even poison.",
+      "steps": [
+        "Kneel with the knees apart and place the palms on the floor, fingers pointing back towards the feet.",
+        "Bring the elbows together and press them into the abdomen near the navel.",
+        "Stretch the legs back and lean forward until the feet lift.",
+        "Hold the body straight and parallel to the floor."
+      ],
+      "hold": "5 to 10 seconds; build up slowly.",
+      "breath": "Hold the breath lightly while lifting, then breathe normally.",
+      "out": "Lower the feet to the floor and the knees, then release the hands.",
+      "ben": [
+        "Strong massage of the abdominal organs; aids digestion",
+        "Strengthens the wrists, forearms and back",
+        "Builds willpower"
+      ],
+      "care": [
+        "Avoid with high blood pressure, heart disease, hernia, ulcers and in pregnancy",
+        "Warm up the wrists well"
+      ],
+      "easy": "Keep the toes on the floor (half Mayūrāsana).",
+      "drishti": "Ahead",
+      "ref": "hyp 1.32"
+    },
+    {
+      "id": "bhujapidasana",
+      "sk": "Bhujapīḍāsana",
+      "dev": "भुजपीडासन",
+      "en": "Shoulder-pressing pose",
+      "cat": "Arm balances",
+      "lvl": "Advanced",
+      "mean": "bhuja = arm, shoulder, pīḍā = pressure",
+      "intro": "The legs rest on the upper arms with the ankles crossed, and the whole body is lifted on the hands.",
+      "steps": [
+        "Squat with the feet a little apart. Lean forward and bring the shoulders behind the knees.",
+        "Place the palms on the floor behind the heels.",
+        "Sit the thighs on the upper arms, lean back slightly and lift the feet.",
+        "Cross the ankles and balance on the hands."
+      ],
+      "hold": "3 to 5 breaths.",
+      "breath": "Steady breathing.",
+      "out": "Uncross the ankles and lower the feet to the floor.",
+      "ben": [
+        "Strengthens wrists, arms and core",
+        "Improves balance and coordination",
+        "Tones the abdominal muscles"
+      ],
+      "care": [
+        "Avoid with wrist, elbow or shoulder injury"
+      ],
+      "easy": "Lift one foot at a time.",
+      "drishti": "Nāsāgra (nose)",
+      "ref": ""
+    },
+    {
+      "id": "uddiyana-bandha",
+      "sk": "Uḍḍīyāna Bandha",
+      "dev": "उड्डीयान बन्ध",
+      "en": "Abdominal lift",
+      "cat": "Bandha & Kriyā",
+      "lvl": "Intermediate",
+      "mean": "uḍḍīyāna = flying up, bandha = lock",
+      "intro": "After breathing out completely, the abdomen is drawn in and up under the ribs. The Haṭha texts call it the lion that defeats the elephant of death.",
+      "steps": [
+        "Stand with the feet apart, knees slightly bent, hands on the thighs.",
+        "Breathe in deeply, then breathe out completely through the mouth.",
+        "Holding the breath out, make a false in-breath by expanding the ribs, so the abdomen is sucked in and up.",
+        "Hold the lock comfortably, chin lowered."
+      ],
+      "hold": "5 to 15 seconds, 3 rounds.",
+      "breath": "Done only with the breath held out.",
+      "out": "Release the abdomen first, then breathe in slowly. Rest between rounds.",
+      "ben": [
+        "Massages the abdominal organs and improves digestion",
+        "Strengthens the diaphragm",
+        "Preparation for Nauli"
+      ],
+      "care": [
+        "Only on an empty stomach",
+        "Avoid with high blood pressure, heart disease, ulcers, hernia, during menstruation and in pregnancy"
+      ],
+      "easy": "Practise the out-breath and abdominal drawing-in without holding.",
+      "drishti": "Eyes on the abdomen or closed",
+      "ref": "hyp 3.55"
+    },
+    {
+      "id": "tadasana",
+      "sk": "Tāḍāsana (Samasthiti)",
+      "dev": "ताडासन",
+      "en": "Mountain / Palm-Tree Pose",
+      "cat": "Standing",
+      "lvl": "Beginner",
+      "mean": "tāḍa = palm tree or mountain",
+      "intro": "The foundational upright posture of standing practice: feet rooted evenly, spine elongated upward and breath calm.",
+      "steps": [
+        "Stand erect with feet together or hip-width apart, weight balanced evenly across soles.",
+        "Interlock or raise the arms overhead with palms lifted towards the ceiling.",
+        "Lift softly onto the crown, lengthen the waist and soften the gaze ahead.",
+        "Hold steadily while breathing smoothly through the nose."
+      ],
+      "hold": "5 to 10 slow breaths.",
+      "breath": "Inhale while stretching up; breathe evenly while holding.",
+      "out": "Breathe out and lower the arms smoothly to the sides.",
+      "ben": [
+        "Improves postural alignment and spinal length",
+        "Builds calm upright balance",
+        "Prepares body and mind for standing sequences"
+      ],
+      "care": [
+        "Keep knees unlocked and shoulders relaxed away from ears"
+      ],
+      "easy": "Keep the feet slightly apart or rest hands at the sides (Samasthiti).",
+      "drishti": "Bhrūmadhya or steady gaze ahead",
+      "ref": ""
+    },
+    {
+      "id": "vrikshasana",
+      "sk": "Vṛkṣāsana",
+      "dev": "वृक्षासन",
+      "en": "Tree Pose",
+      "cat": "Balancing",
+      "lvl": "Beginner",
+      "mean": "vṛkṣa = tree",
+      "intro": "A classic single-leg balancing posture from the Gheraṇḍa Saṁhitā that steadies focus, ankles and posture.",
+      "steps": [
+        "Stand tall in Samasthiti and shift weight cleanly onto the left foot.",
+        "Bend the right knee and place the right sole high on the inner left thigh (never on the knee joint).",
+        "Bring palms together in namaskāra or raise joined hands overhead.",
+        "Fix the gaze on one unmoving point ahead and repeat on the other side."
+      ],
+      "hold": "5 to 10 breaths each side.",
+      "breath": "Calm, continuous nasal breathing.",
+      "out": "Lower the arms and foot softly on an exhalation.",
+      "ben": [
+        "Strengthens ankles, calves and standing-leg stability",
+        "Trains concentration (dhāraṇā) and coordination",
+        "Gently opens the hip joint"
+      ],
+      "care": [
+        "Never press the lifted foot against the side of the knee joint",
+        "Keep a wall nearby if balance is unsteady"
+      ],
+      "easy": "Place the foot lower on the calf or ankle with toes touching the mat.",
+      "drishti": "Steady point straight ahead",
+      "ref": "gheranda 2.36"
+    },
+    {
+      "id": "ardha-chakrasana",
+      "sk": "Ardha Cakrāsana",
+      "dev": "अर्धचक्रासन",
+      "en": "Half-Wheel Standing Backbend",
+      "cat": "Backbends",
+      "lvl": "Beginner",
+      "mean": "ardha = half, cakra = wheel",
+      "intro": "A gentle standing backward arch taught in S-VYASA loosening sequences to counter forward slouching and open the chest.",
+      "steps": [
+        "Stand with feet hip-width apart and support the lower back with both palms, fingers pointing down or inward.",
+        "Breathe in, lift the chest upward and gently drop the head back without compressing the neck.",
+        "Push the hips slightly forward while leaning backward within a comfortable range.",
+        "Keep knees straight and breath natural while holding."
+      ],
+      "hold": "10 to 20 seconds.",
+      "breath": "Inhale while arching back; breathe normally in the pose.",
+      "out": "Breathe in to rise smoothly upright and relax arms.",
+      "ben": [
+        "Opens the lungs and front chest wall",
+        "Relieves upper-back stiffness from sitting",
+        "Improves spinal extension"
+      ],
+      "care": [
+        "Avoid deep backbending with uncontrolled high blood pressure, vertigo or severe lumbar pain"
+      ],
+      "easy": "Reduce the angle of bend and keep chin lightly tucked.",
+      "drishti": "Upward towards the ceiling",
+      "ref": ""
+    },
+    {
+      "id": "dandasana",
+      "sk": "Daṇḍāsana",
+      "dev": "दण्डासन",
+      "en": "Seated Staff Pose",
+      "cat": "Seated",
+      "lvl": "Beginner",
+      "mean": "daṇḍa = staff or rod",
+      "intro": "The base seated posture for all forward bends and twists: legs extended straight together and spine perpendicular to the floor.",
+      "steps": [
+        "Sit on the mat with legs stretched straight out in front, heels and big toes gently touching.",
+        "Place palms on the floor beside the hips, fingers pointing forward.",
+        "Press softly through the palms to lift the spine upright and draw shoulders down.",
+        "Flex the ankles so toes point vertically upward."
+      ],
+      "hold": "5 to 10 breaths.",
+      "breath": "Slow, deep abdominal and thoracic breathing.",
+      "out": "Relax the legs and rest in Śithila Daṇḍāsana.",
+      "ben": [
+        "Strengthens spinal erector muscles and posture",
+        "Stretches hamstrings and calves evenly",
+        "Prepares alignment for Paścimottānāsana"
+      ],
+      "care": [
+        "Bend knees slightly or sit on a folded blanket if lower back rounds"
+      ],
+      "easy": "Place a folded cushion under the sitting bones.",
+      "drishti": "Nāsāgra (tip of nose) or ahead",
+      "ref": ""
+    },
+    {
+      "id": "mandukasana",
+      "sk": "Maṇḍūkāsana",
+      "dev": "मण्डूकासन",
+      "en": "Seated Frog Pose",
+      "cat": "Seated",
+      "lvl": "Beginner",
+      "mean": "maṇḍūka = frog",
+      "intro": "A classical yoga therapy fold from Vajrāsana that compresses and massages the abdominal organs and pancreas.",
+      "steps": [
+        "Sit comfortably in Vajrāsana with knees slightly apart and big toes touching behind.",
+        "Make soft fists with thumbs tucked inside and press them gently on either side of the navel.",
+        "Breathe out completely and hinge forward from the hips while keeping the chest open and gaze slightly ahead.",
+        "Hold comfortably without lifting the hips off the heels."
+      ],
+      "hold": "15 to 30 seconds.",
+      "breath": "Exhale forward; maintain slow rhythmic breathing.",
+      "out": "Inhale to sit upright and release hands.",
+      "ben": [
+        "Stimulates abdominal organs and pancreatic function",
+        "Aids digestion and reduces bloating",
+        "Helpful in lifestyle metabolic management"
+      ],
+      "care": [
+        "Avoid with severe knee pain, peptic ulcers, hernia or pregnancy"
+      ],
+      "easy": "Place flat open palms over the navel instead of fists.",
+      "drishti": "Straight ahead",
+      "ref": "gheranda 2.34"
+    },
+    {
+      "id": "shashankasana",
+      "sk": "Śaśāṅkāsana (Bālāsana)",
+      "dev": "शशाङ्कासन",
+      "en": "Hare / Child’s Resting Pose",
+      "cat": "Forward bends",
+      "lvl": "Beginner",
+      "mean": "śaśāṅka = moon / hare",
+      "intro": "A deeply soothing restorative forward fold from Vajrāsana used between backbends to calm blood pressure and release the lower back.",
+      "steps": [
+        "Sit in Vajrāsana with spine tall and palms on the thighs.",
+        "Breathe in as you raise both arms overhead, lengthening the spine.",
+        "Breathe out and fold forward, sliding the palms ahead on the mat until the forehead rests gently down.",
+        "Soften the shoulders and breathe deeply into the back ribs."
+      ],
+      "hold": "30 seconds to 2 minutes.",
+      "breath": "Slow, soothing nasal breathing.",
+      "out": "Inhale, extend arms forward and lift smoothly back to Vajrāsana.",
+      "ben": [
+        "Decompresses the lumbar spine and shoulders",
+        "Calms the sympathetic nervous system and eases fatigue",
+        "Gently tones pelvic and abdominal organs"
+      ],
+      "care": [
+        "Place a folded blanket between hips and heels if knees feel tight"
+      ],
+      "easy": "Widen the knees slightly to give space for the chest and abdomen.",
+      "drishti": "Eyes closed",
+      "ref": ""
+    },
+    {
+      "id": "uttana-mandukasana",
+      "sk": "Uttāna Maṇḍūkāsana",
+      "dev": "उत्तानमण्डूकासन",
+      "en": "Stretched-Up Frog Pose",
+      "cat": "Seated",
+      "lvl": "Intermediate",
+      "mean": "uttāna = stretched upward, maṇḍūka = frog",
+      "intro": "A classical Gheraṇḍa Saṁhitā posture widening the knees in Vajrāsana while crossing elbows behind the head to elevate the diaphragm.",
+      "steps": [
+        "Sit in Vajrāsana and draw the knees wide apart while keeping big toes touching behind.",
+        "Raise the arms, bend the elbows and place each palm behind the opposite shoulder blade.",
+        "Keep the torso upright, neck long and chest lifted.",
+        "Breathe deeply into the expanded ribcage."
+      ],
+      "hold": "5 to 10 breaths.",
+      "breath": "Deep thoracic expansion breathing.",
+      "out": "Uncross arms, bring knees together and relax.",
+      "ben": [
+        "Expands lung capacity and relieves shoulder tension",
+        "Corrects rounded upper back posture",
+        "Gently stretches inner thighs and ankles"
+      ],
+      "care": [
+        "Avoid with acute knee injury or frozen shoulder"
+      ],
+      "easy": "Hold opposite elbows behind the head if shoulder blades are tight.",
+      "drishti": "Straight ahead",
+      "ref": "gheranda 2.35"
+    },
+    {
+      "id": "supta-vajrasana",
+      "sk": "Supta Vajrāsana",
+      "dev": "सुप्तवज्रासन",
+      "en": "Reclining Thunderbolt Pose",
+      "cat": "Backbends",
+      "lvl": "Intermediate",
+      "mean": "supta = reclining, vajra = thunderbolt",
+      "intro": "A deep reclining chest-opening backbend entered from seated Vajrāsana that stretches quadriceps, hip flexors and the anterior spine.",
+      "steps": [
+        "Sit in Vajrāsana (or with calves slightly beside the hips).",
+        "Rest your elbows and forearms on the mat behind you one by one while keeping the knees down.",
+        "Lower the crown or upper back safely to the mat and fold arms over the head or rest hands on thighs.",
+        "Hold calmly without straining the knees or lower back."
+      ],
+      "hold": "15 to 45 seconds.",
+      "breath": "Smooth, unforced chest and belly breaths.",
+      "out": "Push cleanly through elbows first to return seated, never jerking the neck.",
+      "ben": [
+        "Stretches thighs, hip flexors and abdominal muscles deeply",
+        "Opens the heart centre and eases respiratory congestion",
+        "Tones pelvic musculature"
+      ],
+      "care": [
+        "Avoid with knee injury, sciatica or severe lower-back pain"
+      ],
+      "easy": "Recline back onto a bolster or thick cushions behind the spine.",
+      "drishti": "Nāsāgra or eyes closed",
+      "ref": ""
+    },
+    {
+      "id": "ardha-matsyendrasana",
+      "sk": "Ardha Matsyendrāsana",
+      "dev": "अर्धमत्स्येन्द्रासन",
+      "en": "Half Lord of the Fishes Twist",
+      "cat": "Twists",
+      "lvl": "Intermediate",
+      "mean": "ardha = half, Matsyendra = sage Matsyendranātha",
+      "intro": "One of Haṭha Yoga’s foremost seated twists, named after Yogi Matsyendranātha, to wring out spinal tension and massage visceral organs.",
+      "steps": [
+        "Sit with legs forward, bend the left knee and tuck the left heel near the right hip.",
+        "Step the right foot flat outside the left thigh with the knee pointing upright.",
+        "Inhale to lengthen the spine; exhale and twist right, hooking the left elbow outside the right knee.",
+        "Hold the shin or ankle while placing the right palm behind the spine, then repeat on the opposite side."
+      ],
+      "hold": "5 to 10 breaths each side.",
+      "breath": "Inhale to lengthen the spine; exhale to deepen the twist.",
+      "out": "Inhale to unwind smoothly to center and switch legs.",
+      "ben": [
+        "Maintains lateral and rotational spinal mobility",
+        "Stimulates digestion, liver and pancreatic blood flow",
+        "Relieves stiffness along the shoulders and hips"
+      ],
+      "care": [
+        "Keep the twist gentle and upward with disc issues or pregnancy"
+      ],
+      "easy": "Keep the bottom leg extended straight in front (Vakrasana).",
+      "drishti": "Over the back shoulder",
+      "ref": "hyp 1.28"
+    },
+    {
+      "id": "uttana-padasana",
+      "sk": "Uttāna Pādāsana",
+      "dev": "उत्तानपादासन",
+      "en": "Raised-Legs Core Pose",
+      "cat": "Core",
+      "lvl": "Beginner",
+      "mean": "uttāna = raised, pāda = foot/leg",
+      "intro": "Supine core-strengthening posture lifting straight legs together to tone deep abdominal muscles and align the pelvis.",
+      "steps": [
+        "Lie flat on the back with arms beside the body, palms facing down.",
+        "Bring feet and knees together and press the lower back lightly toward the mat.",
+        "Breathe in and raise both straight legs upward to 45° or 90° without jerking the spine.",
+        "Hold steadily while breathing smoothly, then lower slowly on exhalation."
+      ],
+      "hold": "10 to 30 seconds.",
+      "breath": "Normal smooth breathing while holding (do not hold the breath stiffly).",
+      "out": "Exhale slowly and lower the heels silently onto the mat.",
+      "ben": [
+        "Builds abdominal and hip-flexor endurance",
+        "Supports digestive and core stability",
+        "Helps correct minor pelvic imbalance"
+      ],
+      "care": [
+        "Lift one leg at a time (Eka Pāda) if lower back feels strained"
+      ],
+      "easy": "Bend knees slightly or lift to 90° with hands supporting under hips.",
+      "drishti": "Upward towards big toes",
+      "ref": ""
+    },
+    {
+      "id": "viparita-karani",
+      "sk": "Viparīta Karaṇī",
+      "dev": "विपरीतकरणी",
+      "en": "Inverted Lake Mudrā / Pose",
+      "cat": "Inversions",
+      "lvl": "Beginner",
+      "mean": "viparīta = reversed, karaṇī = action",
+      "intro": "Called a rejuvenating mudrā in Haṭha Yoga Pradīpikā: hips rest cleanly supported above the heart to refresh venous return and calm the mind.",
+      "steps": [
+        "Lie supine and raise both legs toward 90°.",
+        "Lift the hips smoothly off the mat and cup the lower pelvis firmly in both palms, elbows planted.",
+        "Keep the legs vertical and relaxed while letting the weight settle into the forearms rather than the neck.",
+        "Rest the gaze on the toes and breathe effortlessly."
+      ],
+      "hold": "30 seconds to 3 minutes.",
+      "breath": "Soft, slow abdominal breathing.",
+      "out": "Bend knees slightly, slide palms down and roll spine onto the mat.",
+      "ben": [
+        "Eases tired legs, swollen ankles and mild fatigue",
+        "Soothes nervous tension before sleep",
+        "Offers gentle inverted benefits with less neck strain than Śīrṣāsana"
+      ],
+      "care": [
+        "Use a wall with hips supported on a bolster if experiencing neck pain, glaucoma or hypertension"
+      ],
+      "easy": "Place legs vertically up a wall with hips resting on the floor.",
+      "drishti": "Upward towards feet or closed",
+      "ref": "hyp 3.78"
+    },
+    {
+      "id": "shavasana",
+      "sk": "Śavāsana",
+      "dev": "शवासन",
+      "en": "Corpse Relaxation Pose",
+      "cat": "Supine",
+      "lvl": "Beginner",
+      "mean": "śava = corpse (complete stillness)",
+      "intro": "The quintessential final relaxation pose in Haṭha Yoga Pradīpikā and S-VYASA DRT, restoring homeostasis across muscles, breath and mind.",
+      "steps": [
+        "Lie flat on the back with feet slightly wider than hip-width, toes falling relaxedly outward.",
+        "Rest arms a little away from the torso with palms turned softly upward.",
+        "Align head and neck straight, close eyes and release every conscious tension from toes to scalp.",
+        "Observe natural breathing effortlessly in stillness."
+      ],
+      "hold": "3 to 10 minutes at the end of practice.",
+      "breath": "Spontaneous, unguided natural abdominal breathing.",
+      "out": "Gently wiggle fingers and toes, turn onto the right side and slowly press up seated.",
+      "ben": [
+        "Reduces stress hormones, heart rate and blood pressure",
+        "Integrates physiological effects of all preceding āsanas",
+        "Improves sleep quality and mental clarity"
+      ],
+      "care": [
+        "Place a bolster or rolled blanket under the knees if lower back aches flat on the mat"
+      ],
+      "easy": "Keep knees bent with feet flat or rest calves on a chair.",
+      "drishti": "Eyes softly closed",
+      "ref": "hyp 1.34"
+    },
+    {
+      "id": "makarasana",
+      "sk": "Makarāsana",
+      "dev": "मकरासन",
+      "en": "Crocodile Relaxation Pose",
+      "cat": "Backbends",
+      "lvl": "Beginner",
+      "mean": "makara = crocodile",
+      "intro": "Classical prone relaxation from the Gheraṇḍa Saṁhitā that gently curves the lumbar spine while supporting diaphragmatic breathing.",
+      "steps": [
+        "Lie face down on the mat with legs comfortably apart, heels turning inward (or toes outward).",
+        "Fold the forearms in front of the chest and rest the forehead or cheek gently onto stacked hands.",
+        "Soften the hips, back muscles and jaw into the floor.",
+        "Feel the abdomen press rhythmically against the mat on every breath in."
+      ],
+      "hold": "1 to 3 minutes.",
+      "breath": "Slow, deep diaphragmatic abdominal breathing.",
+      "out": "Lower arms calmly, roll onto one side or transition to Bhujangasana.",
+      "ben": [
+        "Relieves lower-back tightness and mild slip-disc fatigue",
+        "Deepens diaphragmatic breathing awareness",
+        "Ideal rest posture during prone backbend sequences"
+      ],
+      "care": [
+        "Place a thin folded towel under the chest or forehead for neck comfort"
+      ],
+      "easy": "Keep heels relaxed whichever direction feels natural for hips.",
+      "drishti": "Eyes softly closed",
+      "ref": "gheranda 2.40"
+    },
+    {
+      "id": "ashwa-sanchalanasana",
+      "sk": "Aśva Sañcālanāsana",
+      "dev": "अश्वसञ्चालनासन",
+      "en": "Equestrian / Low Lunge Pose",
+      "cat": "Standing",
+      "lvl": "Beginner",
+      "mean": "aśva = horse, sañcālana = riding/stepping",
+      "intro": "Poses 4 and 9 of Sūrya Namaskāra: a graceful low lunge opening hip flexors while lifting the heart upward.",
+      "steps": [
+        "From a forward fold, step the right leg far back and gently place the back knee and top of foot on the floor.",
+        "Keep the front knee directly over the front ankle, palms planted beside the foot.",
+        "Sink the pelvis comfortably downward as you lengthen the chest forward and upward.",
+        "Repeat with the opposite leg stepping back."
+      ],
+      "hold": "5 to 8 breaths each side.",
+      "breath": "Inhale while lifting chest and gaze.",
+      "out": "Exhale to step back into Plank or step forward.",
+      "ben": [
+        "Deeply stretches tight hip flexors (iliopsoas) and groins",
+        "Strengthens front thigh and ankle stability",
+        "Prepares hips safely for splits and backbends"
+      ],
+      "care": [
+        "Pad the back knee with a folded blanket if sensitive"
+      ],
+      "easy": "Rest palms on yoga blocks beside the front foot.",
+      "drishti": "Bhrūmadhya or upward gaze",
+      "ref": ""
+    },
+    {
+      "id": "phalakasana",
+      "sk": "Phalakāsana (Daṇḍāsana)",
+      "dev": "फलकासन",
+      "en": "Plank Pose",
+      "cat": "Core",
+      "lvl": "Beginner",
+      "mean": "phalaka = board / plank",
+      "intro": "Step 5 of Sūrya Namaskāra: holding the entire body as one steady straight plank to integrate shoulders, abdominals and legs.",
+      "steps": [
+        "Place palms shoulder-width apart directly beneath the shoulders, fingers spread firmly.",
+        "Step both feet back hip-width apart onto the balls of the feet.",
+        "Draw the navel gently toward the spine so hips do not sag or pike upward.",
+        "Keep head aligned with the spine and gaze softly at the mat ahead."
+      ],
+      "hold": "15 to 45 seconds.",
+      "breath": "Steady, even nasal breaths.",
+      "out": "Lower knees safely to the floor or press back into Adho Mukha Śvānāsana.",
+      "ben": [
+        "Builds full-body core, shoulder and wrist endurance",
+        "Improves scapular stability for arm balances",
+        "Prepares arms for Caturaṅga Daṇḍāsana"
+      ],
+      "care": [
+        "Avoid with acute wrist carpal tunnel pain; drop to forearms if needed"
+      ],
+      "easy": "Practise with knees resting lightly on the mat (Half Plank).",
+      "drishti": "Floor just ahead of fingertips",
+      "ref": ""
+    },
+    {
+      "id": "urdhva-mukha-svanasana",
+      "sk": "Ūrdhva Mukha Śvānāsana",
+      "dev": "ऊर्ध्वमुखश्वानासन",
+      "en": "Upward-Facing Dog",
+      "cat": "Backbends",
+      "lvl": "Beginner",
+      "mean": "ūrdhva = upward, mukha = face, śvāna = dog",
+      "intro": "An invigorating lifted backbend balancing weight purely on palms and tops of feet while broadening collarbones.",
+      "steps": [
+        "Lie prone with palms beside the lower ribs and tops of feet flat on the floor.",
+        "Inhale and press firmly into hands and tops of feet until elbows straighten cleanly.",
+        "Lift thighs, knees and pelvis clear off the mat while rolling shoulders down and back.",
+        "Lift chest upward without collapsing the neck."
+      ],
+      "hold": "3 to 6 breaths.",
+      "breath": "Inhale while lifting chest; breathe smoothly in the pose.",
+      "out": "Exhale and roll smoothly over toes into Downward-Facing Dog.",
+      "ben": [
+        "Energises spine and stretches chest and shoulders deeply",
+        "Strengthens wrists, arms and upper back",
+        "Improves lung expansion and posture"
+      ],
+      "care": [
+        "Keep thighs off the floor using glute/leg tone; prefer low Bhujaṅgāsana with lower-back sensitivity"
+      ],
+      "easy": "Keep thighs resting lightly down in Bhujaṅgāsana.",
+      "drishti": "Ahead or slightly upward",
+      "ref": ""
+    },
+    {
+      "id": "chakrasana",
+      "sk": "Cakrāsana (Ūrdhva Dhanurāsana)",
+      "dev": "चक्रासन",
+      "en": "Wheel Pose",
+      "cat": "Backbends",
+      "lvl": "Intermediate",
+      "mean": "cakra = wheel",
+      "intro": "One of the most iconic full-body backbends, arching the entire spine like an upward wheel — also celebrated by STRED Team’s Ritik Nagar in Guinness World Records.",
+      "steps": [
+        "Lie on the back with knees bent, feet hip-width apart close to hips.",
+        "Place palms beside the ears with fingers pointing back toward the shoulders.",
+        "Breathe in, press evenly into hands and feet to lift hips, and pause lightly on crown if needed.",
+        "Straighten arms and lift the chest through the shoulders into a smooth full arch."
+      ],
+      "hold": "10 to 30 seconds.",
+      "breath": "Smooth, steady breathing across the expanded ribs.",
+      "out": "Tuck chin to chest, bend elbows and lower upper back gently down first, then rest in Śavāsana.",
+      "ben": [
+        "Builds remarkable spinal flexibility, shoulder power and leg drive",
+        "Opens chest, lungs and heart centre completely",
+        "Boosts vitality and counters kyphotic posture"
+      ],
+      "care": [
+        "Warm up shoulders and wrists thoroughly; avoid with high BP, glaucoma, herniated disc or pregnancy"
+      ],
+      "easy": "Practise Setu Bandhāsana (Bridge Pose) first.",
+      "drishti": "Nāsāgra or towards hands",
+      "ref": ""
+    },
+    {
+      "id": "hanumanasana",
+      "sk": "Hanumānāsana",
+      "dev": "हनुमानासन",
+      "en": "Monkey Split Pose",
+      "cat": "Seated",
+      "lvl": "Advanced",
+      "mean": "dedicated to Hanumān’s leap across the ocean",
+      "intro": "Deep front-leg split named after Śrī Hanumān, combining extreme hamstring length, hip-flexor opening and upright grace.",
+      "steps": [
+        "Begin from a low lunge (Aśva Sañcālanāsana) with right leg forward.",
+        "Slowly slide the right heel forward and extend the left knee back until hips approach the mat.",
+        "Square the pelvis ahead, engage thigh muscles and sit upright.",
+        "Bring palms to heart in namaskāra or raise arms skyward, then repeat on the opposite side."
+      ],
+      "hold": "5 to 10 breaths each side.",
+      "breath": "Slow, deep exhalations to soften hip tension.",
+      "out": "Press palms into floor beside hips and slide front leg smoothly back.",
+      "ben": [
+        "Creates deep flexibility in hamstrings, groins and hip flexors",
+        "Tones pelvic floor and leg muscles",
+        "Cultivates patience and steadiness"
+      ],
+      "care": [
+        "Never force into a cold split; place a yoga block beneath the front thigh if hamstring pulls sharply"
+      ],
+      "easy": "Ardha Hanumānāsana (half split with back knee down).",
+      "drishti": "Straight ahead",
+      "ref": ""
+    },
+    {
+      "id": "tittibhasana",
+      "sk": "Ṭiṭṭibhāsana",
+      "dev": "टिट्टिभासन",
+      "en": "Firefly Arm Balance",
+      "cat": "Arm balances",
+      "lvl": "Advanced",
+      "mean": "ṭiṭṭibha = firefly / sandpiper",
+      "intro": "A dynamic lifted arm balance resting hamstrings high over the upper arms while extending straight legs forward parallel to the ground.",
+      "steps": [
+        "Squat with feet wider than hips and tuck the shoulders deeply behind the calves.",
+        "Plant palms flat directly behind the heels with fingers pointing forward.",
+        "Sit the thighs gently onto the backs of the upper arms and lean weight softly into hands.",
+        "Lift the heels and extend both legs straight out in front, chest lifted."
+      ],
+      "hold": "3 to 6 breaths.",
+      "breath": "Strong core support with steady nasal breath.",
+      "out": "Bend knees slightly and place feet down smoothly.",
+      "ben": [
+        "Builds deep wrist, tricep and abdominal strength",
+        "Combines active hamstring flexibility with arm balancing",
+        "Sharpens mental focus"
+      ],
+      "care": [
+        "Warm up wrists and hamstrings; avoid with wrist sprain or shoulder tear"
+      ],
+      "easy": "Extend one leg at a time or hold ankles crossed in Bhujapīḍāsana.",
+      "drishti": "Slightly ahead on the floor",
+      "ref": ""
+    },
+    {
+      "id": "adho-mukha-vrikshasana",
+      "sk": "Adho Mukha Vṛkṣāsana",
+      "dev": "अधोमुखवृक्षासन",
+      "en": "Handstand Pose",
+      "cat": "Inversions",
+      "lvl": "Advanced",
+      "mean": "adho mukha = downward facing, vṛkṣa = tree",
+      "intro": "The full inverted vertical balance purely on palms, stacking wrists, shoulders, hips and heels in one luminous line.",
+      "steps": [
+        "Start in short Downward Dog with palms firmly planted shoulder-width apart.",
+        "Stack shoulders straight above wrists, engage core and lift one leg skyward.",
+        "Hop lightly off the standing foot (near a wall when learning) until legs meet overhead.",
+        "Press floor away cleanly through fingertips and heels, lengthening upward."
+      ],
+      "hold": "10 to 30 seconds.",
+      "breath": "Even, unhurried breathing.",
+      "out": "Split or bend one leg down lightly first, resting afterward in Śaśāṅkāsana.",
+      "ben": [
+        "Develops full upper-body, shoulder and core balance",
+        "Improves proprioception and vestibular equilibrium",
+        "Invigorates focus and courage"
+      ],
+      "care": [
+        "Practise facing or backing a wall first; avoid with hypertension, glaucoma, wrist injury or pregnancy"
+      ],
+      "easy": "L-shaped handstand with feet resting on a wall.",
+      "drishti": "Floor between the hands",
+      "ref": ""
+    },
+    {
+      "id": "hamsasana",
+      "sk": "Haṁsāsana",
+      "dev": "हंसासन",
+      "en": "Swan Pose",
+      "cat": "Arm balances",
+      "lvl": "Intermediate",
+      "mean": "haṁsa = swan",
+      "intro": "Preparatory companion to Mayūrāsana where wrists point backward with elbows braced at the abdomen while toes stay lightly grounded.",
+      "steps": [
+        "Kneel with knees apart and turn wrists outward so fingers point toward the knees.",
+        "Bend elbows together and nestle them cleanly into the upper abdomen below the ribs.",
+        "Lean chest smoothly forward and step feet straight back into plank on the toes.",
+        "Balance abdominal pressure evenly while lengthening head forward."
+      ],
+      "hold": "10 to 20 seconds.",
+      "breath": "Calm controlled breathing.",
+      "out": "Lower knees down to mat and rotate wrists gently to release.",
+      "ben": [
+        "Conditions wrists and elbows safely for Mayūrāsana",
+        "Massages abdominal organs gently",
+        "Strengthens shoulders and forearms"
+      ],
+      "care": [
+        "Avoid on a full stomach, in pregnancy, or with high BP and hernia"
+      ],
+      "easy": "Keep knees down while practicing elbow placement.",
+      "drishti": "Slightly ahead",
+      "ref": ""
+    },
+    {
+      "id": "purnabhujangasana",
+      "sk": "Pūrṇa Bhujaṅgāsana (Rāja Kapotāsana)",
+      "dev": "पूर्णभुजङ्गासन",
+      "en": "Full King Cobra Pose",
+      "cat": "Backbends",
+      "lvl": "Advanced",
+      "mean": "pūrṇa = full, bhujaṅga = cobra serpent",
+      "intro": "The ultimate expression of Bhujaṅgāsana: arching the entire upper spine cleanly so the soles of the feet lightly touch the crown of the head.",
+      "steps": [
+        "From a lifted Bhujaṅgāsana with knees bent, broaden chest and roll shoulders far down.",
+        "Engage back extensors smoothly and draw feet up toward the back of the head.",
+        "Lift crown gently back until toes meet the scalp without forcing the lower lumbar.",
+        "Maintain steady, calm facial and breath expression."
+      ],
+      "hold": "3 to 5 breaths.",
+      "breath": "Slow thoracic breathing.",
+      "out": "Lower feet smoothly first, then release chest cleanly to Makarāsana.",
+      "ben": [
+        "Cultivates extraordinary thoracic and hip-flexor elasticity",
+        "Strengthens entire spinal musculature",
+        "Awakens upper respiratory expansion"
+      ],
+      "care": [
+        "Requires years of progressive backbend preparation; avoid with disc slip or neck issues"
+      ],
+      "easy": "Practise standard Bhujaṅgāsana or Ardha Śalabhāsana.",
+      "drishti": "Upward or closed",
+      "ref": ""
+    },
+    {
+      "id": "bakasana",
+      "sk": "Bakāsana (Kākāsana)",
+      "dev": "बकासन",
+      "en": "Crane / Crow Balance",
+      "cat": "Arm balances",
+      "lvl": "Intermediate",
+      "mean": "baka = crane, kāka = crow",
+      "intro": "Accessible yet potent arm balance lifting hips high while resting knees cleanly on the backs of the upper arms.",
+      "steps": [
+        "Squat and plant palms flat shoulder-width apart with fingers gripping slightly.",
+        "Lift hips, bend elbows gently back and tuck knees high near the armpits/triceps.",
+        "Shift gaze slightly forward (never straight down) and lean chest ahead until toes grow light.",
+        "Lift feet cleanly off the floor toward the hips and hold."
+      ],
+      "hold": "5 to 15 seconds.",
+      "breath": "Smooth core-supported breathing.",
+      "out": "Lower toes quietly back to the mat and rotate wrists gently.",
+      "ben": [
+        "Builds foundational wrist, arm and core confidence",
+        "Develops mental poise and focus over fear of falling",
+        "Prepares hands for Chaturaṅga and handstands"
+      ],
+      "care": [
+        "Place a folded cushion ahead of the face while learning; avoid with wrist pain"
+      ],
+      "easy": "Lift one foot at a time keeping the other big toe resting on the mat.",
+      "drishti": "Floor 1 foot ahead of fingers",
+      "ref": ""
+    },
+    {
+      "id": "kurmasana",
+      "sk": "Kūrmāsana",
+      "dev": "कूर्मासन",
+      "en": "Tortoise Pose",
+      "cat": "Forward bends",
+      "lvl": "Intermediate",
+      "mean": "kūrma = tortoise (symbolising withdrawal of senses)",
+      "intro": "Deep seated wide-angle forward fold threading arms beneath the knees — symbolic of pratyāhāra, drawing the senses inward like a tortoise.",
+      "steps": [
+        "Sit with legs spread wide and knees slightly bent.",
+        "Hinge torso forward smoothly and slide arms palm-down beneath each knee outward to the sides.",
+        "Gradually straighten the legs and settle chest and chin softly toward the mat.",
+        "Breathe silently in deep inward stillness."
+      ],
+      "hold": "5 to 10 slow breaths.",
+      "breath": "Long, quiet exhalations.",
+      "out": "Bend knees slightly to slide arms back safely and sit up slowly.",
+      "ben": [
+        "Provides deep stretch along spine, shoulders and hamstrings",
+        "Calms the mind deeply in pratyāhāra",
+        "Soothes abdominal stress"
+      ],
+      "care": [
+        "Keep knees bent with tight hamstrings or disc sensitivity"
+      ],
+      "easy": "Keep knees well bent and place a bolster beneath chest.",
+      "drishti": "Nāsāgra or closed",
+      "ref": "hyp 1.24"
+    },
+    {
+      "id": "vrischikasana",
+      "sk": "Vṛścikāsana",
+      "dev": "वृश्चिकासन",
+      "en": "Scorpion Balance Pose",
+      "cat": "Inversions",
+      "lvl": "Advanced",
+      "mean": "vṛścika = scorpion",
+      "intro": "A pinnacle inverted backbend balancing gracefully on hands or forearms as curved legs arc over the crown like a scorpion’s tail.",
+      "steps": [
+        "Establish a steady handstand or forearm balance with shoulders open and gaze forward.",
+        "Deeply bend the knees and arch the upper spine cleanly forward and upward.",
+        "Bring toes carefully downward toward the crown while keeping weight anchored in palms.",
+        "Hold briefly in stillness with balanced gaze."
+      ],
+      "hold": "3 to 10 seconds.",
+      "breath": "Steady focused breathing.",
+      "out": "Re-extend legs upward toward handstand before stepping lightly down to Śaśāṅkāsana.",
+      "ben": [
+        "Unites full shoulder mobility, spinal arch and core control",
+        "Deeply trains spatial focus and equilibrium",
+        "Demonstrates mastery of inversion balance"
+      ],
+      "care": [
+        "Master wall handstand and forearm balance first; avoid with neck, shoulder, BP or eye conditions"
+      ],
+      "easy": "Practise Forearm Balance (Piñcha Mayūrāsana) facing a wall.",
+      "drishti": "Forward past fingertips",
+      "ref": ""
+    },
+    {
+      "id": "urdhva-padmasana-shirsha",
+      "sk": "Ūrdhva Padmāsana (Śīrṣa)",
+      "dev": "ऊर्ध्वपद्मासन शीर्ष",
+      "en": "Headstand Lotus Pose",
+      "cat": "Inversions",
+      "lvl": "Advanced",
+      "mean": "ūrdhva = upward, padma = lotus, śīrṣa = head",
+      "intro": "Folding the legs cleanly into full Padmāsana while balanced vertically in Headstand (Śīrṣāsana), demonstrating unwavering core steadiness.",
+      "steps": [
+        "Enter a stable vertical Śīrṣāsana with forearms firmly grounding the crown.",
+        "Keeping pelvis balanced, gently fold right ankle onto left hip crease, then left ankle onto right.",
+        "Align lotus knees upward along the vertical midline.",
+        "Hold calmly before unfolding slowly leg by leg."
+      ],
+      "hold": "10 to 30 seconds.",
+      "breath": "Calm, rhythmic nasal breathing.",
+      "out": "Unfold legs back to straight Śīrṣāsana before descending slowly to Śaśāṅkāsana.",
+      "ben": [
+        "Deepens inversion balance and core integration",
+        "Opens hips inside inverted stillness",
+        "Cultivates mental calm and concentration"
+      ],
+      "care": [
+        "Never attempt unless comfortable in Padmāsana on the floor AND steady in Śīrṣāsana; avoid with BP, neck or eye issues"
+      ],
+      "easy": "Keep legs straight in standard Śīrṣāsana.",
+      "drishti": "Nāsāgra (tip of nose)",
+      "ref": ""
+    },
+    {
+      "id": "purna-dhanurasana",
+      "sk": "Pūrṇa Dhanurāsana",
+      "dev": "पूर्णधनुरासन",
+      "en": "Full Overhead Bow Pose",
+      "cat": "Backbends",
+      "lvl": "Advanced",
+      "mean": "pūrṇa = full, dhanus = bow",
+      "intro": "Advanced variation of Dhanurāsana rotating the shoulders upward to draw feet right above the crown like a fully strung bow.",
+      "steps": [
+        "Lie prone, bend knees and catch feet or big toes securely.",
+        "Flip elbows upward toward the ceiling by rotating shoulders externally.",
+        "Inhale to lift chest high and draw knees and feet upward behind the head.",
+        "Keep balance centered evenly on the lower abdomen."
+      ],
+      "hold": "3 to 6 breaths.",
+      "breath": "Deep chest breathing.",
+      "out": "Release elbows down gently and lower thighs smoothly to Makarāsana.",
+      "ben": [
+        "Opens deep shoulder rotation and thoracic cage",
+        "Builds intense spinal and quadriceps flexibility",
+        "Invigorates energy and posture"
+      ],
+      "care": [
+        "Prepare shoulders cleanly beforehand; avoid with rotator-cuff injury, hernia, ulcers or pregnancy"
+      ],
+      "easy": "Standard Dhanurāsana catching ankles from outside.",
+      "drishti": "Upward or ahead",
+      "ref": ""
+    }
+  ]
+}
