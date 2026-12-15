@@ -1849,6 +1849,46 @@ nav .wrap{max-width:1240px}
 @media(prefers-reduced-motion:reduce){
   .qflow-track,.vis-runner,.hero *{animation:none!important}
 }
+/* Mobile first-screen recovery */
+@media(max-width:700px){
+  nav{position:relative!important;z-index:50}
+  nav .wrap{min-height:68px!important;padding-top:4px;padding-bottom:4px}
+  .qflow-bar{position:relative;z-index:8}
+  .hero{display:block!important;min-height:0!important;overflow:hidden}
+  .hero .copy{padding:24px 16px 20px!important}
+  .hero .glass{width:100%;max-width:none!important;padding:20px 18px!important;border-radius:22px}
+  .hero h1{font-size:clamp(48px,14vw,68px)!important;line-height:.94!important;max-width:none!important}
+  .hero h1 span{display:block}
+  .hero-brand{align-items:center}
+  .hero .full{font-size:13px!important;letter-spacing:.08em!important}
+  .hero .hq{margin-top:14px!important}
+  .hero .hq p{font-size:20px!important}
+  .hero .sub{font-size:15.5px!important}
+  .hero .cta{display:grid!important;grid-template-columns:1fr!important}
+  .hero .cta .btn{width:100%}
+  .hero .stats{grid-template-columns:repeat(3,minmax(0,1fr));padding:12px!important;margin-top:18px!important;gap:6px!important}
+  .hero .stats b{font-size:20px!important}
+  .hero .stats span{font-size:10.5px!important}
+  .livecard{position:relative!important;left:auto!important;right:auto!important;bottom:auto!important;width:auto!important;max-width:none!important;margin:0 16px 14px!important;padding:16px!important;border-radius:16px!important}
+  .hero-quickgrid{position:relative!important;left:auto!important;right:auto!important;bottom:auto!important;width:auto!important;max-width:none!important;margin:0 16px 24px!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px}
+  .hero-quicktab{min-height:116px!important;padding:12px 9px!important;border-radius:14px!important}
+  .hero-quicktab b{font-size:15px!important}
+  .hero-quicktab span:last-child{display:none!important}
+  .mobile-book-bar{bottom:max(10px,env(safe-area-inset-bottom,0px))!important}
+  footer{padding-bottom:92px}
+}
+@media(max-width:380px){
+  nav .wrap{grid-template-columns:minmax(118px,1fr) 32px 52px 32px 44px!important;gap:3px!important}
+  nav .menu{width:44px!important;height:44px!important;min-width:44px!important}
+  nav .themeb{min-width:32px!important}
+  nav .langsel{width:52px!important;max-width:52px!important}
+  .hero .copy{padding-left:12px!important;padding-right:12px!important}
+  .hero .glass{padding-left:14px!important;padding-right:14px!important}
+  .hero h1{font-size:44px!important}
+  .hero-quickgrid,.livecard{margin-left:12px!important;margin-right:12px!important}
+  .hero-quicktab{min-height:108px!important}
+  .hero-quicktab b{font-size:13.5px!important}
+}
 </style>
 </head>
 <body>
